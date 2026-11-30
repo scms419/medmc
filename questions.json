@@ -4468,6 +4468,262 @@
             "Extra MEDU3400 Repro Q59"
           ]
         }
+      },
+      "MEDU3300 Human Structure II": {
+        "byYear": {
+          "2013-14": [
+            "13-14 MEDU3300 Final Q21"
+          ],
+          "2014-15": [
+            "14-15 MEDU3300 Final Q53",
+            "14-15 MEDU3300 Final Q56",
+            "14-15 MEDU3300 Final Q60"
+          ],
+          "2015-16": [
+            "15-16 MEDU3300 Test Q2",
+            "15-16 MEDU3300 Final Q49",
+            "15-16 MEDU3300 Final Q2",
+            "15-16 MEDU3300 Final Q4",
+            "15-16 MEDU3300 Final Q59"
+          ],
+          "2016-17": [
+            "16-17 MEDU3300 Test Q14",
+            "16-17 MEDU3300 Test Q15",
+            "16-17 MEDU3300 Final Q52",
+            "16-17 MEDU3300 Test Q5",
+            "16-17 MEDU3300 Final Q1"
+          ],
+          "2017-18": [
+            "17-18 MEDU3300 Test Q7",
+            "17-18 MEDU3300 Test Q12",
+            "17-18 MEDU3300 Test Q17",
+            "17-18 MEDU3300 Final Q41",
+            "17-18 MEDU3300 Final Q44",
+            "17-18 MEDU3300 Test Q1",
+            "17-18 MEDU3300 Final Q29"
+          ],
+          "2018-19": [
+            "18-19 MEDU3300 Test Q14",
+            "18-19 MEDU3300 Test Q18",
+            "18-19 MEDU3300 Final Q14",
+            "18-19 MEDU3300 Final Q38",
+            "18-19 MEDU3300 Test Q3",
+            "18-19 MEDU3300 Final Q1"
+          ],
+          "2019-20": [
+            "19-20 MEDU3300 Test Q8",
+            "19-20 MEDU3300 Test Q11",
+            "19-20 MEDU3300 Final Q1",
+            "19-20 MEDU3300 Test Q9",
+            "19-20 MEDU3300 Final Q14"
+          ],
+          "2020-21": [
+            "20-21 MEDU3300 Test Q2",
+            "20-21 MEDU3300 Test Q3",
+            "20-21 MEDU3300 Final Q2",
+            "20-21 MEDU3300 Test Q13",
+            "20-21 MEDU3300 Test Q18",
+            "20-21 MEDU3300 Final Q3"
+          ],
+          "2021-22": [
+            "21-22 MEDU3300 Test Q1",
+            "21-22 MEDU3300 Test Q2",
+            "21-22 MEDU3300 Test Q6",
+            "21-22 MEDU3300 Final Q1",
+            "21-22 MEDU3300 Final Q51",
+            "21-22 MEDU3300 Final Q3"
+          ],
+          "2022-23": [
+            "22-23 MEDU3300 Test Q1",
+            "22-23 MEDU3300 Test Q2",
+            "22-23 MEDU3300 Final Q1",
+            "22-23 MEDU3300 Final Q2",
+            "22-23 MEDU3300 Test Q3",
+            "22-23 MEDU3300 Final Q3",
+            "22-23 MEDU3300 Final Q4",
+            "22-23 MEDU3300 Final Q5"
+          ],
+          "2023-24": [
+            "23-24 MEDU3300 Test Q1",
+            "23-24 MEDU3300 Test Q2",
+            "23-24 MEDU3300 Test Q3",
+            "23-24 MEDU3300 Test Q12",
+            "23-24 MEDU3300 Test Q13",
+            "23-24 MEDU3300 Final Q1",
+            "23-24 MEDU3300 Final Q2",
+            "23-24 MEDU3300 Final Q3",
+            "23-24 MEDU3300 Final Q4",
+            "23-24 MEDU3300 Final Q5",
+            "23-24 MEDU3300 Final Q26"
+          ],
+          "2024-25": [
+            "24-25 MEDU3300 Test Q2",
+            "24-25 MEDU3300 Test Q12",
+            "24-25 MEDU3300 Final Q1",
+            "24-25 MEDU3300 Final Q2",
+            "24-25 MEDU3300 Test Q3",
+            "24-25 MEDU3300 Final Q3",
+            "24-25 MEDU3300 Final Q4",
+            "24-25 MEDU3300 Final Q5",
+            "24-25 MEDU3300 Final Q24"
+          ],
+          "2025-26": [
+            "Extra MEDU3300 Skull Q12",
+            "25-26 MEDU3300 Test Q13",
+            "25-26 MEDU3300 Test Q2",
+            "25-26 MEDU3300 Final Q1",
+            "25-26 MEDU3300 Final Q2",
+            "25-26 MEDU3300 Final Q3",
+            "25-26 MEDU3300 Final Q4",
+            "25-26 MEDU3300 Final Q5"
+          ],
+          "unclassified": [
+            "Extra MEDU3300 Skull Q1",
+            "Extra MEDU3300 Skull Q2",
+            "Extra MEDU3300 Skull Q3",
+            "Extra MEDU3300 Skull Q4",
+            "Extra MEDU3300 Skull Q5",
+            "Extra MEDU3300 Skull Q6",
+            "Extra MEDU3300 Skull Q7",
+            "Extra MEDU3300 Skull Q8",
+            "Extra MEDU3300 Skull Q9",
+            "Extra MEDU3300 Skull Q10",
+            "Extra MEDU3300 Skull Q11",
+            "Extra MEDU3300 Orbit Q1",
+            "Extra MEDU3300 Orbit Q2",
+            "Extra MEDU3300 Orbit Q3",
+            "Extra MEDU3300 Orbit Q4",
+            "Extra MEDU3300 Orbit Q5",
+            "Extra MEDU3300 Orbit Q6",
+            "Extra MEDU3300 Orbit Q7",
+            "Extra MEDU3300 Orbit Q8",
+            "Extra MEDU3300 Orbit Q9",
+            "Extra MEDU3300 Orbit Q10",
+            "Extra MEDU3300 Orbit Q11",
+            "Extra MEDU3300 Orbit Q12",
+            "Extra MEDU3300 Orbit Q13",
+            "Extra MEDU3300 Orbit Q14",
+            "Extra MEDU3300 Orbit Q15",
+            "Extra MEDU3300 Orbit Q16",
+            "Extra MEDU3300 Orbit Q17",
+            "Extra MEDU3300 Orbit Q18"
+          ]
+        },
+        "byTopic": {
+          "Orbit": [
+            "Extra MEDU3300 Orbit Q1",
+            "Extra MEDU3300 Orbit Q2",
+            "Extra MEDU3300 Orbit Q3",
+            "Extra MEDU3300 Orbit Q4",
+            "Extra MEDU3300 Orbit Q5",
+            "Extra MEDU3300 Orbit Q6",
+            "Extra MEDU3300 Orbit Q7",
+            "Extra MEDU3300 Orbit Q8",
+            "Extra MEDU3300 Orbit Q9",
+            "Extra MEDU3300 Orbit Q10",
+            "Extra MEDU3300 Orbit Q11",
+            "Extra MEDU3300 Orbit Q12",
+            "Extra MEDU3300 Orbit Q13",
+            "Extra MEDU3300 Orbit Q14",
+            "Extra MEDU3300 Orbit Q15",
+            "Extra MEDU3300 Orbit Q16",
+            "Extra MEDU3300 Orbit Q17",
+            "Extra MEDU3300 Orbit Q18",
+            "14-15 MEDU3300 Final Q56",
+            "14-15 MEDU3300 Final Q60",
+            "15-16 MEDU3300 Final Q2",
+            "15-16 MEDU3300 Final Q4",
+            "15-16 MEDU3300 Final Q59",
+            "16-17 MEDU3300 Test Q5",
+            "16-17 MEDU3300 Final Q1",
+            "17-18 MEDU3300 Test Q1",
+            "17-18 MEDU3300 Final Q29",
+            "18-19 MEDU3300 Test Q3",
+            "18-19 MEDU3300 Final Q1",
+            "19-20 MEDU3300 Test Q9",
+            "19-20 MEDU3300 Final Q14",
+            "20-21 MEDU3300 Test Q13",
+            "20-21 MEDU3300 Test Q18",
+            "20-21 MEDU3300 Final Q3",
+            "21-22 MEDU3300 Final Q3",
+            "22-23 MEDU3300 Test Q3",
+            "22-23 MEDU3300 Final Q3",
+            "22-23 MEDU3300 Final Q4",
+            "22-23 MEDU3300 Final Q5",
+            "23-24 MEDU3300 Final Q4",
+            "23-24 MEDU3300 Final Q5",
+            "23-24 MEDU3300 Final Q26",
+            "24-25 MEDU3300 Test Q3",
+            "24-25 MEDU3300 Final Q3",
+            "24-25 MEDU3300 Final Q4",
+            "24-25 MEDU3300 Final Q5",
+            "24-25 MEDU3300 Final Q24",
+            "25-26 MEDU3300 Final Q3",
+            "25-26 MEDU3300 Final Q4",
+            "25-26 MEDU3300 Final Q5"
+          ],
+          "Skull, Cranial Cavity and Dural Sinuses": [
+            "Extra MEDU3300 Skull Q1",
+            "Extra MEDU3300 Skull Q2",
+            "Extra MEDU3300 Skull Q3",
+            "Extra MEDU3300 Skull Q4",
+            "Extra MEDU3300 Skull Q5",
+            "Extra MEDU3300 Skull Q6",
+            "Extra MEDU3300 Skull Q7",
+            "Extra MEDU3300 Skull Q8",
+            "Extra MEDU3300 Skull Q9",
+            "Extra MEDU3300 Skull Q10",
+            "Extra MEDU3300 Skull Q11",
+            "13-14 MEDU3300 Final Q21",
+            "14-15 MEDU3300 Final Q53",
+            "15-16 MEDU3300 Test Q2",
+            "15-16 MEDU3300 Final Q49",
+            "16-17 MEDU3300 Test Q14",
+            "16-17 MEDU3300 Test Q15",
+            "16-17 MEDU3300 Final Q52",
+            "17-18 MEDU3300 Test Q7",
+            "17-18 MEDU3300 Test Q12",
+            "17-18 MEDU3300 Test Q17",
+            "17-18 MEDU3300 Final Q41",
+            "17-18 MEDU3300 Final Q44",
+            "18-19 MEDU3300 Test Q14",
+            "18-19 MEDU3300 Test Q18",
+            "18-19 MEDU3300 Final Q14",
+            "18-19 MEDU3300 Final Q38",
+            "19-20 MEDU3300 Test Q8",
+            "19-20 MEDU3300 Test Q11",
+            "19-20 MEDU3300 Final Q1",
+            "20-21 MEDU3300 Test Q2",
+            "20-21 MEDU3300 Test Q3",
+            "20-21 MEDU3300 Final Q2",
+            "21-22 MEDU3300 Test Q1",
+            "21-22 MEDU3300 Test Q2",
+            "21-22 MEDU3300 Test Q6",
+            "21-22 MEDU3300 Final Q1",
+            "21-22 MEDU3300 Final Q51",
+            "22-23 MEDU3300 Test Q1",
+            "22-23 MEDU3300 Test Q2",
+            "22-23 MEDU3300 Final Q1",
+            "22-23 MEDU3300 Final Q2",
+            "23-24 MEDU3300 Test Q1",
+            "23-24 MEDU3300 Test Q2",
+            "23-24 MEDU3300 Test Q3",
+            "23-24 MEDU3300 Test Q12",
+            "23-24 MEDU3300 Test Q13",
+            "23-24 MEDU3300 Final Q1",
+            "23-24 MEDU3300 Final Q2",
+            "23-24 MEDU3300 Final Q3",
+            "24-25 MEDU3300 Test Q2",
+            "24-25 MEDU3300 Test Q12",
+            "24-25 MEDU3300 Final Q1",
+            "24-25 MEDU3300 Final Q2",
+            "Extra MEDU3300 Skull Q12",
+            "25-26 MEDU3300 Test Q13",
+            "25-26 MEDU3300 Test Q2",
+            "25-26 MEDU3300 Final Q1",
+            "25-26 MEDU3300 Final Q2"
+          ]
+        }
       }
     }
   },
@@ -39436,12 +39692,12 @@
       "topic": "Reproductive Physiology",
       "question": "A pregnant woman suffers from hypotension when she lied supinely to read, what can she do to alleviate her hypotension?",
       "options": {
-        "C": "High calorie intake",
-        "D": "Rolling to left or right hip",
-        "E": "Mild exercise before going to bed"
+        "A": "High calorie intake",
+        "B": "Rolling to left or right hip",
+        "C": "Mild exercise before going to bed"
       },
-      "answer": "D",
-      "explanation": "D is correct as the fetus no longer compresses the aorta and IVC in this position. Venous return will increase and thus restore the normal SV, CO and MAP."
+      "answer": "B",
+      "explanation": "B is correct as the fetus no longer compresses the aorta and IVC in this position. Venous return will increase and thus restore the normal SV, CO and MAP."
     },
     "16-17 MEDU3400 Test Q13": {
       "year": "2016-17",
@@ -40085,6 +40341,1850 @@
       },
       "answer": "B",
       "explanation": ""
+    },
+    "Extra MEDU3300 Skull Q1": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following structures is not related to the cavernous sinus?",
+      "options": {
+        "A": "III (oculomotor) nerve",
+        "B": "IV (trochlear) nerve",
+        "C": "VI (abducens) nerve",
+        "D": "V3 (mandibular) nerve",
+        "E": "Internal carotid artery"
+      },
+      "answer": "D",
+      "explanation": "CN III, IV and V1 run along lateral wall of cavernous sinus, and CN VI runs within the cavernous sinus on lateral side of ICA."
+    },
+    "Extra MEDU3300 Skull Q2": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The anterior branch of the middle meningeal artery crosses the:",
+      "options": {
+        "A": "Superior orbital fissure",
+        "B": "Pterion",
+        "C": "Bregma",
+        "D": "Foramen ovale",
+        "E": "Centre of the temporal fossa"
+      },
+      "answer": "B",
+      "explanation": "Meanwhile, pterion is also the thinnest part of lateral aspect of neurocranium and prone to fracture. Hence, it is common to have epidural hematoma due to pterion fracture and tearing of anterior branch of middle meningeal artery. The hemorrhage is “epidural” because the artery runs within the periosteal layer of dura mater lining the cranium, and outside the meningeal layer of dura. This contrasts with subdural hematoma which is caused by tearing of superior cerebral vein and blood is collected between meningeal layer of dura and arachnoid mater (This space does not exist normally)."
+    },
+    "Extra MEDU3300 Skull Q3": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "A middle ear infection could spread to the cranial cavity. When this occurs which venous sinus(es) would it most likely affect?",
+      "options": {
+        "A": "Transverse and sigmoid sinuses",
+        "B": "Sinuses on sphenoid bone",
+        "C": "The sagittal sinuses",
+        "D": "Superior and inferior petrosal sinuses",
+        "E": "Straight sinus"
+      },
+      "answer": "A",
+      "explanation": "Rodman: Tympanic cavity is just above the jugular bulb, i.e. the origin of internal jugular vein where the sigmoid sinus takes a right angle turn to leave at the jugular foramen. Inferior spread of infection may then spread to sigmoid and transverse sinuses via the IJV.\nAh Sai: infection can also spread quickly through bone. Since the jugular bulb is separated from the tympanic cavity by only a thin layer of bone, it is likely for infection to spread there first. Superior petrosal sinus is also a possible target, and it is probably the second to be affected."
+    },
+    "Extra MEDU3300 Skull Q4": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The middle meningeal artery runs through which of the following?",
+      "options": {
+        "A": "Foramen ovale",
+        "B": "Foramen rotundum",
+        "C": "Foramen spinosum",
+        "D": "Foramen lacerum",
+        "E": "Jugular foramen"
+      },
+      "answer": "C",
+      "explanation": "Me: Another notable structure that also run through the foramen spinosum is the meningeal branch of the mandibular nerve. It originates from V3 extracranially (just after V3 passes through foramen ovale), and re-enters the cranium via foramen spinosum."
+    },
+    "Extra MEDU3300 Skull Q5": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following does not pass through the jugular foramen?",
+      "options": {
+        "A": "Cranial nerve IX",
+        "B": "Cranial nerve X",
+        "C": "Cranial nerve XI",
+        "D": "External jugular vein",
+        "E": "Internal jugular vein"
+      },
+      "answer": "D",
+      "explanation": "EJV does not even run within the cranial cavity."
+    },
+    "Extra MEDU3300 Skull Q6": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which does not contain parasympathetic component intra-cranially?",
+      "options": {
+        "A": "Trigeminal nerve",
+        "B": "Oculomotor nerve",
+        "C": "Facial nerve",
+        "D": "Glossopharyngeal nerve",
+        "E": "Vagus nerve"
+      },
+      "answer": "A",
+      "explanation": "Only CN III, VII, IX and X contain PSNS components in the intracranial course. CN V2 and V3 carry PSNS components beyond the pterygopalatine and submandibular ganglia."
+    },
+    "Extra MEDU3300 Skull Q7": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following is correct, the internal carotid artery in the carotid canal is:",
+      "options": {
+        "A": "There are middle ear ossicles above it.",
+        "B": "There is trigeminal ganglion above it",
+        "C": "There is superior petrosal sinus above it",
+        "D": "There is transverse sinus above it"
+      },
+      "answer": "B",
+      "explanation": "Tympanic cavity is superior to IJV, instead of carotid canal.\nMe: The trigeminal ganglion directly overlies the petrous part of the ICA. The greater petrosal nerve likely also runs below it."
+    },
+    "Extra MEDU3300 Skull Q8": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following about the foramina of skull base is incorrect?",
+      "options": {
+        "A": "Foramen spinosum transmits middle meningeal artery",
+        "B": "Foramen ovale transmit mandibular division of trigeminal nerve",
+        "C": "Foramen lacerum contains glossopharyngeal, vagus and accessory nerve",
+        "D": "Foramen magnum contains spinal segment of accessory nerve",
+        "E": "Hypoglossal canal contains the 12th cranial nerve"
+      },
+      "answer": "C",
+      "explanation": "Foramen lacerum contains deep and greater petrosal nerves, as they will merge into Vidian nerve (nerve of pterygoid canal) to enter the pterygoid canal just below the lacerum.\nMe: The glossopharyngeal, vagus and accessory nerves pass through the jugular foramen instead"
+    },
+    "Extra MEDU3300 Skull Q9": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following does not have parasympathetic components in its intracranial course?",
+      "options": {
+        "A": "CN 5",
+        "B": "CN 7",
+        "C": "CN 9",
+        "D": "CN 3",
+        "E": "CN 10"
+      },
+      "answer": "A",
+      "explanation": "You should know CN 3, 7, 9, 10 have PSNS components in year 1 already."
+    },
+    "Extra MEDU3300 Skull Q10": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following nerves has the longest intracranial course?",
+      "options": {
+        "A": "CN 3",
+        "B": "CN 6",
+        "C": "CN 4",
+        "D": "CN 2",
+        "E": "CN 1"
+      },
+      "answer": "C",
+      "explanation": "Only CN IV arises at the back of brainstem (Caudal midbrain), so it will have extra course to run to the anterior aspect of brainstem.\nMe: The long intracranial course of CNIV makes is susceptible to various forms of injury"
+    },
+    "Extra MEDU3300 Skull Q11": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Sphenoidal sinus directly communicates with",
+      "options": {
+        "A": "Cavernous sinus",
+        "B": "Anterior cranial fossa",
+        "C": "Posterior ethmoidal air cell",
+        "D": "Nasal cavity",
+        "E": "Hypophyseal fossa"
+      },
+      "answer": "D",
+      "explanation": "Besides the correct answer, keep in mind sphenoidal sinus does not communicate with cranial cavity directly. However, its roof is just underneath the hypophyseal fossa and it provides the anatomical basis of transnasal transsphenoidal hypophysectomy, i.e. dissecting the pituitary via nose and sphenoidal sinus. Also, as the optic canal is above and anterior to hypophyseal fossa, an enlarged sphenoidal sinus may also compress the optic nerve within to cause visual impairments.\nMe: The opening of the sphenoidal sinus is very high up and posterior within the nasal cavity, just posterior to the ethmoidal labyrinth."
+    },
+    "13-14 MEDU3300 Final Q21": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 21,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following structures pass through the superior orbital fissure?",
+      "options": {
+        "A": "Optic nerve",
+        "B": "Ophthalmic artery",
+        "C": "Ophthalmic veins",
+        "D": "Maxillary nerve",
+        "E": "Long ciliary nerve"
+      },
+      "answer": "C",
+      "explanation": "4 nerves and 1.5 vein traverse the superior orbital fissure. The nerves are CN V1, III, IV and VI. Superior ophthalmic vein and superior branch of inferior ophthalmic vein also traverse SF, which all drain into cavernous sinus. Be careful although long ciliary nerve arises from CN V1 only after entering the orbit via SF.\nMe: Structures passing above or outside the tendinous ring or annulus include the lacrimal nerve (V1), frontal nerve (V1), trochlear nerve, superior ophthalmic vein and recurrent branch of the lacrimal artery. The latter anastomoses with the orbital branch of the middle meningeal artery and may more commonly travel in a small cranio-orbital foramen lateral to the superior orbital fissure. Structures passing within the ring, and thus within the apex of the muscle cone, include the oculomotor nerve (superior and inferior divisions), abducent nerve, nasociliary nerve, sympathetic root of the ciliary ganglion, and variably the inferior ophthalmic vein.\n\n![](img/13-14_MEDU3300_Final_Q21_1796051361099.jpeg)"
+    },
+    "14-15 MEDU3300 Final Q53": {
+      "year": "2014-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 53,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following nerves has the longest intradural route?",
+      "options": {
+        "A": "Hypoglossal",
+        "B": "Abducens",
+        "C": "Vagus",
+        "D": "Optic",
+        "E": "Olfactory"
+      },
+      "answer": "B",
+      "explanation": "The trochlear nerve has the longest intracranial course, while abducens nerve has the longest INTRADURAL course, as it traverses the cavernous sinus. Trochlear nerve is still longer than the abducens as it is the only CN that emerges from the back of brainstem, at its decussation on the back of midbrain.\nMe: Abducens nerve has the second longest intracranial course and the longest intradural course. A bit hard to visualize so I’ll just memorize this fact; not like it’s clinically significant…"
+    },
+    "15-16 MEDU3300 Test Q2": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "In the carotid canal, ICA lies just below",
+      "options": {
+        "A": "pituitary gland",
+        "B": "inferior petrosal sinus",
+        "C": "ear ossicles",
+        "D": "tentorium cerebelli",
+        "E": "trigeminal ganglion"
+      },
+      "answer": "E",
+      "explanation": "ICA runs lateral to pituitary gland as it traverses the cavernous sinus. Inferior petrosal sinus is at the jugular foramen posterior to carotid canal and irrelevant to the course of ICA. Later you will know tympanic cavity is just above jugular bulb of IJV, and posterior to the carotid canal. C is wrong as ear ossicles are posterior to carotid canal. D is almost correct. Tentorium cerebelli attaches anterolaterally to the posterior side of the ridge of petrous part of temporal bone, while carotid canal is anterior to the ridge. E is correct answer as trigeminal ganglion lies in the trigeminal cave above carotid canal."
+    },
+    "15-16 MEDU3300 Final Q49": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 49,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following does the lesser petrosal nerve pass through before it joins the otic ganglion?",
+      "options": {
+        "A": "Foramen lacerum",
+        "B": "Foramen ovale",
+        "C": "Foramen rotundum",
+        "D": "Stylomastoid foramen",
+        "E": "Foramen spinosum"
+      },
+      "answer": "B",
+      "explanation": "This is not exactly introduced in lectures, but use the mnemonics OVALE for contents traversing or near the foramen ovale:\nO: Otic ganglion, V: CN V3. A: accessory meningeal artery from maxillary artery,\nL: lesser petrosal nerve, E: emissary veins from pterygoid to cavernous sinus\nMe: Pretty sick mnemonic from rodman! The lesser petrosal nerve is a fucked up thing because of its complex origin & course. It carries preganglionic parasympathetic fibers that supply the parotid gland, I suppose we will return to this in later lectures. Basically its fibers originate from the inferior salivatory nucleus in the medulla and emerges from the brainstem within the glossopharyngeal nerve. After the glossopharyngeal nerve emerges from the cranium at the jugular foramen, it gives off the tympanic nerve which passes through the tympanic canaliculus to the tympanic cavity and divides into the tympanic plexus. Fibers of the tympanic plexus then coalesce again in the middle ear to form the lesser petrosal nerve, which passes within the temporal bone and emerges from the hiatus for lesser petrosal nerve to reach the middle cranial fossa. It then runs along the middle cranial fossa to the foramen ovale where it exits the cranium with the mandibular nerve (V3). It synapses at the otic ganglion with postganglionic parasympathetic neurons."
+    },
+    "16-17 MEDU3300 Test Q14": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "What structure passes through superior orbital fissure?",
+      "options": {
+        "A": "Optic nerve",
+        "B": "Opthalmic artery",
+        "C": "Ophthalmic vein",
+        "D": "Maxillary nerve",
+        "E": "Long ciliary nerve"
+      },
+      "answer": "C",
+      "explanation": "Other contents include: CN III, IV, V1, VI"
+    },
+    "16-17 MEDU3300 Test Q15": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The sphenoidal air sinuses are directly connected to which of the following:",
+      "options": {
+        "A": "Cavernous sinus",
+        "B": "Anterior cranial fossa",
+        "C": "Posterior ethmoidal air cells",
+        "D": "Nasal cavity",
+        "E": "Hypophyseal fossa"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "16-17 MEDU3300 Final Q52": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 52,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The straight sinus is formed by the union of great vein of Galen and:",
+      "options": {
+        "A": "transverse sinus",
+        "B": "superior sagittal sinus",
+        "C": "sigmoid sinus",
+        "D": "superior petrosal sinus",
+        "E": "inferior sagittal sinus"
+      },
+      "answer": "E",
+      "explanation": "Great vein of Galen = great cerebral vein"
+    },
+    "17-18 MEDU3300 Test Q7": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The middle meningeal artery enters the cranial cavity via which of the following routes?",
+      "options": {
+        "A": "Foramen ovale",
+        "B": "Foramen spinosum",
+        "C": "Superior orbital fissure",
+        "D": "Foramen rotundum",
+        "E": "Inferior acoustic meatus"
+      },
+      "answer": "B",
+      "explanation": "middle meningeal v. also passes foramen spinosum"
+    },
+    "17-18 MEDU3300 Test Q12": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "What bone is foramen ovale associated with?",
+      "options": {
+        "A": "Frontal",
+        "B": "Zygomatic",
+        "C": "Maxilla",
+        "D": "Ethmoid",
+        "E": "Sphenoid"
+      },
+      "answer": "E",
+      "explanation": "The crescent of 4 foramina (SF, FR, FO, FS) are all in sphenoid."
+    },
+    "17-18 MEDU3300 Test Q17": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following passes through the superior orbital fissure?",
+      "options": {
+        "A": "Optic nerve",
+        "B": "Ophthalmic Artery",
+        "C": "Ophthalmic Vein",
+        "D": "Long ciliary nerves",
+        "E": "Maxillary artery"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "17-18 MEDU3300 Final Q41": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 41,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Dilator pupillae is innervated by",
+      "options": {
+        "A": "Superior cervical ganglion",
+        "B": "Ciliary ganglion",
+        "C": "Pterygopalatine ganglion",
+        "D": "Satellite ganglion (Stellate?)",
+        "E": "Otic ganglion"
+      },
+      "answer": "A",
+      "explanation": "The dilator pupillae muscle is innervated by non-myelinated sympathetic fibres whose cell bodies are situated in the superior cervical sympathetic ganglion.\nhttps://www.sciencedirect.com/topics/medicine-and-dentistry/sphincter-pupillae-muscle\nThe dilator muscle is innervated more specifically by postganglionic sympathetic nerves arising from the superior cervical ganglion as the sympathetic root of ciliary ganglion.https://en.wikipedia.org/wiki/Iris_dilator_muscle\nSuperior cervical ganglion gives off branches to wrap around ICA to form ICA plexus, which sends off a sympathetic root to the nasociliary nerve. Long ciliary nerve is given out from the nasociliary to supply the dilator pupillae, along with sensation over the cornea and most of the sclera. Basically, all SNS supply to the head arises from superior cervical ganglion. Middle cervical ganglion only supplies the thyroid and heart, while inferior cervical ganglion (Often fuse with T1 ganglion to form stellate ganglion) supplies heart, upper limb and vasomotor actions of branches from subclavian artery."
+    },
+    "17-18 MEDU3300 Final Q44": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 44,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The straight sinus is formed by the union of great vein of Galen and",
+      "options": {
+        "A": "Transverse sinus",
+        "B": "Superior sagittal sinus",
+        "C": "Sigmoid sinus",
+        "D": "Superior petrosal sinus",
+        "E": "Inferior sagittal sinus"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Test Q14": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Where does the middle meningeal artery enter the cranial cavity?",
+      "options": {
+        "A": "Foramen Ovale",
+        "B": "Foramen Spinosum",
+        "C": "Superior Orbital fissure",
+        "D": "Foramen Rotundum",
+        "E": "Internal Acoustic Meatus"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Test Q18": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following passes through the superior orbital fissure?",
+      "options": {
+        "A": "Optic nerve",
+        "B": "Ophthalmic artery",
+        "C": "Ophthalmic veins",
+        "D": "Long ciliary nerves",
+        "E": "Maxillary nerve"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q14": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The straight sinus is formed by the union of the great vein of Galen and which of the following?",
+      "options": {
+        "A": "Superior sagittal sinus",
+        "B": "Inferior sagittal sinus",
+        "C": "Sigmoid sinus",
+        "D": "Superior petrosal sinus",
+        "E": "Inferior petrosal sinus"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q38": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 38,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The dilator pupillae is controlled by:",
+      "options": {
+        "A": "Ciliary ganglion",
+        "B": "Otic ganglion",
+        "C": "Pterygopalatine ganglion",
+        "D": "Stellate ganglion",
+        "E": "Superior cervical ganglion"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Test Q8": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The middle meningeal artery enters the cranium via which of the following structures?",
+      "options": {
+        "A": "Foramen spinosum",
+        "B": "Foramen ovale",
+        "C": "Superior orbital fissure",
+        "D": "Inferior orbital fissure",
+        "E": "Foramen rotundum"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Test Q11": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following structures exits the superior orbital fissure?",
+      "options": {
+        "A": "Long ciliary nerve",
+        "B": "Maxillary nerve",
+        "C": "Ophthalmic artery",
+        "D": "Ophthalmic vein",
+        "E": "Optic nerve"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Final Q1": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Foramen lacerum is surrounded by",
+      "options": {
+        "A": "palatine, temporal, occipital bones",
+        "B": "temporal, vomer, occipital bones",
+        "C": "temporal, sphenoid, occipital bones",
+        "D": "palatine, sphenoid, occipital bones",
+        "E": "ethmoid, temporal, occipital bones"
+      },
+      "answer": "C",
+      "explanation": "Actually, nearly everything in middle and posterior cranial fossae are formed by sphenoid, temporal and occipital bones. Parietal bone only forms the lateral wall and calvaria. Anterior fossa is mainly formed by frontal and ethmoid. Keep in mind that sphenoid divides anterior and middle, while temporal divides middle and posterior fossae, and occipital spans in the midline of posterior fossa."
+    },
+    "20-21 MEDU3300 Test Q2": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "With regard to the frontal bone, which of the following is correct?",
+      "options": {
+        "A": "It is penetrated by the olfactory nerve",
+        "B": "It constitutes the floor of anterior cranial fossae",
+        "C": "It does not possess to paranasal sinus",
+        "D": "It contains hypophyseal fossa",
+        "E": "It is separated from parietal bone by lambdoid suture"
+      },
+      "answer": "B",
+      "explanation": "A. olfactory nerve penetrates ethmoid but not frontal bone\nB. it’s correct dudeeeeee\nC. possess frontal paranasal sinus (frontal sinus)\nD. it’s found in sphenoid\nE. lambdoid suture → parietal + occipital; should be coronal suture instead."
+    },
+    "20-21 MEDU3300 Test Q3": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which bone is the foramen ovale associated with?",
+      "options": {
+        "A": "Frontal",
+        "B": "Zygomatic",
+        "C": "Maxilla",
+        "D": "Ethmoid",
+        "E": "Sphenoid"
+      },
+      "answer": "E",
+      "explanation": "Always bear in mind superior orbital fissure, foramen rotundum, ovale, spinosum together form the crescent of foramina on the sphenoid. Among them, only foramen rotundum cannot be seen from inferior view as it has an anterior course into the pterygopalatine fossa deep to the pterygomaxillary fissure."
+    },
+    "20-21 MEDU3300 Final Q2": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Foramen lacerum is surrounded by",
+      "options": {
+        "A": "palatine, temporal, occipital bone",
+        "B": "temporal, vomer, occipital bone",
+        "C": "temporal, sphenoid, occipital bone",
+        "D": "palatine, sphenoid, occipital bone",
+        "E": "ethmoid, temporal, occipital bone"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Test Q1": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following bones line the anterior cranial fossa?",
+      "options": {
+        "A": "Ethmoid bone",
+        "B": "Nasal bone",
+        "C": "Lacrimal bone",
+        "D": "Temporal bone",
+        "E": "Zygomatic bone"
+      },
+      "answer": "A",
+      "explanation": "Ethmoid, frontal and sphenoid bones form the anterior cranial fossa. Ethmoid is at the midline, frontal at the anterior and sphenoid at the posterior side."
+    },
+    "21-22 MEDU3300 Test Q2": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following passes through the superior orbital fissures?",
+      "options": {
+        "A": "Long ciliary nerve",
+        "B": "Maxillary nerve",
+        "C": "Ophthalmic artery",
+        "D": "Ophthalmic vein",
+        "E": "Optic nerve"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Test Q6": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The middle meningeal artery enters the cranium via which of the following structures?",
+      "options": {
+        "A": "Foramen ovale",
+        "B": "Foramen spinosum",
+        "C": "Superior orbital fissure",
+        "D": "Inferior orbital fissure",
+        "E": "Foramen rotundum"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Final Q1": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following pairs of structures exit through the same foramen of skull?",
+      "options": {
+        "A": "Labyrinthine Artery and Facial Nerve",
+        "B": "Sigmoid sinus and vestibulocochlear nerve",
+        "C": "Internal jugular vein and great petrosal nerve",
+        "D": "Ophthalmic artery and trochlear nerve",
+        "E": "Vagus nerve and vertebral artery"
+      },
+      "answer": "A",
+      "explanation": "Labyrinthine artery (branch of AICA, occasionally the basillar artery (according to Chris See) for the blood supply of cochlea)|, facial nerve, nervus intermedius and vestibulocochlear nerve all traverse the internal acoustic meatus.\nB: sigmoid sinus: jugular foramen; CN8: IAM\nC: origin of IJV: jugular foramen, greater petrosal n.: foramen lacerum\nD: Opthalmic artery: optic canal; CN4: superior orbital fissure\nE: CN10: jugular foramen; vertebral artery: foramen magnum"
+    },
+    "21-22 MEDU3300 Final Q51": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 51,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Dilator pupillae is controlled by",
+      "options": {
+        "A": "Ciliary ganglion",
+        "B": "Otic ganglion",
+        "C": "Pterygopalatine ganglion",
+        "D": "Stellate ganglion",
+        "E": "Superior cervical ganglion"
+      },
+      "answer": "E",
+      "explanation": "Be careful that ciliary ganglion supplies the PSNS fibres to constrictor pupillae instead. Otic ganglion supplies PSNS fibres from CN IX to the parotid gland. Pterygopalatine ganglion supplies PSNS and SNS fibres to the lacrimal gland and mucosal glands in the nasal cavity and palate. Stellate ganglion provides SNS supply to the heart, upper limbs and vasomotor actions of branches from subclavian artery."
+    },
+    "22-23 MEDU3300 Test Q1": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which boundary of the superior orbital fissure is injured if both the greater and lesser wings of sphenoid are damaged?",
+      "options": {
+        "A": "Inferior",
+        "B": "Lateral",
+        "C": "Medial",
+        "D": "Superior",
+        "E": "Posterior"
+      },
+      "answer": "B",
+      "explanation": "Official answer from Dr. Christopher See:\nah this question - so in short, this type of mcq is a ‘non-google’ type - actually you won’t find the answer as a single line. Rather, its testing your 3-dimensional knowledge of the sphenoid bone as it relates to the orbit: so, when you break the question down, all its asking is “anatomically, where is the boundary where the greater and lesser wings become closest?” which must be on the lateral side. The superior orbital fissure, as a long and fairly uneven fissure, defies a simple one-line definition in relation to the both wings simultaneously, hence it's hard to get a one-line answer for this because no textbook would give a positional relationship to both structures at once.\n\nRodman’s comment:\nObviously this question is unnecessarily difficult. I would rather he simply asks where greater and lesser wings of the sphenoid will converge. A simple question statement is already sufficient to ask students about this subtle anatomical detail of SOF, and there is no need for such word twist.\n\nMy comment: This question is reasonable la not too difficult. Just needs a bit of 3D sense, nothing too absurd actually."
+    },
+    "22-23 MEDU3300 Test Q2": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which dural venous sinus crosses superior to the trigeminal nerve?",
+      "options": {
+        "A": "Cavernous sinus",
+        "B": "Inferior petrosal sinus",
+        "C": "Superior petrosal sinus",
+        "D": "Intercavernous sinus",
+        "E": "Sphenoparietal sinus"
+      },
+      "answer": "C",
+      "explanation": "This is very difficult. You can take all those explanations as 馬後炮 because you probably cannot answer it at first attempt. A is wrong as cavernous sinus already has ophthalmic nerve (CN V1) on its lateral wall, hence the body of trigeminal nerve must not be there. B is wrong as inferior petrosal sinus will traverse the jugular foramen to drain into internal jugular vein, and it is too medial for CN V. In fact, it crosses superior to the abducens nerve (VI) instead, as CN VI penetrates the dura to enter the cavernous sinus anteriorly. D is wrong as the intercavernous sinus spanning between two cavernous sinuses wraps around the pituitary stalk and is too anterior from trigeminal nerve. D is wrong as it runs along the bony ridge dividing the anterior and middle cranial fossae, and there are no cranial nerves running nearby.\n\nC is correct and you can understand it using some logical deduction. Recall that trigeminal ganglion lies on the trigeminal cave (Depression of dura) just superior to carotid canal. And from the trigeminal ganglion, the ophthalmic nerve is given out anteriorly to traverse cavernous sinus lateral to ICA. Hence, you can observe that trigeminal nerve should be posterior to cavernous sinus. At the same time, superior petrosal nerve runs posteriorly from cavernous sinus to drain its blood to transverse sinus to form the sigmoid sinus. So, superior petrosal nerve is the only possible sinus being traversed superiorly by the trigeminal nerve.\n\nMy comment: This question is not really too difficult because it was stated explicitly in lecture slides. Also note the inferior petrosal sinus passes under the trigeminal nerve, then under the vestibulocochlear and facial nerves entering the IAM."
+    },
+    "22-23 MEDU3300 Final Q1": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "When viewed inferiorly, which of the following is lateral to the anterior part of the basilar process of the occipital bone?",
+      "options": {
+        "A": "Foramen lacerum",
+        "B": "Foramen ovale",
+        "C": "Foramen spinosum",
+        "D": "Jugular foramen",
+        "E": "Stylomastoid foramen"
+      },
+      "answer": "A",
+      "explanation": "The basilar part of occipital bone refers to the part that is anterior to foramen magnum. At such position, only foramen lacerum is lateral to the occipital bone. Jugular foramen and stylomastoid foramen are lateral to the occipital condyle (More posterior) instead. Foramina ovale and spinosum are too anterior to be related to occipital bone."
+    },
+    "22-23 MEDU3300 Final Q2": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Drainage of superior part of the brain in most cases:",
+      "options": {
+        "A": "Superior sagittal sinus -> Left transverse sinus -> sigmoid sinus -> IJV",
+        "B": "Superior sagittal sinus -> Left transverse sinus -> occipital sinus -> IJV",
+        "C": "Superior sagittal sinus -> Left transverse sinus -> IJV",
+        "D": "Superior sagittal sinus -> Right transverse sinus -> Sigmoid sinus -> IJV",
+        "E": "Superior sagittal sinus -> Right transverse sinus -> Occipital sinus -> IJV"
+      },
+      "answer": "D",
+      "explanation": "Superior sagittal sinus usually drains to the right transverse sinus, while the straight sinus (Inferior sagittal sinus + great cerebral vein) usually to the left transverse sinus. From transverse sinus, blood is drained into sigmoid sinus which then becomes IJV."
+    },
+    "23-24 MEDU3300 Test Q1": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "A patient has a small and precise injury during surgery that damages only the content of the foramen rotundum. Which nerve is affected?",
+      "options": {
+        "A": "Auriculotemporal",
+        "B": "Ethmoidal",
+        "C": "Infraorbital",
+        "D": "Lacrimal",
+        "E": "Nasociliary"
+      },
+      "answer": "C",
+      "explanation": "Only infraorbital nerve is a branch of maxillary nerve, which traverses the foramen rotundum."
+    },
+    "23-24 MEDU3300 Test Q2": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Drainage of superior part of the brain in most cases:",
+      "options": {
+        "A": "Superior sagittal sinus -> Left transverse sinus -> sigmoid sinus -> IJV",
+        "B": "Superior sagittal sinus -> Left transverse sinus -> occipital sinus -> IJV",
+        "C": "Superior sagittal sinus -> Left transverse sinus -> IJV",
+        "D": "Superior sagittal sinus -> Right transverse sinus -> Sigmoid sinus -> IJV",
+        "E": "Superior sagittal sinus -> Right transverse sinus -> Occipital sinus -> IJV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Test Q3": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following bones is concerned for foramen ovale?",
+      "options": {
+        "A": "Ethmoid bone",
+        "B": "Maxillary bone",
+        "C": "Sphenoid bone",
+        "D": "Frontal bone",
+        "E": "Zygomatic bone"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Test Q12": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Which of the following passes through foramen spinosum?",
+      "options": {
+        "A": "Greater petrosal nerve",
+        "B": "Lesser petrosal nerve",
+        "C": "Deep petrosal nerve",
+        "D": "Maxillary nerve",
+        "E": "Meningeal branch of mandibular nerve"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Test Q13": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "What type of nerve fiber can be found in the nerve in the pterygoid canal?",
+      "options": {
+        "A": "Somatic motor",
+        "B": "Pain and temperature sensory",
+        "C": "Sympathetic motor",
+        "D": "Touch sensory",
+        "E": "Taste sensory"
+      },
+      "answer": "C",
+      "explanation": "Nerve of pterygoid canal (Vidian nerve) is formed by greater and deep petrosal nerves, which contain PSNS fibres from CN VII and SNS fibres from ICA plexus. Although greater petrosal nerve also contains taste sensory fibres, however, they are relayed from chorda tympani via an intermediate nerve and otic ganglion, bypassing the Vidian nerve.\nMe: Think about sympathetic supply to lacrimal gland. Its pathway is: carotid plexus 🡪 deep petrosal nerve 🡪 vidian nerve 🡪 pterygopalatine ganglion 🡪 zygomatic nerve 🡪 zygomaticotemporal nerve 🡪 lacrimal nerve"
+    },
+    "23-24 MEDU3300 Final Q1": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "There is an intracranial tumour right behind the foramen magnum at the posterior cranial fossa. What is the nerve supply of this region?",
+      "options": {
+        "A": "Directly from cervical plexus",
+        "B": "From hypoglossal nerve",
+        "C": "From nervous spinosus",
+        "D": "From recurrent meningeal branch of ophthalmic nerve",
+        "E": "From vagus nerve"
+      },
+      "answer": "B",
+      "explanation": "The area right in front of foramen magnum is supplied directly by C2-3 nerves from cervical plexus. However, the area right behind is supplied indirectly by C2-3 nerves via the hypoglossal nerve instead.\nMe: The C2-3 fibers travel retrogradely along the hypoglossal nerve, possibly traversing the hypoglossal canal to reach the area of posterior fossa around the foramen magnum."
+    },
+    "23-24 MEDU3300 Final Q2": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "There is an infection in the right cavernous sinus affecting nerves running along the lateral wall, which of the following is preserved?",
+      "options": {
+        "A": "Elevation of eyelid",
+        "B": "Right eye downward and inward",
+        "C": "Right eye to right side",
+        "D": "External nasal sensation",
+        "E": "Right upper molar teeth sensation"
+      },
+      "answer": "C",
+      "explanation": "CN III, IV, V1, V2 are all affected by the infection. Only CN VI is spared, therefore abduction of right eye is preserved."
+    },
+    "23-24 MEDU3300 Final Q3": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "A patient suffers from Schwann cell tumour in the pterygoid canal, which nerve fibres are affected?",
+      "options": {
+        "A": "Preganglionic parasympathetic fibres from facial nerve",
+        "B": "Preganglionic parasympathetic fibres from glossopharyngeal nerve",
+        "C": "Postganglionic parasympathetic fibres from pterygopalatine ganglion",
+        "D": "Postganglionic sympathetic fibres from stellate ganglion",
+        "E": "Taste fibres from posterior 1/3 of tongue"
+      },
+      "answer": "A",
+      "explanation": "Preganglionic PSNS fibres from greater petrosal nerve (From CN VII) and postganglionic SNS fibres from internal carotid plexus (From superior cervical ganglion) are contained within Vidian nerve.\nMe: preganglionic parasympathetic fibers of glossopharyngeal nerve (supplying the parotid gland) run within the lesser petrosal nerve instead. The lesser petrosaa nerve traverses the foramen ovale and synapses onto the otic ganglion."
+    },
+    "24-25 MEDU3300 Test Q2": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "What bony structure transmits the olfactory fibres?",
+      "options": {
+        "A": "Cribriform plate",
+        "B": "Palatine foramen",
+        "C": "Pterygoid canal",
+        "D": "Semilunar hiatus",
+        "E": "Superior concha"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Test Q12": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "The lesser petrosal nerve passes through which of the following foramina before reaching the parasympathetic ganglion?",
+      "options": {
+        "A": "Foramen Lacerum",
+        "B": "Foramen Ovale",
+        "C": "Foramen Spinosum",
+        "D": "Foramen Rotundum",
+        "E": "Stylomastoid foramen"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Final Q1": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Endonasal surgical approach, which sinus most likely affected?",
+      "options": {
+        "A": "inferior petrosal",
+        "B": "inferior sagittal",
+        "C": "intercavernous",
+        "D": "Straight sinus",
+        "E": "Superior petrosal"
+      },
+      "answer": "C",
+      "explanation": "Inferior part of intercavernous sinus is most often encountered during endoscopic endonasal approach (EEA). EEA is often used for the resection of tumors located in the hypophyseal fossa, e.g., pituitary adenoma.\n\n![](img/24-25_MEDU3300_Final_Q1_1796051492502.png)"
+    },
+    "24-25 MEDU3300 Final Q2": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "Imagine a line from the mastoid process to the vomer. What order do these foramina appear in?",
+      "options": {
+        "A": "Carotid canal, jugular foramen, foramen lacerum, pterygoid canal",
+        "B": "Carotid canal, foramen lacerum, jugular foramen, pterygoid canal",
+        "C": "Jugular foramen, Carotid canal, foramen lacerum, Pterygoid canal",
+        "D": "Jugular foramen, foramen lacerum, Carotid canal, Pterygoid canal",
+        "E": "Pterygoid canal, carotid canal, Foramen lacerum, jugular foramen"
+      },
+      "answer": "C",
+      "explanation": "You may approach this question in two ways: 1) pure hardcore photographic memory, or 2) logical deduction. We know that carotid artery travels in the carotid canal, then goes over the foramen lacerum. In the carotid canal, the carotid artery travels anteromedially. Thus, the foramen lacerum must be anterior to the carotid canal. Second, the deep petrosal nerve formed by the carotid sympathetic plexus merges with the greater petrosal nerve, then travels through the foramen lacerum as the nerve of pterygoid canal, which travel anteriorly in the pterygoid canal to reach the pterygopalatine fossa. So, the pterygoid canal must be anterior to the foramen lacerum. At last, if you delved into the details of lecture slides, you will recall that the jugular foramen is formed by both the petrous temporal and the occipital bones, while the inferior opening of the carotid canal is formed entirely by the petrous temporal bone. Thus, the carotid canal must be anterior to the jugular foramen. This leaves C as the final answer."
+    },
+    "Extra MEDU3300 Skull Q12": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "A child has scraped the top of his head with a rock while playing in the park, by which way may the pathogen spread to the dural sinus?",
+      "options": {
+        "A": "Facial vein",
+        "B": "Middle meninges artery",
+        "C": "Subarachnoid space",
+        "D": "Diploic veins",
+        "E": "Emissary veins"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q13": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "where does lesser petrosal nerve pass through before reaching otic ganglion (refry)",
+      "options": {
+        "A": "Foramen lacerum",
+        "B": "Foramen ovale",
+        "C": "Foramen rotundum",
+        "D": "Stylomastoid foramen",
+        "E": "Foramen spinosum"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q2": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "a person got pain and tingling sensation in the temple region and a loss of blinking reflex. Which nerve is most likely to be affected?",
+      "options": {
+        "A": "Optic nerve",
+        "B": "Maxillary nerve",
+        "C": "Ophthalmic nerve",
+        "D": "Facial nerve",
+        "E": "Auriculotemporal nerve"
+      },
+      "answer": "C",
+      "explanation": "The sensory innervation of the temple region is supplied by the ophthalmic nerve, whilst a loss of blinking reflex could be due to either an ophthalmic nerve lesion (V1) or a facial nerve lesion, therefore ophthalmic is the best guess here"
+    },
+    "25-26 MEDU3300 Final Q1": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "A lesion injuring the nerve fibers leaving the foramen ovale would MOST likely lead to?",
+      "options": {
+        "A": "Weakness in jaw movement",
+        "B": "Loss of sensation of the lower jaw and chin, sparing the mandibles teeth",
+        "C": "Loss in lacrimation",
+        "D": "Loss in taste sensation in anterior two-thirds of tongue"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q2": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Skull, Cranial Cavity and Dural Sinuses",
+      "question": "In adult, which statement best describes the relationship of internal carotid artery and foramen lacerum",
+      "options": {
+        "A": "ICA passes through the inferior part;superior part covered by fibrocartilage",
+        "B": "Stays within the cavernous sinus before reaching the level of foramen lacerum, passing posterior toot",
+        "C": "Passes anteromedially across the roof of foramen lacerum in the carotid sinus",
+        "D": "Stays medially without contact until entering the cavernous sinus",
+        "E": "Descends through the fibrocartilage and becomes artery of the pterygoid canal"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Orbit Q1": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following structures contains postganglionic parasympathetic neurons that supply the lacrimal gland?",
+      "options": {
+        "A": "Pterygopalatine ganglion",
+        "B": "Superior cervical ganglion",
+        "C": "Otic ganglion",
+        "D": "Geniculate ganglion",
+        "E": "Submandibular ganglion"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Orbit Q2": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following statements concerning eye movements is not correct?",
+      "options": {
+        "A": "The superior oblique and inferior rectus are responsible for elevation of the eye",
+        "B": "The superior rectus and superior oblique are responsible for intorsion (medial rotation) of the eye",
+        "C": "Elevation of the eyelid is controlled by III nerve and sympathetic fibers",
+        "D": "The medial rectus is responsible for adduction of the eye",
+        "E": "The lateral rectus is responsible for abduction of the eye"
+      },
+      "answer": "A",
+      "explanation": "SO is for abduction and depression of eye."
+    },
+    "Extra MEDU3300 Orbit Q3": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "An infection of the dangerous triangle of the face could spread to the cranial cavity through which of the following venous sinuses?",
+      "options": {
+        "A": "Transverse sinus",
+        "B": "Superior sagittal sinus",
+        "C": "Cavernous sinus",
+        "D": "Sigmoid sinus",
+        "E": "Petrosal sinuses"
+      },
+      "answer": "C",
+      "explanation": "Facial vein communicates with the deep facial vein which drains the pterygoid plexus, while there are emissary veins (of Vesalius) draining the pterygoid plexus into the cavernous sinus via the foramen ovale. Another possible route is from the communication of facial vein with inferior and superior ophthalmic veins via its superior continuation, angular vein near the medial angle of eye. Superior ophthalmic vein directly drains into the cavernous sinus.\n\nOfficial explanation by Prof. Kwong:\nFactual. (LMAO)"
+    },
+    "Extra MEDU3300 Orbit Q4": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following statements concerning the nerve supply of eye muscles is correct?",
+      "options": {
+        "A": "All eye muscles are supplied by the III nerve",
+        "B": "The inferior branch of IV nerve supplies the levator palpebrae superioris",
+        "C": "The lateral rectus is supplied by the V nerve",
+        "D": "All nerves going to the eye muscles travel in the inferior orbital fissure",
+        "E": "The superior oblique muscle is supplied by the trochlear nerve"
+      },
+      "answer": "E",
+      "explanation": "CN IV supplies the SO and CN VI supplies the LR."
+    },
+    "Extra MEDU3300 Orbit Q5": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following muscles is not innervated by the 3rd cranial nerve:",
+      "options": {
+        "A": "Superior rectus muscle",
+        "B": "Inferior rectus muscle",
+        "C": "Sphincter pupillae muscle",
+        "D": "Dilator pupillae muscle",
+        "E": "Inferior oblique muscle"
+      },
+      "answer": "D",
+      "explanation": "Me: Dilator pupillae is innervated by the long ciliary nerve (branch of V1), which receives sympathetic fibers from the carotid plexus"
+    },
+    "Extra MEDU3300 Orbit Q6": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "The abducens nerve innervates which of the following?",
+      "options": {
+        "A": "Inferior rectus",
+        "B": "Superior rectus",
+        "C": "Lateral rectus",
+        "D": "Medial rectus",
+        "E": "Superior oblique"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Orbit Q7": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following statements regarding nasociliary nerve is not correct?",
+      "options": {
+        "A": "It is a branch of the ophthalmic nerve.",
+        "B": "It gives off long ciliary nerves.",
+        "C": "It usually contains sympathetic fibers to the cornea.",
+        "D": "It has a sympathetic component which is postganglionic.",
+        "E": "It receives sensory fibres from the short ciliary nerves."
+      },
+      "answer": "C",
+      "explanation": "Note that option D has been modified\nOriginal: It has a parasympathetic component which is postganglionic.\nThe explanation below is based on the original options\n\nC is false as cornea has no ANS supply, as it has no smooth muscle like the iris, nor it has vessels for vasomotor supply by SNS. \nD is also clearly false as nasociliary nerve carries SNS fibres to the dilator pupillae for pupil dilation in response to darkness. PSNS fibres to sphincter pupillae are carried by oculomotor and short ciliary nerves.\nMe: Wiki figures ftw!\n\n![](img/Extra_MEDU3300_Orbit_Q7_1796051950267.png)"
+    },
+    "Extra MEDU3300 Orbit Q8": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following nerves innervates the skin of the face just beneath the lower eyelid?",
+      "options": {
+        "A": "Ophthalmic nerve",
+        "B": "Facial nerve",
+        "C": "Oculomotor nerve",
+        "D": "Maxillary nerve",
+        "E": "Cervical C2 nerve"
+      },
+      "answer": "D",
+      "explanation": "Above angle of eye is by V1 ophthalmic nerve, while below is by V2 maxillary nerve (infraorbital branch)."
+    },
+    "Extra MEDU3300 Orbit Q9": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "The levator palpebrae superioris muscle is innervated by:",
+      "options": {
+        "A": "CN VII",
+        "B": "supratrochlear nerve",
+        "C": "frontal nerve",
+        "D": "CN III",
+        "E": "CN IV"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Orbit Q10": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following is innervated by the sympathetic nervous system?",
+      "options": {
+        "A": "Sphincter pupillae muscle",
+        "B": "Ciliary muscle",
+        "C": "Tarsal muscle (muscle of tarsal plates)",
+        "D": "Superior oblique muscle",
+        "E": "Inferior oblique muscle"
+      },
+      "answer": "C",
+      "explanation": "This explains why lid retraction will occur in thyrotoxicosis as excessive T4 will increase responsiveness of tarsal muscle to NA stimulation, causing lid lag when performing a downward gaze (Eyelid cannot relax to move down with the pupil). On the contrary, Horner syndrome featuring sympathetic trunk injury will cause partial ptosis, which is partially compensated by function of normal LPS."
+    },
+    "Extra MEDU3300 Orbit Q11": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which is not correct when oculomotor nerve is damaged?",
+      "options": {
+        "A": "Eyeball slightly deviates superiorly",
+        "B": "Eyeball abducted",
+        "C": "Dilated pupil",
+        "D": "Ptosis",
+        "E": "Not able to focus on near objects"
+      },
+      "answer": "A",
+      "explanation": "In oculomotor palsy, only the actions of CN IV and VI remain, I.e. innervation to superior oblique and lateral rectus. As, superior oblique performs depression and abduction of pupil, while lateral rectus performs abduction, there will be severe depression and abduction of the pupil in oculomotor palsy. Considering the PSNS supply to ciliary muscles and sphincter pupillae by CN III, there will be loss of pupil constriction and contraction of ciliary muscles for focusing on near objects."
+    },
+    "Extra MEDU3300 Orbit Q12": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which is wrong about postganglionic parasympathetic fibres of CN3?",
+      "options": {
+        "A": "It sends axon to long ciliary nerve",
+        "B": "Its fibres travel in oculomotor nerve"
+      },
+      "answer": "A",
+      "explanation": "PSNS fibres are relayed to ciliary ganglion and then to short ciliary nerve. Long ciliary nerve carries the postganglionic SNS fibres from ICA plexus."
+    },
+    "Extra MEDU3300 Orbit Q13": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which is most different in terms of composition of nerve fibres?",
+      "options": {
+        "A": "Oculomotor nerve",
+        "B": "Ophthalmic nerve",
+        "C": "Optic nerve",
+        "D": "Vestibulocochlear",
+        "E": "Olfactory nerve"
+      },
+      "answer": "A",
+      "explanation": "Only oculomotor nerve contains PSNS or ANS fibres from its origin, and also it is the only nerve contains motor fibres.\nMe: What a strange question. I could argue (albeit less convincingly) that ophthalmic nerve is the odd one out, since only it contains somatic sensory (general somatic afferent, GSA) fibers, while others do not. But hey if you use less brain you’ll get it right!"
+    },
+    "Extra MEDU3300 Orbit Q14": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following descriptions of lesions of CN3 is correct?",
+      "options": {
+        "A": "loss of pupillary reflex",
+        "B": "pupil constriction",
+        "C": "eyeball deviated to medial superior position"
+      },
+      "answer": "A",
+      "explanation": "A is clearly correct as Edinger-Westphal nucleus sends out PSNS fibres to constrictor pupillae to mediate reflex pupil constriction in response to light stimuli. B is false as lesion of CN III will hence cause pupil dilation instead. C is wrong. As only effects of SO (Abduction and depression) and LR (Abduction) are left in CN III lesion, the eyeball will be deviated to lateral and inferior position instead.\nMe: Fun thing about oculomotor nerve palsy is that pupil involvement usually implies a space-occupying lesion (e.g. PComm aneurysm, or tumor compression on nerve) since the fibers innervating the pupils are located most superficially on the nerve. If the nerve palsy is due to an ischemic infarct, then the nerve would necrose from inside out, and the pupil fibers might be spared in some cases since they are located most superficially."
+    },
+    "Extra MEDU3300 Orbit Q15": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following bones has the least contribution of orbit?",
+      "options": {
+        "A": "Sphenoid",
+        "B": "Ethmoid",
+        "C": "Lacrimal",
+        "D": "Palatine",
+        "E": "Frontal"
+      },
+      "answer": "D",
+      "explanation": "Wow I have never thought that there will be really a question dedicated to this fun fact."
+    },
+    "Extra MEDU3300 Orbit Q16": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following is not true for postganglionic neurons of parasympathetic oculomotor nerve?",
+      "options": {
+        "A": "It innervates ciliary muscles",
+        "B": "It locates at ciliary ganglion",
+        "C": "It is joined by sympathetic axons",
+        "D": "It supplies the sphincter pupillae",
+        "E": "It sends axons to long ciliary nerve"
+      },
+      "answer": "E",
+      "explanation": "Postganglionic PSNS fibres of CN III emerge from the ciliary ganglion as the short ciliary nerve, which supplies the sphincter pupillae.\nMe: E is definitely wrong, but C is also a bit debatable. What does it mean to be ‘joined by’ sympathetic axons? Does it simply mean ‘run in proximity to each other’ or do they have to literally ‘run in the same nerve bundle’? The postganglionic PSNS fibers indeed run in proximity to the SNS fibers in the eyeball (because the wall of eyeball is literally so thin so they couldn’t run that far apart anyway), but before they reach the eyeball it remains controversial whether they actually join each other in the same nerve. For instance, if you refer to the figure provided by Chris See, then it seems that they do not, at any point, run in the same nerve bundle. Yet it is probably true that some fibers from the carotid plexus run into the nasociliary nerve and then branch to the ciliary ganglionas the sympathetic root; these fibers pass through the ganglion without synapsing. They enter the globe as the short ciliary nerves (running with PSNS fibers) to innervate the choroidal blood vessels (but not the pupil)."
+    },
+    "Extra MEDU3300 Orbit Q17": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "The trochlear nerve is used for",
+      "options": {
+        "A": "Depression of eye",
+        "B": "Adduction of eye",
+        "C": "Extorsion (outward rotation) of eye",
+        "D": "Elevation of eye",
+        "E": "None of the above"
+      },
+      "answer": "A",
+      "explanation": "However, I would like to make it clear the chief action of SO should be depression of eye when it is in adducted position. Because only in adducted position, its tendon will be aligned with the line of sight to perform pure depression, without intorsion and abduction effect. Also, IR will not be able to depress pupil in adducted position as its tendon is now perpendicular to the line of sight, and only able to perform extorsion.\nIt is a common misconception to relate the action of SO in primary position of eye to its physiological function. Such abduction and depression of SO is only its standalone action without influence of other muscles. In terms of SO paralysis, the other muscles can still replace its role in abduction and depression from primary position. However, its role of depressing eye in adducted position cannot be replaced and lead to the deficit."
+    },
+    "Extra MEDU3300 Orbit Q18": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following structures pass through the superior orbital fissure?",
+      "options": {
+        "A": "Optic nerve",
+        "B": "Ophthalmic artery",
+        "C": "Ophthalmic veins",
+        "D": "Maxillary nerve",
+        "E": "Long ciliary nerve"
+      },
+      "answer": "C",
+      "explanation": "C is the only possible answer, but keep in mind the inferior branch of inferior ophthalmic vein traverses the inferior orbital fissure to drain into pterygoid plexus within the pterygopalatine fossa.\nMe: I have seen this question so many times it’s so boring"
+    },
+    "14-15 MEDU3300 Final Q56": {
+      "year": "2014-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 56,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Trochlear nerve is responsible for",
+      "options": {
+        "A": "Abduction and extorsion of eye",
+        "B": "Depression and abduction of eye",
+        "C": "Depression and adduction of eye",
+        "D": "Elevation and adduction of eye",
+        "E": "Elevation and extorsion of eye"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "14-15 MEDU3300 Final Q60": {
+      "year": "2014-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 60,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Complete lesion of right oculomotor nerve leads to",
+      "options": {
+        "A": "Absence of corneal reflex",
+        "B": "Impairment of lacrimal secretion",
+        "C": "Pupillary constriction",
+        "D": "Ptosis on right side",
+        "E": "Elevation of right eye"
+      },
+      "answer": "D",
+      "explanation": "CN III supplies ipsilateral extra-ocular muscles, unlike CN IV. This is because CN IV will decussate at posterior border of rostral pons to supply contralateral SO. Hence, if the question becomes lesion of right CN IV, then the motor deficit will be in left eye.\nMe: Note that corneal reflex is mediated by CNV & VII. More about that in neuroanatomy!"
+    },
+    "15-16 MEDU3300 Final Q2": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following ganglia supply parasympathetic innervation to the lacrimal gland?",
+      "options": {
+        "A": "Otic",
+        "B": "Geniculate",
+        "C": "Pterygopalatine",
+        "D": "Submandibular",
+        "E": "Ciliary"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "15-16 MEDU3300 Final Q4": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following nerves is not a branch of the ophthalmic nerve?",
+      "options": {
+        "A": "Nasociliary",
+        "B": "Supraorbital",
+        "C": "Nasopalatine",
+        "D": "Infra-trochlear",
+        "E": "Anterior ethmoidal"
+      },
+      "answer": "C",
+      "explanation": "Branches: frontal, nasociliary, lacrimal; supraorbital is branch of frontal; infratrochlear, ant. ethmoidal is branch of nasociliary; nasopalatine is branch of maxillary"
+    },
+    "15-16 MEDU3300 Final Q59": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 59,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "What is false about the parasympathetic pathway to the lacrimal gland?",
+      "options": {
+        "A": "Presynaptic fibers run in facial nerve",
+        "B": "Postsynaptic fibers run in maxillary nerve in its proximal course",
+        "C": "Preganglionic fibres travel to postganglionic parasympathetic within sphenoid bone",
+        "D": "Preganglionic fibres to postganglionic parasympathetic within canal",
+        "E": "None of the above"
+      },
+      "answer": "E",
+      "explanation": "A is true as PSNS presynaptic fibres run in the nervus intermedius of CN VII and then greater petrosal nerve towards the pterygopalatine ganglion. B is also true as postganglionic PSNS fibres run in zygomatic and zygomaticotemporal nerves towards the lacrimal nerve, it still has to traverse the matter of maxillary nerve to get into zygomatic nerve after leaving pteryopalatine ganglion. C and D are true because hiatus and groove of greater petrosal nerve is on the petrous part of temporal bone, while the Pterygoid canal for Vidian nerve (Union of greater and deep petrosal nerves) is within the sphenoid bone, just below root of medial pterygoid plate.\nMe: Poor wording in the options\n\n![](img/15-16_MEDU3300_Final_Q59_1796052405335.png)"
+    },
+    "16-17 MEDU3300 Test Q5": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A tumour at the apex of the orbit would likely to compromise the function of:",
+      "options": {
+        "A": "Superior alveolar nerve",
+        "B": "Frontal nerve",
+        "C": "Buccal nerve",
+        "D": "greater petrosal nerve",
+        "E": "greater palatine nerve"
+      },
+      "answer": "B",
+      "explanation": "superior alveolar V2\nfrontal V1\nbuccal V3\ngreater petrosal VII\ngreater palatine V2"
+    },
+    "16-17 MEDU3300 Final Q1": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Shingles in the forehead and upper eyelid, which nerve is affected?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Frontal nerve",
+        "C": "Zygomatic nerve",
+        "D": "Mental nerve",
+        "E": "Infraorbital nerve"
+      },
+      "answer": "B",
+      "explanation": "frontal n. is br. of ophthalmic n. V1\nShingles refers to the skin rash caused by herpes zoster virus, which spreads along sensory nerves to cause skin infection in dermatome of the infected nerve. So, this question is equal to asking which nerve supplies the forehead and upper eyelid. Obviously it must be branches from ophthalmic nerve, and frontal nerve is still the best answer if nasociliary and lacrimal nerves are also present in the choices. This is because frontal nerve will give rise to supratrochlear (Medial) and supra-orbital nerves which supply most region of the forehead, wile lacrimal and nasociliary nerves only supply minor portion of skin near the orbit.\nMe: hardest thing about this question is knowing the meaning of the word ‘shingles’."
+    },
+    "17-18 MEDU3300 Test Q1": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A tumour at orbital apex would likely compromise the function of:",
+      "options": {
+        "A": "Superior alveolar nerve",
+        "B": "Frontal nerve",
+        "C": "Buccal nerve",
+        "D": "Greater petrosal nerve",
+        "E": "Greater palatine nerve"
+      },
+      "answer": "B",
+      "explanation": "Orbital apex is the optic canal, which is also very near to the attachment of common tendinous ring of extra-ocular muslces."
+    },
+    "17-18 MEDU3300 Final Q29": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 29,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A boy plays football and gets hit in the face, fracturing a bone in the middle of medial orbital wall. Which bone is most likely to fracture? (Sth like that)",
+      "options": {
+        "A": "Maxilla",
+        "B": "Zygomatic",
+        "C": "Ethmoid",
+        "D": "Sphenoid",
+        "E": "Nasal"
+      },
+      "answer": "C",
+      "explanation": "This “medial orbital wall of ethmoid” has a much more professional name, it is also called the lamina papyracea, which means plate of papyrus (紙莎草 which ancient Egyptians used to make paper) owing to its very thin nature. You can appreciate such thin bony plate during dissection or in the radiological imaging of orbit. The lamina papyracea is commonly fractured in head trauma due to its thin nature.\nMe: Nice explanation by rodman, I didn’t know about the lamina papyracea."
+    },
+    "18-19 MEDU3300 Test Q3": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Tumor at the apex of the orbit would compromise the function of",
+      "options": {
+        "A": "Superior alveolar nerve",
+        "B": "Frontal nerve",
+        "C": "Buccal nerve",
+        "D": "Greater petrosal nerve",
+        "E": "Greater palatine nerve"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q1": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Shingles In forehead and upper eyelid, which nerve is infected?",
+      "options": {
+        "B": "Infraorbital nerve",
+        "C": "Frontal nerve",
+        "D": "Zygomatic nerve",
+        "E": "Mental nerve"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Test Q9": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which nerve will be affected if there is a tumor at the apex of the orbit?",
+      "options": {
+        "A": "Buccal nerve",
+        "B": "Frontal nerve",
+        "C": "Inferior alveolar nerve",
+        "D": "Greater palatine nerve",
+        "E": "Greater petrosal nerve"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Final Q14": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following passes through inferior orbital fissure?",
+      "options": {
+        "A": "Inferior ophthalmic vein",
+        "B": "Infratrochlear nerve",
+        "C": "Nasopalatine nerve",
+        "D": "Posterior superior alveolar nerve",
+        "E": "Sphenopalatine artery"
+      },
+      "answer": "A",
+      "explanation": "Infratrochlear nerve is a branch of frontal and ophthalmic nerves, hence its fibres will leave at superior orbital fissure eventually.\n\nhttps://radiopaedia.org/articles/inferior-orbital-fissure-contents-mnemonic?lang=us\nMnemonic: “Inferior Orbit Gets Infra-Orbital Nerves and VeinZ”\nIO: inferior ophthalmic vein (tributary to both pterygoid venous plexus and cavernous sinus)\nG: ganglionic branches from pterygopalatine ganglion to maxillary division of trigeminal nerve\nION: infra-orbital nerve (branch CN V2)\nA: infra-orbital artery (branch maxillary artery)\nV: infra-orbital vein (drains inferior orbit, communicates with inferior ophthalmic vein, tributary to pterygoid venous plexus)\nZ: zygomatic nerve (branch CN V2)"
+    },
+    "20-21 MEDU3300 Test Q13": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following ganglion contains parasympathetic fibers that innervate the lacrimal gland?",
+      "options": {
+        "A": "Otic",
+        "B": "Pterygopalatine",
+        "C": "Submandibular",
+        "D": "Ciliary",
+        "E": "Geniculate"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "20-21 MEDU3300 Test Q18": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A patient experiences shingles in the forehead and eyelid. Which nerve is most likely under lesion?",
+      "options": {
+        "A": "facial nerve",
+        "B": "frontal nerve",
+        "C": "infraorbital nerve",
+        "D": "mental nerve",
+        "E": "zygomatic nerve"
+      },
+      "answer": "B",
+      "explanation": "frontal n. is a branch of ophthalmic n. (CN V1)"
+    },
+    "20-21 MEDU3300 Final Q3": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following passes through the inferior orbital fissure?",
+      "options": {
+        "A": "Inferior ophthalmic vein",
+        "B": "Infratrochlear nerve",
+        "C": "Nasopalatine nerve",
+        "D": "Posterior superior alveolar nerve",
+        "E": "Sphenopalatine artery"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Final Q3": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Regarding the autonomic supply of the lacrimal gland, the nerve that is farthest away from the gland where both sympathetic and parasympathetic fibers may be found together is",
+      "options": {
+        "A": "Greater petrosal nerve",
+        "B": "Nasociliary nerve",
+        "C": "Nerve to pterygoid canal",
+        "D": "Pterygopalatine ganglion",
+        "E": "Zygomatic nerve"
+      },
+      "answer": "C",
+      "explanation": "This is quite difficult if you see it for the first time. Nerve to pterygoid canal (Vidian nerve) and zygomatic nerve are in fact the only nerves here that contain both SNS and PSNS fibres. SNS fibres of them come from the deep petrosal nerve that arises from ICA plexus, while PSNS fibres come from the greater petrosal nerve that arises from nervus intermedius of CN VII and geniculate ganglion.\nThe greater petrosal nerve is given out in the tympanic cavity and returns to the middle cranial fossa via its hiatus and runs on the cranial floor towards the foramen lacerum. Deep petrosal nerve runs along with ICA and its plexus in the carotid canal, which emerges in the middle cranial fossa very near to the lacerum. The two nerves then traverse the cartilage of foramen lacerum to merge into nerve to pterygoid canal (Vidian nerve), to run within the pterygoid canal at the base of medial pterygoid plate. The nerve enters the pterygopalatine fossa and ends at the ganglion. The ANS fibres then reach the lacrimal nerve (V1) first via the zygomatic nerve (V2), then via the communication branch from zygomaticotemporal nerve.\nThe close relationship of greater and deep petrosal nerves explains why the groove for greater petrosal nerve spans between its hiatus and foramen lacerum, why exit of carotid canal is so close to foramen lacerum, and why opening of pterygoid canal is just below the lacerum. Anatomy makes sense if you are astute enough to observe closely!\nMe: I don’t see why this would be difficult, just memorize the figure in the lecture slides, as simple as that!"
+    },
+    "22-23 MEDU3300 Test Q3": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Damage to the sympathetic fibres supplying the eyeball can impair the function of dilator pupillae. If the nerve carrying these fibres is damaged at the point where it first enters the orbit, which of the following symptoms is most likely to arise as well?",
+      "options": {
+        "A": "Altered sensation of the nose",
+        "B": "Decreased lacrimation",
+        "C": "Eye movement paralysis",
+        "D": "Sphincter pupillae dysfunction",
+        "E": "Unilateral blindness"
+      },
+      "answer": "A",
+      "explanation": "Oh, I love this question, as you really need to think about the branches of ophthalmic nerve and ANS supply of eyeball to get the correct answer, yet the question is straightforward without any trick. First, you have to know that long ciliary nerve is the SNS supply to the dilator pupillae, and it arises from the nasociliary nerve. As the question states that the nerve is injured at the point where it enters the orbit, then the site of injury would be nasociliary nerve which enters the orbit via SOF and common tendinous ring of Zinn, but not the long ciliary nerve.\n\nThen we move on to consider other branches of nasociliary nerve, which contains the infratrochlear, anterior and posterior ethmoidal nerves. Intratrochlear nerve is rather minor and only supplies the sensation over a small medial region around the orbit superior to the canthus (Angle of eye). Anterior and posterior ethmoidal nerves supply the sensation over ethmoid and sphenoidal sinuses. However, there is one special branch that answers this question. The anterior ethmoidal nerve traverses the anterior ethmoidal foramina to the root of nose, then terminates as the external nasal nerve that supplies the external aspect of nose at its midline portion (Lateral wing parts are by branches of maxillary nerve). Hence, A is the correct answer.\n\nB is wrong as lacrimation is mediated by lacrimal nerve instead of nasociliary nerve. C and D are wrong as CN III, IV and VI are not affected. However, if the question changes into PSNS supply of sphincter pupillae, then C would be correct (Although superior rectus and LPS are spared as they are supplied by superior branch of CN III, but not the inferior branch like sphincter pupillae, MR, IO and IR). E is wrong as optic nerve is not injured."
+    },
+    "22-23 MEDU3300 Final Q3": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A patient suffers from a Schwann cell tumour in the pterygoid canal, which of the following nerve fibres is affected?",
+      "options": {
+        "A": "Preganglionic parasympathetic fibres from facial nerve",
+        "B": "Preganglionic parasympathetic fibres from glossopharyngeal nerve",
+        "C": "Postganglionic parasympathetic fibres from pterygopalatine ganglion",
+        "D": "Postganglionic sympathetic fibres from stellate ganglion",
+        "E": "Taste fibres from posterior 1/3 of tongue"
+      },
+      "answer": "A",
+      "explanation": "Pterygoid canal transmits the Vidian nerve as the union of deep and greater petrosal nerves. Therefore, it contains preganglionic PSNS fibres from CN VII (Greater), and postganglionic SNS fibres from ICA plexus (Deeper). Preganglionic PSNS fibres then synapse at pterygopalatine ganglion to mix with branches of maxillary nerve. B is wrong as PSNS fibres from CN IX do not travel in pterygoid canal. C is wrong as it should be “towards” pterygopalatine ganglion. D is wrong as SNS fibres from stellate ganglion are distributed along C7-T1 nerves and vertebral artery instead, and it should be superior cervical ganglion for D to be correct. E is wrong as it is transmitted via CN IX."
+    },
+    "22-23 MEDU3300 Final Q4": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Complete lesion of oculomotor nerve will lead to:",
+      "options": {
+        "A": "Eyeball elevation",
+        "B": "Pupil dilated",
+        "C": "Eyeball adducted",
+        "D": "Impaired tear secretion",
+        "E": "Partial drooping of eyelid"
+      },
+      "answer": "B",
+      "explanation": "Complete lesion of CN III causes the characteristic down-and-out pupil sign as only the actions of superior oblique (Abduction and depression by CN IV) and medial rectus (Abduction by CN VI) remain. Also, absence of PSNS supply to sphincter pupillae causes mydriasis, which is a useful clinical sign to infer midbrain compression by temporal lobe due to increased intracranial pressure. Complete ptosis occurs due to lack of innervation to levator palpebrae superioris by CN III itself, and superior tarsal muscle by SNS fibres distributed along superior division of CN III. Tear secretion will not be affected as it is mediated by lacrimal nerve (V1) in the orbit, zygomatic nerve (V2), pterygopalatine ganglion, and PSNS fibres from greater petrosal nerve (VII)."
+    },
+    "22-23 MEDU3300 Final Q5": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "The trochlear nerve is responsible for:",
+      "options": {
+        "A": "adduction of eye",
+        "B": "depression of eye",
+        "C": "elevation of eye",
+        "D": "extortion of eye",
+        "E": "none of the above"
+      },
+      "answer": "B",
+      "explanation": "Superior oblique is responsible for depression, abduction and intorsion of eye."
+    },
+    "23-24 MEDU3300 Final Q4": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Patient suffering from sudden and profound loss of vision in a single eye. Retinal examination reveals overall pale appearance with a deep red spot on fovea. Apart from embolism, what is the possible cause of such condition?",
+      "options": {
+        "A": "Aneurysm",
+        "B": "Arteritis",
+        "C": "Carcinoma",
+        "D": "Infection",
+        "E": "Trauma"
+      },
+      "answer": "B",
+      "explanation": "Central artery of retina is being affected in this lesion. Beside embolism, it can be affected by giant cell arteritis (GCA), which is a type of vasculitis commonly affecting medium/large-sized arteries in the head. (You will learn it more in MED4 ACP).\nMe: Somehow Chris see included this in his lecture slides, I guess it really is just hard fact."
+    },
+    "23-24 MEDU3300 Final Q5": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A middle-aged woman was accidentally struck on the face. MRI scan showed a bone fracture at the middle part of the medial orbital wall. A nerve is found to be damaged. Sensory innervation of which of the following structure is most likely affected.",
+      "options": {
+        "A": "Upper forehead",
+        "B": "Cornea",
+        "C": "Maxillary teeth",
+        "D": "Nasal cavity",
+        "E": "Lower eyelid"
+      },
+      "answer": "D",
+      "explanation": "Anterior and posterior ethmoidal nerves are damaged in the fracture of lamina papyracea (Medial wall of orbit). Anterior ethmoidal nerve supplies the anterosuperior aspect of nasal cavity, including lateral wall and septum. The terminal branch, i.e. external nasal nerve, supplies a small region of skin over dorsum and apex of the nose near midline."
+    },
+    "23-24 MEDU3300 Final Q26": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 26,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Facial laceration, patient presents with dilated pupil, loss of most eye movements on right, no other motor or sensory loss(?), fracture in xx and orbit. The nerve passing through which of the following structures is most likely damaged?",
+      "options": {
+        "A": "Foramen ovale",
+        "B": "Foramen rotundum",
+        "D": "Stylomastoid foramen",
+        "E": "Superior orbital fissure"
+      },
+      "answer": "E",
+      "explanation": "Obviously CN III, IV and VI are damaged in this case.\nMe: Quite hard to precisely localize the lesion in this case…"
+    },
+    "24-25 MEDU3300 Test Q3": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A boy was hit on the face by a ball when he was playing soccer. A CT scan shows a fracture in the middle part of the medial wall of the orbit. Which of the bones is most likely fractured?",
+      "options": {
+        "A": "Ethmoid",
+        "B": "Maxillary",
+        "C": "Nasal",
+        "D": "Zygomatic",
+        "E": "Sphenoid"
+      },
+      "answer": "A",
+      "explanation": "This is a fracture of the lamina papyracea, which is the thin medial wall of orbit formed by the ethmoid. Note that the ethmoid is more accurately described as the ‘posterior part’ of the medial wall of orbit. I would say that the lacrimal bone occupies the ‘middle part’ and the maxillary bone occupies the most anterior part. However, since lacrimal bone is not an option, A must be correct."
+    },
+    "24-25 MEDU3300 Final Q3": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "A 45-year old patient presented with drooping of right eyelid (ptosis). Which of the following symptoms should also be presented if the underlying cause is the paralysis of superior tarsal muscle?",
+      "options": {
+        "A": "bilateral ptosis",
+        "B": "complete closure of eye",
+        "C": "Inability to abduct eye",
+        "D": "inability move eye superiorly in an adducted position",
+        "E": "miosis of the same eye"
+      },
+      "answer": "E",
+      "explanation": "Horner syndrome"
+    },
+    "24-25 MEDU3300 Final Q4": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Regarding autonomic supply of lacrimal gland, the nervous tissue furthest to the gland carrying sympathetic and parasympathetic supply is which?",
+      "options": {
+        "A": "great petrosal nerve",
+        "B": "nasociliary nerve",
+        "C": "nerve of pterygoid canal",
+        "D": "pterygopalatine ganglion",
+        "E": "zygomatic nerve"
+      },
+      "answer": "C",
+      "explanation": "This question is essentially asking about where the sympathetic and parasympathetic supply of the lacrimal gland merge together. (greater petrosal = parasympathetic, deep petrosal = sympathetic; greater + deep = nerve of pterygoid canal)"
+    },
+    "24-25 MEDU3300 Final Q5": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Right eye can't look up, abducted and depressed during resting position. Which is the cause?",
+      "options": {
+        "A": "Oculomotor nerve",
+        "B": "Trochlear nerve",
+        "C": "Abducens nerve",
+        "D": "Myasthenia gravis",
+        "E": "Thyroid eye disease"
+      },
+      "answer": "A",
+      "explanation": "Classic ‘down-and-out’ oculomotor nerve palsy."
+    },
+    "24-25 MEDU3300 Final Q24": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 24,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following is a branch of the facial nerve conveying secretomotor fibres to the lacrimal gland?",
+      "options": {
+        "A": "Chorda tympani",
+        "B": "Deep petrosal nerve",
+        "C": "Greater petrosal nerve",
+        "D": "Lacrimal nerve",
+        "E": "Lesser petrosal nerve"
+      },
+      "answer": "C",
+      "explanation": "I feel like this question has been asked directly or indirectly so many times in this paper."
+    },
+    "25-26 MEDU3300 Final Q3": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Which of the following represents the physical transfer of lacrimal secretomotor fibres from the maxillary nerve to the ophthalmic nerve",
+      "options": {
+        "A": "Greater Petrosal Nerve",
+        "B": "Deep Petrosal Nerve",
+        "C": "Communicating branch from the zygomaticotemporal nerve",
+        "D": "Infraorbital nerve",
+        "E": "Long ciliary nerve"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q4": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Unilateral lacrimal overflow is most likely caused by obstruction at the entry of tears into the lacrimal drainage apparatus. Which structure is obstructed?",
+      "options": {
+        "A": "Lacrimal canaliculi",
+        "B": "Lacrimal caruncle",
+        "C": "Lacrimal punctum",
+        "D": "Plica semilunaris",
+        "E": "Nasolacrimal duct"
+      },
+      "answer": "C",
+      "explanation": "This question is cited from a random slide in Chris See’s Orbit lecture, punctum is the hole for the drainage, which might be a more accurate answer than Nasolacrimal duct (which is not wrong either…); whilst caruncle refers to the skin specified for secreting sebum for lubrication purposes"
+    },
+    "25-26 MEDU3300 Final Q5": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Orbit",
+      "question": "Fracture of superolateral aspect of orbit, common tendinous ring unaffected. Which nerve is most likely to be damaged?",
+      "options": {
+        "A": "Frontal nerve",
+        "B": "Nasociliary nerve",
+        "C": "Superior branch of oculomotor nerve",
+        "D": "Inferior branch of oculomotor nerve",
+        "E": "Abducens Nerve"
+      },
+      "answer": "A",
+      "explanation": "Most discerning detail in this question is ‘the common tendinous ring is unaffected’\nInside the ring: Superior and Inferior division of the occulomotor nerve, nasociliary\nOutside the ring: Frontal nerve, lacrimal nerve and trochlear nerve"
     }
   }
 }
