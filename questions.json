@@ -4479,7 +4479,8 @@
             "13-14 MEDU3300 Test Q8",
             "13-14 MEDU3300 Final Q10",
             "13-14 MEDU3300 Final Q15",
-            "13-14 MEDU3300 Final Q26"
+            "13-14 MEDU3300 Final Q26",
+            "13-14 MEDU3300 Final Q12"
           ],
           "2014-15": [
             "14-15 MEDU3300 Final Q53",
@@ -4497,7 +4498,11 @@
             "15-16 MEDU3300 Final Q59",
             "15-16 MEDU3300 Test Q9",
             "15-16 MEDU3300 Test Q10",
-            "15-16 MEDU3300 Test Q16"
+            "15-16 MEDU3300 Test Q16",
+            "15-16 MEDU3300 Test Q15",
+            "15-16 MEDU3300 Final Q1",
+            "15-16 MEDU3300 Final Q7",
+            "15-16 MEDU3300 Final Q27"
           ],
           "2016-17": [
             "16-17 MEDU3300 Test Q14",
@@ -4505,7 +4510,9 @@
             "16-17 MEDU3300 Final Q52",
             "16-17 MEDU3300 Test Q5",
             "16-17 MEDU3300 Final Q1",
-            "16-17 MEDU3300 Final Q53"
+            "16-17 MEDU3300 Final Q53",
+            "16-17 MEDU3300 Test Q9",
+            "16-17 MEDU3300 Final Q3"
           ],
           "2017-18": [
             "17-18 MEDU3300 Test Q7",
@@ -4515,7 +4522,9 @@
             "17-18 MEDU3300 Final Q44",
             "17-18 MEDU3300 Test Q1",
             "17-18 MEDU3300 Final Q29",
-            "17-18 MEDU3300 Final Q20"
+            "17-18 MEDU3300 Final Q20",
+            "17-18 MEDU3300 Test Q9",
+            "17-18 MEDU3300 Final Q38"
           ],
           "2018-19": [
             "18-19 MEDU3300 Test Q14",
@@ -4524,14 +4533,20 @@
             "18-19 MEDU3300 Final Q38",
             "18-19 MEDU3300 Test Q3",
             "18-19 MEDU3300 Final Q1",
-            "18-19 MEDU3300 Final Q23"
+            "18-19 MEDU3300 Final Q23",
+            "18-19 MEDU3300 Final Q2",
+            "18-19 MEDU3300 Final Q40",
+            "18-19 MEDU3300 Final Q58"
           ],
           "2019-20": [
             "19-20 MEDU3300 Test Q8",
             "19-20 MEDU3300 Test Q11",
             "19-20 MEDU3300 Final Q1",
             "19-20 MEDU3300 Test Q9",
-            "19-20 MEDU3300 Final Q14"
+            "19-20 MEDU3300 Final Q14",
+            "19-20 MEDU3300 Test Q4",
+            "19-20 MEDU3300 Final Q2",
+            "19-20 MEDU3300 Final Q17"
           ],
           "2020-21": [
             "20-21 MEDU3300 Test Q2",
@@ -4539,7 +4554,12 @@
             "20-21 MEDU3300 Final Q2",
             "20-21 MEDU3300 Test Q13",
             "20-21 MEDU3300 Test Q18",
-            "20-21 MEDU3300 Final Q3"
+            "20-21 MEDU3300 Final Q3",
+            "20-21 MEDU3300 Test Q1",
+            "20-21 MEDU3300 Test Q5",
+            "20-21 MEDU3300 Test Q19",
+            "20-21 MEDU3300 Final Q18",
+            "20-21 MEDU3300 Final Q21"
           ],
           "2021-22": [
             "21-22 MEDU3300 Test Q1",
@@ -4550,7 +4570,10 @@
             "21-22 MEDU3300 Final Q3",
             "21-22 MEDU3300 Final Q4",
             "21-22 MEDU3300 Final Q6",
-            "21-22 MEDU3300 Final Q7"
+            "21-22 MEDU3300 Final Q7",
+            "21-22 MEDU3300 Test Q4",
+            "21-22 MEDU3300 Final Q5",
+            "21-22 MEDU3300 Final Q18"
           ],
           "2022-23": [
             "22-23 MEDU3300 Test Q1",
@@ -4562,7 +4585,13 @@
             "22-23 MEDU3300 Final Q4",
             "22-23 MEDU3300 Final Q5",
             "22-23 MEDU3300 Final Q7",
-            "22-23 MEDU3300 Final Q8"
+            "22-23 MEDU3300 Final Q8",
+            "22-23 MEDU3300 Test Q7",
+            "22-23 MEDU3300 Test Q8",
+            "22-23 MEDU3300 Final Q6",
+            "22-23 MEDU3300 Final Q9",
+            "22-23 MEDU3300 Final Q10",
+            "22-23 MEDU3300 Final Q11"
           ],
           "2023-24": [
             "23-24 MEDU3300 Test Q1",
@@ -4576,7 +4605,13 @@
             "23-24 MEDU3300 Final Q4",
             "23-24 MEDU3300 Final Q5",
             "23-24 MEDU3300 Final Q26",
-            "23-24 MEDU3300 Test Q4"
+            "23-24 MEDU3300 Test Q4",
+            "23-24 MEDU3300 Final Q6",
+            "23-24 MEDU3300 Final Q8",
+            "23-24 MEDU3300 Final Q10",
+            "23-24 MEDU3300 Test Q5",
+            "23-24 MEDU3300 Final Q7",
+            "23-24 MEDU3300 Final Q9"
           ],
           "2024-25": [
             "24-25 MEDU3300 Test Q2",
@@ -4587,7 +4622,15 @@
             "24-25 MEDU3300 Final Q3",
             "24-25 MEDU3300 Final Q4",
             "24-25 MEDU3300 Final Q5",
-            "24-25 MEDU3300 Final Q24"
+            "24-25 MEDU3300 Final Q24",
+            "24-25 MEDU3300 Test Q5",
+            "24-25 MEDU3300 Final Q6",
+            "24-25 MEDU3300 Final Q8",
+            "24-25 MEDU3300 Test Q4",
+            "24-25 MEDU3300 Final Q7",
+            "24-25 MEDU3300 Final Q9",
+            "24-25 MEDU3300 Final Q10",
+            "24-25 MEDU3300 Final Q27"
           ],
           "2025-26": [
             "Extra MEDU3300 Skull Q12",
@@ -4597,7 +4640,17 @@
             "25-26 MEDU3300 Final Q2",
             "25-26 MEDU3300 Final Q3",
             "25-26 MEDU3300 Final Q4",
-            "25-26 MEDU3300 Final Q5"
+            "25-26 MEDU3300 Final Q5",
+            "25-26 MEDU3300 Test Q4",
+            "25-26 MEDU3300 Final Q6",
+            "25-26 MEDU3300 Final Q7",
+            "25-26 MEDU3300 Final Q8",
+            "25-26 MEDU3300 Final Q27",
+            "25-26 MEDU3300 Final Q33",
+            "25-26 MEDU3300 Test Q3",
+            "25-26 MEDU3300 Test Q5",
+            "25-26 MEDU3300 Final Q9",
+            "25-26 MEDU3300 Final Q10"
           ],
           "unclassified": [
             "Extra MEDU3300 Skull Q1",
@@ -4647,7 +4700,13 @@
             "Extra MEDU3300 Neck Q16",
             "Extra MEDU3300 Neck Q17",
             "Extra MEDU3300 Neck Q18",
-            "Extra MEDU3300 Neck Q19"
+            "Extra MEDU3300 Neck Q19",
+            "Extra MEDU3300 Neck Q20",
+            "Extra MEDU3300 Neck Q21",
+            "Extra MEDU3300 Neck Q22",
+            "Extra MEDU3300 Neck Q23",
+            "Extra MEDU3300 Neck Q24",
+            "Extra MEDU3300 Neck Q25"
           ]
         },
         "byTopic": {
@@ -4692,7 +4751,66 @@
             "21-22 MEDU3300 Final Q7",
             "22-23 MEDU3300 Final Q7",
             "22-23 MEDU3300 Final Q8",
-            "23-24 MEDU3300 Test Q4"
+            "23-24 MEDU3300 Test Q4",
+            "23-24 MEDU3300 Final Q6",
+            "23-24 MEDU3300 Final Q8",
+            "23-24 MEDU3300 Final Q10",
+            "24-25 MEDU3300 Test Q5",
+            "24-25 MEDU3300 Final Q6",
+            "24-25 MEDU3300 Final Q8",
+            "25-26 MEDU3300 Test Q4",
+            "25-26 MEDU3300 Final Q6",
+            "25-26 MEDU3300 Final Q7",
+            "25-26 MEDU3300 Final Q8",
+            "25-26 MEDU3300 Final Q27",
+            "25-26 MEDU3300 Final Q33",
+            "Extra MEDU3300 Neck Q20",
+            "Extra MEDU3300 Neck Q21",
+            "Extra MEDU3300 Neck Q22",
+            "Extra MEDU3300 Neck Q23",
+            "Extra MEDU3300 Neck Q24",
+            "Extra MEDU3300 Neck Q25",
+            "13-14 MEDU3300 Final Q12",
+            "15-16 MEDU3300 Test Q15",
+            "15-16 MEDU3300 Final Q1",
+            "15-16 MEDU3300 Final Q7",
+            "15-16 MEDU3300 Final Q27",
+            "16-17 MEDU3300 Test Q9",
+            "16-17 MEDU3300 Final Q3",
+            "17-18 MEDU3300 Test Q9",
+            "17-18 MEDU3300 Final Q38",
+            "18-19 MEDU3300 Final Q2",
+            "18-19 MEDU3300 Final Q40",
+            "18-19 MEDU3300 Final Q58",
+            "19-20 MEDU3300 Test Q4",
+            "19-20 MEDU3300 Final Q2",
+            "19-20 MEDU3300 Final Q17",
+            "20-21 MEDU3300 Test Q1",
+            "20-21 MEDU3300 Test Q5",
+            "20-21 MEDU3300 Test Q19",
+            "20-21 MEDU3300 Final Q18",
+            "20-21 MEDU3300 Final Q21",
+            "21-22 MEDU3300 Test Q4",
+            "21-22 MEDU3300 Final Q5",
+            "21-22 MEDU3300 Final Q18",
+            "22-23 MEDU3300 Test Q7",
+            "22-23 MEDU3300 Test Q8",
+            "22-23 MEDU3300 Final Q6",
+            "22-23 MEDU3300 Final Q9",
+            "22-23 MEDU3300 Final Q10",
+            "22-23 MEDU3300 Final Q11",
+            "23-24 MEDU3300 Test Q5",
+            "23-24 MEDU3300 Final Q7",
+            "23-24 MEDU3300 Final Q9",
+            "24-25 MEDU3300 Test Q4",
+            "24-25 MEDU3300 Final Q7",
+            "24-25 MEDU3300 Final Q9",
+            "24-25 MEDU3300 Final Q10",
+            "24-25 MEDU3300 Final Q27",
+            "25-26 MEDU3300 Test Q3",
+            "25-26 MEDU3300 Test Q5",
+            "25-26 MEDU3300 Final Q9",
+            "25-26 MEDU3300 Final Q10"
           ],
           "Orbit": [
             "Extra MEDU3300 Orbit Q1",
@@ -42822,7 +42940,7 @@
         "E": "The clavicle head of the SCM has displaced to a medial position"
       },
       "answer": "C",
-      "explanation": "Answer provided by ah sai (updated, 2024)\nMe: I have discussed this question with Ah Sai again. He said that when prof. Kwong was still in charge of teaching, the model answer was indeed B (as provided by rodman in previous sources). However, more recently since Maria is in charge, Ah Sai and her have discussed this question again, and Maria inclined towards C as the best answer. Ah sai said that he has since changed the model answer to C in the question bank.\n\nOLD Explanation from ah sai (which explains why the OLD answer is B)\nThe key point is to identify the structure close to phrenic nerve\nFor B, the membranous prevertebral fascia as the vertebral a. ascends through the transverse foramina of C6 to C1.\nAs the phrenic nerve descends on the surface of anterior scalene muscle, it must be surrounded by prevertebral fascia. Thus if there is damage to prevertebral fascia, it will cause phrenic nerve injury\n\nExplanation from Rodman (which explains why the OLD answer is B)\nTo make it simple, inferior part of phrenic nerve descends in the vertebral artery triangle between longus colli and anterior scalene after it emerges from medial border of anterior scalene, and will be bound within the prevertebral fascia like the sympathetic trunk. So, interruption of prevertebral fascia at vertebral artery triangle will also be likely to damage the phrenic nerve to cause diaphragm paralysis. However, this region is already in the anterior triangle, so the injury is caused by indirect injury to there, by stretching the prevertebral fascia covering both posterior and anterior triangles.\n\nA is obviously wrong as accessory nerve injury will just cause SCM and trapezius paralysis. C is too vague. D should be referring to the dorsal scapular, suprascapular arteries and costocervical trunk emerging from subclavian artery along brachial plexus. This may not cause any functional consequence as scapular anastomosis will compensate for the reduced blood supply to scapular muscles. However, the hemorrhage may press on brachial plexus to cause paralysis and pain over upper limb. Phrenic nerve is too proximal to be affected here. E is wrong as SCM is too superficial to affect the phrenic nerve descending between subclavian artery and 1st rib.\n\n![](img/16-17_MEDU3300_Final_Q53_1796126346718.jpeg)\n![](img/16-17_MEDU3300_Final_Q53_1796126350413.png)\n![](img/16-17_MEDU3300_Final_Q53_1796126355053.png)\n\nMe: Not sure if I agree entirely with Ah Sai and Rodman. I think C is also a very probable answer, and I will attempt to explain why. An artery 3cm above the clavicle could be referring to the subclavian artery, which, according to maria, is indeed 2 – 3cm above the clavicle. However, it could also be referring to the suprascapular artery or the transverse cervical artery, which is also approximately 3cm above the clavicle (Ah Sai said that transverse cervical artery would be a better choice here). In Maria’s slides (2024 – 25 version, neck II, slide 25), she mentioned that the phrenic nerve ‘could be clamped by the two arteries running transversely on its surface against the scalenus anterior’, the two arteries likely being the suprascapular and transverse cervical arteries.\n![](img/16-17_MEDU3300_Final_Q53_1796126365889.png)\nRefer to the figure (from Grant’s atlas of anatomy) below to understand the relation between the two arteries and the phrenic nerve.\n\nIf the (a branch of the) transverse cervical artery (verified by Ah Sai) is fixed to a stretched condition, it could probably compress on the phrenic nerve, causing hemidiaphragmatic paralysis.\nAnother thing to note is that, in option B, ‘The membrane at the base of the neck’ is such a weird phrasing. Prevertebral fascia is a fascial layer, and it is not just present at the base of the neck, so I don’t see why the question setter would refer to it as ‘membrane’. When I first tried this question, my instinctive thought about the identity of the ‘membrane’ is in fact the suprapleural membrane (sibson’s fascia), which anchors the cervical pleura to the C7 transverse process. It is exactly at the root of neck covering the apex of lung, and it lies just beneath the subclavian artery. The vertebral artery ascends postero-superiorly on its surface. The membrane was described in Maria’s slides as well (2024 – 25 version, neck II, slide 24). If the ‘membrane at the base of the neck’ is actually referring to the suprapleural membrane, the B would be wrong. (Ah sai says this is irrelevant)"
+      "explanation": "Answer provided by ah sai (updated, 2024)\nMe: I have discussed this question with Ah Sai again. He said that when prof. Kwong was still in charge of teaching, the model answer was indeed B (as provided by rodman in previous sources). However, more recently since Maria is in charge, Ah Sai and her have discussed this question again, and Maria inclined towards C as the best answer. Ah sai said that he has since changed the model answer to C in the question bank.\n\nOLD Explanation from ah sai (which explains why the OLD answer is B)\nThe key point is to identify the structure close to phrenic nerve\nFor B, the membranous prevertebral fascia as the vertebral a. ascends through the transverse foramina of C6 to C1.\nAs the phrenic nerve descends on the surface of anterior scalene muscle, it must be surrounded by prevertebral fascia. Thus if there is damage to prevertebral fascia, it will cause phrenic nerve injury\n\nExplanation from Rodman (which explains why the OLD answer is B)\nTo make it simple, inferior part of phrenic nerve descends in the vertebral artery triangle between longus colli and anterior scalene after it emerges from medial border of anterior scalene, and will be bound within the prevertebral fascia like the sympathetic trunk. So, interruption of prevertebral fascia at vertebral artery triangle will also be likely to damage the phrenic nerve to cause diaphragm paralysis. However, this region is already in the anterior triangle, so the injury is caused by indirect injury to there, by stretching the prevertebral fascia covering both posterior and anterior triangles.\n\nA is obviously wrong as accessory nerve injury will just cause SCM and trapezius paralysis. C is too vague. D should be referring to the dorsal scapular, suprascapular arteries and costocervical trunk emerging from subclavian artery along brachial plexus. This may not cause any functional consequence as scapular anastomosis will compensate for the reduced blood supply to scapular muscles. However, the hemorrhage may press on brachial plexus to cause paralysis and pain over upper limb. Phrenic nerve is too proximal to be affected here. E is wrong as SCM is too superficial to affect the phrenic nerve descending between subclavian artery and 1st rib.\n\n![](img/16-17_MEDU3300_Final_Q53_1796126346718.jpeg)\n![](img/16-17_MEDU3300_Final_Q53_1796126350413.png)\n![](img/16-17_MEDU3300_Final_Q53_1796126355053.png)\n\nMe: Not sure if I agree entirely with Ah Sai and Rodman. I think C is also a very probable answer, and I will attempt to explain why. An artery 3cm above the clavicle could be referring to the subclavian artery, which, according to maria, is indeed 2 – 3cm above the clavicle. However, it could also be referring to the suprascapular artery or the transverse cervical artery, which is also approximately 3cm above the clavicle (Ah Sai said that transverse cervical artery would be a better choice here). In Maria’s slides (2024 – 25 version, neck II, slide 25), she mentioned that the phrenic nerve ‘could be clamped by the two arteries running transversely on its surface against the scalenus anterior’, the two arteries likely being the suprascapular and transverse cervical arteries.\n![](img/16-17_MEDU3300_Final_Q53_1796126365889.png)\nRefer to the figure (from Grant’s atlas of anatomy) below to understand the relation between the two arteries and the phrenic nerve.\n![](img/16-17_MEDU3300_Final_Q53_1796126861288.png)\n\nIf the (a branch of the) transverse cervical artery (verified by Ah Sai) is fixed to a stretched condition, it could probably compress on the phrenic nerve, causing hemidiaphragmatic paralysis.\nAnother thing to note is that, in option B, ‘The membrane at the base of the neck’ is such a weird phrasing. Prevertebral fascia is a fascial layer, and it is not just present at the base of the neck, so I don’t see why the question setter would refer to it as ‘membrane’. When I first tried this question, my instinctive thought about the identity of the ‘membrane’ is in fact the suprapleural membrane (sibson’s fascia), which anchors the cervical pleura to the C7 transverse process. It is exactly at the root of neck covering the apex of lung, and it lies just beneath the subclavian artery. The vertebral artery ascends postero-superiorly on its surface. The membrane was described in Maria’s slides as well (2024 – 25 version, neck II, slide 24). If the ‘membrane at the base of the neck’ is actually referring to the suprapleural membrane, the B would be wrong. (Ah sai says this is irrelevant)\n![](img/16-17_MEDU3300_Final_Q53_1796126875199.png)"
     },
     "17-18 MEDU3300 Final Q20": {
       "year": "2017-18",
@@ -42959,6 +43077,998 @@
       },
       "answer": "D",
       "explanation": "Second part of subclavian artery runs between anterior and middle scalenes."
+    },
+    "23-24 MEDU3300 Final Q6": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is generally closest to the bifurcation of common carotid artery?",
+      "options": {
+        "A": "Beginning of trachea",
+        "B": "Cricoid cartilage",
+        "C": "Thyroid gland",
+        "D": "Upper border of thyroid cartilage lamina"
+      },
+      "answer": "D",
+      "explanation": "Rule of 4: Bifurcation of CCA is at C4, bifurcation of trachea at T4, bifurcation of abdominal aorta at L4. Beginning of trachea is same as inferior border of cricoid cartilage, both at C6 level. Thyroid gland lies at the level of C5-7. Thyroid cartilage spans between C4 and C5 level."
+    },
+    "23-24 MEDU3300 Final Q8": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following runs only in the submandibular triangle among all other triangles of the neck?",
+      "options": {
+        "A": "Facial artery",
+        "B": "Hypoglossal nerve",
+        "C": "Lingual artery",
+        "D": "Lymph nodes",
+        "E": "Mylohyoid"
+      },
+      "answer": "A",
+      "explanation": "Submandibular triangle is bound between omohyoid and posterior belly of digastric muscle. (No. The submandibular triangle is bound by two bellies of the digastric muscle and the mandible) Facial artery arises from ECA just medial to posterior belly of digastric and indeed it only appears in the submandibular triangle as it runs upwards about the mandible just anterior to the masseter. Hypoglossal nerve and lingual artery runs in both carotid and submandibular triangles. Lymph nodes can be found literally everywhere. Mylohyoid can be found in both submandibular and submental triangles. It is quite hard to choose between facial and lingual arteries, and you can see it in the figure in P.199 of my HUS2 notes.\nMe: Lingual artery has an earlier origin and likely appears in the carotid triangle as well; but its initial segment also runs partly in the carotid triangle"
+    },
+    "23-24 MEDU3300 Final Q10": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "MRI scan shows a soft mass in the common carotid artery just below its bifurcation. Surgery needs incision of carotid sheath, which the mass tends to arise from. What muscle on the right will be paralysed if a nerve is cut during the incision of carotid sheath?",
+      "options": {
+        "A": "Cricothyroid",
+        "B": "Diaphragm",
+        "C": "Hyoglossus",
+        "D": "Posterior digastric",
+        "E": "Sternohyoid"
+      },
+      "answer": "E",
+      "explanation": "Ansa cervicalis is being cut in the question. It supplies sternohyoid, sternothyroid and omohyoid muscles, or, superficial neck muscles except geniohyoid and thyrohyoid which are supplied exclusively by C1 nerve. Cricothyroid is supplied by external laryngeal nerve from CN X, diaphragm by phrenic nerve, hyoglossus by hypoglossal nerve, posterior digastric by CN VII."
+    },
+    "24-25 MEDU3300 Test Q5": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following nerves is most susceptible to injury during the dissection of the anterior wall of carotid sheath?",
+      "options": {
+        "A": "Ansa cervicalis",
+        "B": "Hypoglossal nerve",
+        "C": "Superior laryngeal nerve",
+        "D": "Recurrent laryngeal nerve",
+        "E": "Sympathetic trunk"
+      },
+      "answer": "A",
+      "explanation": "Ansa cervicalis lies directly on, or within, the carotid sheath. Sympathetic trunk is posterior to the entire carotid sheath and possibly covered by the thick prevertebral fascia, so it is less susceptible to injury."
+    },
+    "24-25 MEDU3300 Final Q6": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Using the supraclavicular method to expose the vertebral artery at the proximal part for repair, the anterior scalene is divided to improve exposure and accessibility. Which of the following nerve(s) needs attention to avoid damage when dividing the scalene muscle?",
+      "options": {
+        "A": "C2 and C3 of cervical plexus",
+        "B": "Hypoglossal nerve",
+        "C": "Phrenic nerve",
+        "D": "Upper root of ansa cervicalis",
+        "E": "Vagus nerve"
+      },
+      "answer": "C",
+      "explanation": "The phrenic nerve travels on the anterior surface of the anterior scalene, deep to, or embedded within, the prevertebral fascia."
+    },
+    "24-25 MEDU3300 Final Q8": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Difficulty and pain in overhead arm movement, recent lymph node removal in posterior triangle of neck, which structure affected?",
+      "options": {
+        "A": "Brachial plexus",
+        "B": "Cervical plexus",
+        "C": "Levator scapulae",
+        "D": "Spinal accessory nerve",
+        "E": "Sternocleidomastoid muscle"
+      },
+      "answer": "D",
+      "explanation": "Remember that overhead arm movements require glenoid up, and this is achieved by “SA” and “T”, as AShum has taught us in med2. SA = serratus anterior, which is supplied by long thoracic nerve; T = trapezius, which is supplied by CN XI. There are lymph nodes in the posterior triangle that are located along the accessory nerve, so damaging this structure is possible. However, I CANNOT rule out A as the answer, because damage to C5 nerve root may also cause problems with overhead arm movement (plus, long thoracic nerve is C5, C6, C7). I was quite careless and chose A in the exam; didn’t even think that D was possible; yet now I think of it, D makes more sense to me. Note that C is wrong - although levator scapulae is in the floor of posterior triangle, it is for downward rotation of scapula."
+    },
+    "25-26 MEDU3300 Test Q4": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Partial thyroidectomy of the right lower lobe(?), surgeon carefully ligate the right inferior thyroid artery, which nerve is most likely to be damaged?",
+      "options": {
+        "A": "Internal laryngeal",
+        "B": "Sympathetic trunk",
+        "C": "External laryngeal",
+        "D": "Vagus",
+        "E": "Recurrent laryngeal"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q6": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Interscalene block for analgesia after anterior shoulder dislocation and immense pain. Where is the site of blockage?",
+      "options": {
+        "A": "Anterior to the anterior scalene",
+        "B": "Between anterior and middle scalene",
+        "C": "Between middle and posterior scalene",
+        "D": "Posterior to posterior scalene"
+      },
+      "answer": "B",
+      "explanation": "Target brachial plexus"
+    },
+    "25-26 MEDU3300 Final Q7": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In an attempt to isolate the thyroid gland from the cricoid cartilage, excision of the berry ligament will most likely lead to damage of which nerve?",
+      "options": {
+        "A": "Internal laryngeal",
+        "B": "Sympathetic trunk",
+        "C": "External laryngeal",
+        "D": "Vagus",
+        "E": "Recurrent laryngeal"
+      },
+      "answer": "E",
+      "explanation": "Refried from the exact same year"
+    },
+    "25-26 MEDU3300 Final Q8": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "To expose the common carotid artery, which nerve is most prone to damage when the anterior surface of carotid sheath? (refry)",
+      "options": {
+        "A": "Ansa cervicalis",
+        "B": "Phrenic nerve",
+        "C": "Sympathetic trunk"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q27": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 27,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "What is at the Medial border of SCM in a transverse section at the level of the superior border of thyroid cartilage",
+      "options": {
+        "A": "ICA",
+        "B": "IJV",
+        "C": "Vertebral artery",
+        "D": "Retromandibular vein",
+        "E": "CCA"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q33": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 33,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 40-year old man reported a 4cm cyst in the right lower neck cyst above the clavicle? Which is the least likely risk of surgical removal of the cyst?",
+      "options": {
+        "A": "Decreased hand movement",
+        "B": "Difficulty breathing",
+        "C": "Hoarseness of voice",
+        "D": "Restricted shoulder movement",
+        "E": "Decreased tongue movement"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Neck Q20": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 20,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following statements is wrong?",
+      "options": {
+        "A": "Node of Rouviere (Retropharyngeal lymphatic node) is located laterally at the retropharyngeal space",
+        "B": "Deep cervical fascia is superficial to platysma muscle",
+        "C": "Infection can spread along the fascia plane",
+        "D": "Infection of the prevertebral space can spread to mediastinum"
+      },
+      "answer": "B",
+      "explanation": "A is correct. B is clearly wrong as you should know platysma is within the superficial fascia. C is correct. D is correct as prevertebral space is continuous along from skull base to the coccyx, so it must pass the posterior mediastinum in thorax."
+    },
+    "Extra MEDU3300 Neck Q21": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 21,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following arteries supplies the thyroid gland?",
+      "options": {
+        "A": "Internal carotid artery",
+        "B": "Maxillary artery",
+        "C": "Subclavian artery",
+        "D": "Mandibular artery",
+        "E": "Lingual artery"
+      },
+      "answer": "C",
+      "explanation": "Thyroid gland receives arterial supply from superior and inferior thyroid arteries, and the inconstant thyroidea ima artery. Superior thyroid artery arises from ECA, inferior thyroid artery from thyrocervical trunk, and thyroidea ima from brachiocephalic trunk."
+    },
+    "Extra MEDU3300 Neck Q22": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 22,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which is wrong?",
+      "options": {
+        "A": "Node of Rouviere (retropharyngeal lymph node) is located laterally at the retropharyngeal space",
+        "B": "Deep cervical fascia is superficial to platysma muscle",
+        "C": "Infection can spread along the fascia plane",
+        "D": "Infection of the prevertebral space can spread to mediastinum"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Neck Q23": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 23,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following statements is incorrect?",
+      "options": {
+        "A": "Inferior thyroid artery from thyrocervical trunk and crosses medially and across the phrenic nerve",
+        "B": "Inferior thyroid artery cross S-shaped nearby sympathetic trunk",
+        "C": "Inferior thyroid artery contact to thyroid gland at inferior lobe posteriorly"
+      },
+      "answer": "A",
+      "explanation": "The inferior thyroid artery from thyrocervical trunk only needs to run medially towards the thyroid at the midline, and it is unnecessary to cross the phrenic nerve on the lateral side of thyrocervical trunk. B is correct (At least under original question wordings), as inferior thyroid artery takes a S-shape turn at the back of sympathetic trunk and carotid sheath to course towards the thyroid. It also crosses medially anterior to vertebral artery. C is wrong as there is no such thing as inferior lobe of thyroid. Thyroid only has left and right lobes, joined at midline by the isthmus, and sometimes may have a pyramidal lobe projecting upward to the hyoid. However, it is true that inferior thyroid artery contacts the posterior side of thyroid."
+    },
+    "Extra MEDU3300 Neck Q24": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 24,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which is incorrect?",
+      "options": {
+        "A": "Inferior thyroid artery from thyrocervical trunk and crosses medially and across the phrenic nerve",
+        "B": "Inferior thyroid artery cross S shaped nearby sympathetic trunk",
+        "C": "Inferior thyroid artery contact to thyroid gland at inferior lobe posteriorly"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Neck Q25": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 25,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is not true for the fasciae and nodes in the neck?",
+      "options": {
+        "A": "Infection can spread along fascial planes in neck",
+        "B": "Infection in prevertebral space can spread to mediastinum",
+        "C": "Investing layer of deep fascia is superficial to platysma",
+        "D": "Node of Rouviere is lateral to retropharyngeal space",
+        "E": "Lymph node groups in neck drain in stepwise manner"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q12": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is not true for thyroid gland?",
+      "options": {
+        "A": "Largely sandwiched by sternohyoid muscle and sternothyroid muscle",
+        "B": "Partly covered by sternocleidomastoid muscle",
+        "C": "Recurrent laryngeal nerve running on it",
+        "D": "There are parathyroid glands posterior to it",
+        "E": "It is supplied by vagus nerve"
+      },
+      "answer": "A",
+      "explanation": "Sternohyoid and sternothyroid both cover the thyroid anteriorly as strap muscles. The lobes of thyroid are sandwiched between sternothyroid and inferior constrictor.)"
+    },
+    "15-16 MEDU3300 Test Q15": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following regarding the venous drainage of the thyroid gland is correct?",
+      "options": {
+        "A": "Superior and inferior thyroid vein drain to brachiocephalic vein",
+        "B": "Superior thyroid vein drains into the pterygoid venous plexus",
+        "C": "Middle thyroid vein drain into internal jugular vein",
+        "D": "Inferior thyroid vein drains to subclavian vein",
+        "E": "All thyroid veins drain to brachiocephalic vein"
+      },
+      "answer": "C",
+      "explanation": "![](img/15-16_MEDU3300_Test_Q15_1796127677233.png)"
+    },
+    "15-16 MEDU3300 Final Q1": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "During central venous catheterization, the inferior bulb of internal jugular vein can be located:",
+      "options": {
+        "A": "1-2cm lateral to sternocleidomastoid",
+        "B": "Between medial and middle third of clavicle",
+        "C": "Below the midpoint of jugular arch",
+        "D": "Between the two heads of sternocleidomastoid muscle",
+        "E": "Between the triangle of manubrium, clavicle and first rib"
+      },
+      "answer": "D",
+      "explanation": "The space between sternal and clavicular heads of SCM is also known as the lesser supraclavicular fossa.\n\n![](img/15-16_MEDU3300_Final_Q1_1796127692936.png)"
+    },
+    "15-16 MEDU3300 Final Q7": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following structures is least likely to be found on the posterior side of thyroid?",
+      "options": {
+        "A": "A branch of superior thyroid artery",
+        "B": "Inferior thyroid artery",
+        "C": "Internal laryngeal nerve",
+        "D": "Right recurrent laryngeal nerve",
+        "E": "Parathyroid gland"
+      },
+      "answer": "C",
+      "explanation": "Internal laryngeal nerve supplies the sensation of larynx superior to vocal cord, hence it must descends to the larynx in a very superior fashion, and more superior to thyroid cartilage. It penetrates the thyrohyoid membrane between thyroid cartilage and hyoid bone, and of course more superior to the thyroid gland.\nA: posterior\nB: posterior\nC: superior\nD: medial and posterior\nE: posterior\n\n![](img/15-16_MEDU3300_Final_Q7_1796127710115.png)\n![](img/15-16_MEDU3300_Final_Q7_1796127714064.png)"
+    },
+    "15-16 MEDU3300 Final Q27": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 27,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "To supply the larynx, the internal laryngeal nerve has to pierce through",
+      "options": {
+        "A": "Cricothyroid ligament",
+        "B": "Inferior constrictor",
+        "C": "Quadrangular membrane of aditus",
+        "D": "Thyrohyoid membrane",
+        "E": "Thyrohyoid and sternohyoid muscle"
+      },
+      "answer": "D",
+      "explanation": "This is a very standard answer, the superior laryngeal artery from superior thyroid artery (From ECA) also enters the larynx at the same opening on thyrohyoid membrane. Sternohyoid is the most superficial strap muscle (Along with omohyoid), which covers the thyroid and larynx anteriorly. ILN is much deeper and does not need to pierce it.\n\n![](img/15-16_MEDU3300_Final_Q27_1796127726976.png)"
+    },
+    "16-17 MEDU3300 Test Q9": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In surgery of the thyroid gland, which nerve is liable to injury?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Internal laryngeal nerve",
+        "C": "Mandibular nerve",
+        "D": "Lingual nerve",
+        "E": "Recurrent laryngeal nerve"
+      },
+      "answer": "E",
+      "explanation": "Recurrent laryngeal nerve runs near the medial side of thyroid, very close to the Berry ligament anchoring the thyroid to the trachea.\n\nAdditional source: https://jamanetwork.com/journals/jamasurgery/fullarticle/390516"
+    },
+    "16-17 MEDU3300 Final Q3": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A patient complains about weakness in tilting and turning his head. Which of the following cranial nerve is most likely to be affected?",
+      "options": {
+        "A": "7",
+        "B": "9",
+        "C": "10",
+        "D": "11",
+        "E": "12"
+      },
+      "answer": "D",
+      "explanation": "Be careful that SCM acts to rotate the head towards contralateral side, as it spans between the mastoid process and clavicle, the action of contracting muscle fibres will pull the ipsilateral mastoid process towards the ipsilateral clavicle, which results in a contralateral turn of head. Hence, the patient should display weakness in tilting on one side, and weakness in turning his head towards the opposite side.\n\nSCM is damaged, SCM is supplied by accessory n. (CN XI)\nSource: https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
+    },
+    "17-18 MEDU3300 Test Q9": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In surgery of thyroid gland, which is liable to be injured?",
+      "options": {
+        "A": "Facial",
+        "B": "Internal laryngeal",
+        "C": "V3",
+        "D": "Lingual",
+        "E": "Recurrent laryngeal n."
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "17-18 MEDU3300 Final Q38": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 38,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In thyroid surgery, the sternothyroid muscle is separated to expose the inferior constrictor muscle. Which of the following structures could be found lying on the inferior constrictor muscle?",
+      "options": {
+        "A": "Apex of thyroid gland",
+        "B": "External laryngeal nerve",
+        "C": "Internal branch of superior laryngeal nerve",
+        "D": "Superior laryngeal artery",
+        "E": "Superior thyroid vein"
+      },
+      "answer": "B",
+      "explanation": "Explanation (Answer confirmed by Ah Sai, not the explanation lmao)\nInferior constrictor arises from pharyngeal raphe at posterior midline and inserts to the thyroid and cricoid cartilages, also the tendinous arch spanning on their lateral aspects. At the same time, cricothyroid supplied by external laryngeal nerve arises at the thyroid cartilage run beneath the arch to insert to the cricoid cartilage. So, for the external laryngeal nerve to reach cricothyroid, it must run on lateral side of inferior constrictor.\n\nAlthough apex of thyroid is between inferior constrictor and sternothyroid muscles, it is still more lateral than the ELN that runs on the internal surface of inferior constrictor. C is wrong as it is the internal laryngeal nerve entering the thyrohyoid membrane way higher than the inferior constrictor. D accompanies the course of C. Superior thyroid vessels running along superior border of thyroid and its apex is then also not as close as ELN to the thyroid. Another possible answer would be recurrent laryngeal nerve which enters the larynx deep to inferior border of inferior constrictor, from which it becomes the inferior (Not internal) laryngeal nerve."
+    },
+    "18-19 MEDU3300 Final Q2": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 26-year-old man has undergone dental surgery and suffers from high fever for 3 days. CT scan has shown infection in neck and posterior mediastinum. Which of the following spaces is the initial site of spreading?",
+      "options": {
+        "A": "Carotid sheath",
+        "B": "Danger space",
+        "C": "Pretracheal space",
+        "D": "Prevertebral space",
+        "E": "Retropharyngeal space"
+      },
+      "answer": "E",
+      "explanation": "There are four main potential spaces for spread of infection between neck and thorax. The pretracheal space is the most anterior one spanning from the. hyoid bone to the superior mediastinum, as the only space not originating from the skull base. The retropharyngeal space from the skull base to superior mediastinum is the anterior one, which continues inferiorly as the retro-oesophageal space below the superior thoracic aperture. At the back, the danger space is continuous from skull base to the diaphragm, at the posterior mediastinum. Prevertebral space is the most posterior one which spans from skull base all along to the coccyx.\n\nHowever, danger space and retropharyngeal space are more complicated, as the danger space is in fact a subdivision of the latter formed by the alar fascia spanning from the skull base to T4 vertebra. The termination and fusion of alar fascia with pretracheal fascia at such level marks the inferior limit of retropharyngeal space.\nKeep in mind retropharyngeal space itself can only extend to superior mediastinum, while danger space can extend more inferiorly to the posterior mediastinum and diaphragm. So in this case, the infection first arises in retropharyngeal space and as the infection breaks through the buccopharyngeal fascia, it invades the danger space to reach the posterior mediastinum.\n\n“initial site”\nretropharyngeal space extends to base of skull (from Gray’s)"
+    },
+    "18-19 MEDU3300 Final Q40": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 40,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In thyroid surgery, the sternothyroid muscle is sometimes divided (cut horizontally) to expose the inferior constrictor muscle. Which of these structures are found on the surface of the inferior constrictor?",
+      "options": {
+        "A": "Apex of thyroid gland",
+        "B": "External laryngeal nerve",
+        "C": "Internal branch of the superior laryngeal nerve",
+        "D": "Superior laryngeal artery",
+        "E": "Superior thyroid vein"
+      },
+      "answer": "B",
+      "explanation": "Again, keep in mind external laryngeal nerve runs between inferior constrictor and sternothyroid to supply the cricothyroid muscle."
+    },
+    "18-19 MEDU3300 Final Q58": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 58,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Aneurysm to second part of right subclavian artery. which one is affected first and foremost?",
+      "options": {
+        "A": "right anterior scalene",
+        "B": "right brachiocephalic vein",
+        "C": "right sympathetic",
+        "D": "right vagus",
+        "E": "right recurrent laryngeal nerve"
+      },
+      "answer": "A",
+      "explanation": "2nd part of subclavian artery runs posterior to anterior scalene, and gives out the costocervical trunk. Another possible answer, if it appear among the choices, will be the brachial plexus, as it also passes between anterior and middle scalenes just posterior to the 2nd part of subclavian artery."
+    },
+    "19-20 MEDU3300 Test Q4": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In surgery of thyroid gland, which is liable to be injured?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Internal laryngeal nerve",
+        "C": "Lingual nerve",
+        "D": "Mandibular nerve",
+        "E": "Recurrent laryngeal nerve"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Final Q2": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Patient has a fever after dental surgery. Then neck and posterior mediastinum infection - where did the origin of infection begin?",
+      "options": {
+        "A": "Carotid sheath",
+        "B": "Danger space",
+        "C": "Pretracheal fascia",
+        "D": "Prevertebral fascia",
+        "E": "Retropharyngeal space"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Final Q17": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 50-year-old woman is presented with transient Horner's syndrome after a cervical disk surgery. Which of the following is the least likely cause of the complication?",
+      "options": {
+        "A": "Stretching fascia over phrenic nerve",
+        "B": "Exposing cervical vertebra transverse process",
+        "C": "Separating Inferior thyroid artery and vertebral artery",
+        "D": "Stretching carotid sheath and structure lateral to it",
+        "E": "Stretching prevertebral muscle laterally"
+      },
+      "answer": "D",
+      "explanation": "Explanation from Ah Sai\nA. prevertebral fascia is right posterior to sympathetic trunk, stretch it may pull on the connective tissues superficial to sympathetic trunk. However, it will cause a continuous Horner syndrome but not transient type, so A is not the answer.\nB. Exposing transverse process may recurrently compress on sympathetic ganglion. It will cause a continuous Horner syndrome but not transient type, so B is not the answer.\nC. Separating vertebral and inferior thyroid a. at higher level would be more likely to damage the sympathetic trunk than D. Apart from this, the damage will cause a continuous Horner syndrome but not transient type, so C is not the answer.\nD. Choice D is the ans. Stretching carotid sheath & structure lateral to it is the least likely cause of this complication, because carotid sheath and structures lateral to it are too far away to affect the sympathetic trunk (~3-5mm ->not close enough) and it is closer to prevertebral fascia.\nE. Sympathetic trunk is running on the surface of prevertebral muscles, stretching it may cause a damage to sympathetic trunk (continuous, not transient type) but short injury. Once it goes back to the position, the sympathetic trunk is no longer stretched.\n\nTLDR: \nFrankly speaking, it is unnecessary to waste time considering if the injury is transient or continuous. I think Prof. Kwong just aims to test if you know what is near the sympathetic trunk to cause the injury, instead of differentiating such subtle difference.\nA means stretching the prevertebral fascia, which must affect the sympathetic trunk being enclosed within.\nB is also very easy to damage the sympathetic trunk if such a deep dissection is made to expose the transverse processes which are attachment of scalenes.\nC will cause damage because the inferior thyroid artery makes an S-shaped turn between the vertebral artery (Posterior) and the sympathetic trunk and carotid sheath (Anterior) towards the midline.\nD will not cause any damage to the sympathetic trunk as the carotid sheath is anterolateral to the trunk, very far from it.\nE is in fact the cause of this transient Horner’s syndrome."
+    },
+    "20-21 MEDU3300 Test Q1": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The apex of the lung is",
+      "options": {
+        "A": "5.5cm from the medial portion of the clavicle",
+        "B": "4.5 cm",
+        "C": "3.5 cm",
+        "D": "2.5 cm",
+        "E": "1.5 cm"
+      },
+      "answer": "D",
+      "explanation": "And cupola (apex of lung) is related posteriorly and inferiorly to the 1st and 2nd part of the subclavian artery."
+    },
+    "20-21 MEDU3300 Test Q5": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In surgery of the thyroid gland which nerve is most liable to be injured?",
+      "options": {
+        "A": "Hypoglossal nerve",
+        "B": "Ophthalmic nerve",
+        "C": "Maxillary nerve",
+        "D": "Vagus nerve",
+        "E": "Recurrent laryngeal nerve"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "20-21 MEDU3300 Test Q19": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 19,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following structures is most affected by the spread of tumour from the apex of the lung (Pancoast tumour) in the posterior direction?",
+      "options": {
+        "A": "Brachial plexus",
+        "B": "Phrenic nerve",
+        "C": "Scalenus anterior",
+        "D": "Subclavian artery",
+        "E": "Sympathetic trunk"
+      },
+      "answer": "E",
+      "explanation": "But Kwong: “sympathetic trunk is behind the cupola at lung apex; brachial plexus is above the cupola at lung apex” so E is better?\n\nYes I agree with Prof. Kwong! Phrenic nerve, subclavian vessels and scalenus anterior are all anterior to the cupula. Sympathetic trunk lying on longus colli is more likely to be compressed by the Pancoast tumour originating from cupula, as it just behind the apex of lung. Indeed brachial plexus is also posterior to the cupula, but it is at a much higher position and less likely to be compressed. In fact, you have already come across this in the Orbit lecture by Dr. Christopher See, as he has mentioned Pancoast tumour from the cupula may cause Horner’s syndrome and partial ptosis, due to compression of the sympathetic trunk. So E is the best answer here.\n\nSide note: The diagram above is a bit off, note that normally the subclavian artery should cross posterior to the anterior scalene muscle"
+    },
+    "20-21 MEDU3300 Final Q18": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 50-year-old woman is presented with transient Horner's syndrome after a cervical disk surgery. Which of the following is the least likely cause of the complication?",
+      "options": {
+        "A": "Clearing fascia over phrenic nerve",
+        "B": "Exposing cervical vertebra transverse process",
+        "C": "Separating Inferior thyroid artery from vertebral artery",
+        "D": "Stretching carotid sheath and structure adhering to it laterally",
+        "E": "Stretching prevertebral muscle laterally"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "20-21 MEDU3300 Final Q21": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 21,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In thyroid surgery, the sternothyroid muscle is sometimes divided (cut horizontally) to expose the inferior constrictor muscle. Which of these structures are found on the surface of the inferior constrictor?",
+      "options": {
+        "A": "Apex of thyroid gland",
+        "B": "External laryngeal nerve",
+        "C": "Internal branch of the superior laryngeal nerve",
+        "D": "Superior laryngeal artery",
+        "E": "Superior thyroid vein"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Test Q4": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In surgery of the thyroid gland, which of the following is liable to be injured?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Internal laryngeal nerve",
+        "C": "Lingual nerve",
+        "D": "Mandibular nerve",
+        "E": "Recurrent laryngeal nerve"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Final Q5": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The retropharyngeal space extends superiorly to the level of the:",
+      "options": {
+        "A": "Base of Skull",
+        "B": "Hyoid",
+        "C": "Inferior concha",
+        "D": "Oropharynx",
+        "E": "Soft palate"
+      },
+      "answer": "A",
+      "explanation": "Except for pretracheal space extending from the hyoid and suprasternal space above the jugular notch of manubrium, all fascial space in neck (Pretracheal, prevertebral, danger and retropharyngeal) extend superiorly to skull base."
+    },
+    "21-22 MEDU3300 Final Q18": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following ganglia is commonly located at the level of the cricoid cartilage?",
+      "options": {
+        "A": "Inferior cervical ganglion",
+        "B": "Middle cervical ganglion",
+        "C": "Stellate ganglion",
+        "D": "Submandibular ganglion",
+        "E": "Superior cervical ganglion"
+      },
+      "answer": "B",
+      "explanation": "I assume you already know cricoid cartilage means C6 level. SCG is at the level of C2, MCG at C6, and stellate ganglion (Fusion of ICG and T1 ganglion found in 80% of population) at C7. Submandibular ganglion should be somewhere between C2 and C3 level, as it is on the lateral surface of hyoglossus muscle, which is superior to the hyoid bone at C3 level. C2 level is around the position of teeth in closed mouth and the angle of mandible.\n\nBesides the question, appreciate that cricoid cartilage is perhaps the most important level in the neck. This level marks the watershed between larynx and trachea, and between laryngopharynx and oesophagus. The anterior tubercle of C6 (Carotid tubercle of Chassaignac) marks the apex of vertebral artery triangle bounded between longus colli and anterior scalene, at which the vertebral artery starts to ascend in the foramina transversaria of cervical vertebrae as the vertebral part."
+    },
+    "22-23 MEDU3300 Test Q7": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In surgery of thyroid gland, which nerve will be damaged most easily?",
+      "options": {
+        "A": "External laryngeal",
+        "B": "Internal laryngeal",
+        "C": "Facial nerve",
+        "D": "Lingual nerve",
+        "E": "Recurrent laryngeal nerve"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "22-23 MEDU3300 Test Q8": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 3-year-old child was admitted to the hospital due to upper respiratory infection and persistent high fever. A CT scan of the neck region reveals an abscess posterior to the pharyngeal tonsil. In which of the following spaces is the abscess most likely located?",
+      "options": {
+        "A": "Carotid Sheath",
+        "B": "Infratemporal fossa",
+        "C": "Pretracheal space",
+        "D": "Retropharyngeal space",
+        "E": "Submandibular space"
+      },
+      "answer": "D",
+      "explanation": "I think even if you never studied this, you could still get the correct answer based on the description “posterior to pharyngeal tonsil”, which simply means the abscess is posterior to the nasopharynx. Carotid sheath is impossible as it only bounds common carotid artery, IJV and CN IX-XII, and it is on the lateral side of the pharynx. B is wrong as it is too lateral. C is wrong as pretracheal space is formed below the hyoid bone and thyroid cartilage, hence it is too low for the abscess. E is wrong as it is anterior to the pharynx instead."
+    },
+    "22-23 MEDU3300 Final Q6": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A middle-aged man has fluid accumulation in his thoracic cavity after a left internal jugular vein catheterization 3 days ago. What structure was injured?",
+      "options": {
+        "A": "External jugular vein",
+        "B": "Anterior jugular vein",
+        "C": "Subclavian artery",
+        "D": "Thoracic duct",
+        "E": "Vertebral vein"
+      },
+      "answer": "D",
+      "explanation": "Left IJV is rather rare to be used for central venous catheterization, firstly because it is further from right atrium, secondly the catheter will have to take two right-angle turns about the left brachiocephalic vein and SVC, and thirdly is the high risk of puncturing the thoracic duct draining at the left venous angle. Indeed, entering right IJV also bears the risk of puncturing the right lymphatic duct, but the consequence will be much less severe compared to thoracic duct as it only drains right upper half of body, unlike the thoracic duct draining most part of the body."
+    },
+    "22-23 MEDU3300 Final Q9": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 50-year-old woman is presented with transient Horner’s syndrome after a cervical disk surgery. Which of the following is least likely the cause of complication?",
+      "options": {
+        "A": "Stretching fascia over phrenic nerve",
+        "B": "Exposing cervical vertebra transverse process",
+        "C": "Separating inferior thyroid artery and vertebral artery",
+        "D": "Stretching carotid sheath and structure lateral to it",
+        "E": "Stretching prevertebral muscle laterally"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "22-23 MEDU3300 Final Q10": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Tumor at apex of lung spreading backwards affect:",
+      "options": {
+        "A": "Brachial plexus",
+        "B": "Phrenic nerve",
+        "C": "Scalenus anterior",
+        "D": "Subclavian artery",
+        "E": "Sympathetic trunk"
+      },
+      "answer": "E",
+      "explanation": "Make sure you know this is also known as Pancoast tumour."
+    },
+    "22-23 MEDU3300 Final Q11": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following regarding venous drainage of thyroid gland is correct?",
+      "options": {
+        "A": "All veins to brachiocephalic vein",
+        "B": "Inferior thyroid to subclavian vein",
+        "C": "Middle thyroid to internal jugular vein",
+        "D": "Superior and inferior thyroid vein drain to brachiocephalic trunk",
+        "E": "Superior thyroid vein drain to pterygoid venous plexus"
+      },
+      "answer": "C",
+      "explanation": "Superior and middle thyroid veins drain into IJV, while inferior thyroid vein drains into left brachiocephalic vein (Usually), and sometimes right brachiocephalic vein as well."
+    },
+    "23-24 MEDU3300 Test Q5": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In an operation to remove the superficial cervical lymph nodes, the surgeon should find the nodes located along",
+      "options": {
+        "A": "Anterior surface of trapezius muscle",
+        "B": "External jugular vein",
+        "C": "Internal jugular vein",
+        "D": "Midline of the larynx",
+        "E": "Posterior border of SCM"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Final Q7": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Boy with dizziness and balancing problems. Diagnosis: osteophytic compression on right vertebral artery. During the surgery to enlarge the transverse foramen at C6, which of the following is most likely to be injured?",
+      "options": {
+        "A": "Accessory nerve",
+        "B": "Ansa cervicalis",
+        "C": "Hypoglossal nerve",
+        "D": "Phrenic nerve",
+        "E": "Sympathetic ganglion"
+      },
+      "answer": "E",
+      "explanation": "Structures running near triangle of vertebral artery could be damaged, i.e. between longus colli and anterior scalene. Accessory nerve running in posterior triangle of neck is too lateral to be affected. Ansa cervicalis running on carotid sheath is not likely to be affected. Hypoglossal nerve is too high to be affected. Phrenic nerve running on the surface of anterior scalene is a bit too lateral to be affected. The best answer would be sympathetic trunk and ganglia running on the surface of longus muscles, then descends straight into the triangle of vertebral artery. Another possible answer would be vagus nerve, which also descends in the triangle lateral to the sympathetic trunk."
+    },
+    "23-24 MEDU3300 Final Q9": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A boy suffers from fever and found the lymph nodes are enlarged, there are abscesses found posterior to the oropharyngeal region. If not treated immediately, which level will the abscess drain to?",
+      "options": {
+        "A": "L2",
+        "B": "S5",
+        "C": "T5",
+        "D": "T10",
+        "E": "T12"
+      },
+      "answer": "C",
+      "explanation": "Retropharyngeal nodes are affected in the abscess, therefore the infection will spread into retropharyngeal space, which spans between skull base to superior mediastinum at the level of T4/T5."
+    },
+    "24-25 MEDU3300 Test Q4": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In the course of a parotidectomy removing an unusual mass that has grown superficially, the fascia is also removed. Which of the following structures share the same fascial layer?",
+      "options": {
+        "A": "Common carotid artery",
+        "B": "Cricothyroid muscle",
+        "C": "Internal jugular vein",
+        "D": "Sternocleidomastoid muscle",
+        "E": "Thyroid gland"
+      },
+      "answer": "D",
+      "explanation": "This is referring to the investing layer of deep cervical fascia."
+    },
+    "24-25 MEDU3300 Final Q7": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A 3 year old boy with respiratory infection around pharyngeal tonsil, posterior spread of infection will enter which space?",
+      "options": {
+        "A": "Carotid sheath",
+        "B": "Prevertebral space",
+        "C": "Pretracheal space",
+        "D": "Retropharyngeal space",
+        "E": "Submandibular space"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Final Q9": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "When removing the superficial cervical lymph nodes, surgeons would usually trace along which of the following structures to locate them?",
+      "options": {
+        "A": "Anterior border of trapezius muscle",
+        "B": "External jugular vein",
+        "C": "Internal jugular vein",
+        "D": "Midline of larynx",
+        "E": "Post border of sternocleidomastoid muscle"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Final Q10": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A patient with fever and dyspnea was presented to the ER. One week ago he was admitted for pneumonia. CT scan shows presence of abscess at posterior mediastinum, with airway obstruction. What is the most probable location of the abscess?",
+      "options": {
+        "A": "Danger space",
+        "B": "Laryngopharynx",
+        "C": "Pretracheal space",
+        "D": "Midline of neck",
+        "E": "Suprasternal space"
+      },
+      "answer": "A",
+      "explanation": "Danger space is the only space among the options that traverses the posterior mediastinum."
+    },
+    "24-25 MEDU3300 Final Q27": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 27,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following neck structures are approximately at the level where the vertebral artery enters the transverse foramen?",
+      "options": {
+        "A": "Carotid body",
+        "B": "Hypoglossal nerve",
+        "C": "Intermediate tendon of digastric muscle",
+        "D": "Middle cervical ganglion",
+        "E": "Superior laryngeal artery"
+      },
+      "answer": "D",
+      "explanation": "C6"
+    },
+    "25-26 MEDU3300 Test Q3": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "44 year old woman with left side ptosis, miosis and facial anhydrosis (decreased sweating). What will be the MOST possible lesion?",
+      "options": {
+        "A": "Tumor at the apex of the lung compressing on the cervical sympathetic ganglion",
+        "B": "Medial medullary infarction",
+        "C": "Internal carotid artery dissection at carotid sinus",
+        "D": "Posterior communicating artery aneurysm compressing on CNIII",
+        "E": "Ciliary ganglion lesion"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q5": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Most optimal anatomical site for central venous catheterisation of internal jugular vein? (refry)",
+      "options": {
+        "A": "above mid point of jugular arch",
+        "B": "In the triangle formed by manubrium, clavicle and first rib",
+        "C": "1-2cm lateral to the clavicular head of SCM muscle",
+        "D": "Between medial and middle third of clavicle",
+        "E": "Between the clavicular head and sternal head of the sternocleidomastoid muscle"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q9": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A man is diagnosed with squamous cell carcinoma in the left palatine tonsil, to which group of lymph nodes on the left would the cancer first metastasize to?",
+      "options": {
+        "A": "Retropharyngeal lymph nodes",
+        "B": "Superficial cervical lymph nodes",
+        "C": "Supraclavicular lymph nodes",
+        "D": "Submandibular lymph nodes??",
+        "E": "Deep cervical lymph nodes"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q10": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A boy is suffering from fever and difficulty swallowing after pharyngitis. On CT scan, there is local abscess posterior to buccopharyngeal fascia but anterior to alar fascia, which space is the abscess in?",
+      "options": {
+        "A": "Danger space",
+        "B": "Retropharyngeal space",
+        "C": "Pretracheal space",
+        "D": "Prevertebral space"
+      },
+      "answer": "B",
+      "explanation": ""
     }
   }
 }
