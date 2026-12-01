@@ -4472,26 +4472,40 @@
       "MEDU3300 Human Structure II": {
         "byYear": {
           "2013-14": [
-            "13-14 MEDU3300 Final Q21"
+            "13-14 MEDU3300 Final Q21",
+            "13-14 MEDU3300 Test Q4",
+            "13-14 MEDU3300 Test Q5",
+            "13-14 MEDU3300 Test Q7",
+            "13-14 MEDU3300 Test Q8",
+            "13-14 MEDU3300 Final Q10",
+            "13-14 MEDU3300 Final Q15",
+            "13-14 MEDU3300 Final Q26"
           ],
           "2014-15": [
             "14-15 MEDU3300 Final Q53",
             "14-15 MEDU3300 Final Q56",
-            "14-15 MEDU3300 Final Q60"
+            "14-15 MEDU3300 Final Q60",
+            "14-15 MEDU3300 Test Q1",
+            "14-15 MEDU3300 Test Q2",
+            "14-15 MEDU3300 Final Q54"
           ],
           "2015-16": [
             "15-16 MEDU3300 Test Q2",
             "15-16 MEDU3300 Final Q49",
             "15-16 MEDU3300 Final Q2",
             "15-16 MEDU3300 Final Q4",
-            "15-16 MEDU3300 Final Q59"
+            "15-16 MEDU3300 Final Q59",
+            "15-16 MEDU3300 Test Q9",
+            "15-16 MEDU3300 Test Q10",
+            "15-16 MEDU3300 Test Q16"
           ],
           "2016-17": [
             "16-17 MEDU3300 Test Q14",
             "16-17 MEDU3300 Test Q15",
             "16-17 MEDU3300 Final Q52",
             "16-17 MEDU3300 Test Q5",
-            "16-17 MEDU3300 Final Q1"
+            "16-17 MEDU3300 Final Q1",
+            "16-17 MEDU3300 Final Q53"
           ],
           "2017-18": [
             "17-18 MEDU3300 Test Q7",
@@ -4500,7 +4514,8 @@
             "17-18 MEDU3300 Final Q41",
             "17-18 MEDU3300 Final Q44",
             "17-18 MEDU3300 Test Q1",
-            "17-18 MEDU3300 Final Q29"
+            "17-18 MEDU3300 Final Q29",
+            "17-18 MEDU3300 Final Q20"
           ],
           "2018-19": [
             "18-19 MEDU3300 Test Q14",
@@ -4508,7 +4523,8 @@
             "18-19 MEDU3300 Final Q14",
             "18-19 MEDU3300 Final Q38",
             "18-19 MEDU3300 Test Q3",
-            "18-19 MEDU3300 Final Q1"
+            "18-19 MEDU3300 Final Q1",
+            "18-19 MEDU3300 Final Q23"
           ],
           "2019-20": [
             "19-20 MEDU3300 Test Q8",
@@ -4531,7 +4547,10 @@
             "21-22 MEDU3300 Test Q6",
             "21-22 MEDU3300 Final Q1",
             "21-22 MEDU3300 Final Q51",
-            "21-22 MEDU3300 Final Q3"
+            "21-22 MEDU3300 Final Q3",
+            "21-22 MEDU3300 Final Q4",
+            "21-22 MEDU3300 Final Q6",
+            "21-22 MEDU3300 Final Q7"
           ],
           "2022-23": [
             "22-23 MEDU3300 Test Q1",
@@ -4541,7 +4560,9 @@
             "22-23 MEDU3300 Test Q3",
             "22-23 MEDU3300 Final Q3",
             "22-23 MEDU3300 Final Q4",
-            "22-23 MEDU3300 Final Q5"
+            "22-23 MEDU3300 Final Q5",
+            "22-23 MEDU3300 Final Q7",
+            "22-23 MEDU3300 Final Q8"
           ],
           "2023-24": [
             "23-24 MEDU3300 Test Q1",
@@ -4554,7 +4575,8 @@
             "23-24 MEDU3300 Final Q3",
             "23-24 MEDU3300 Final Q4",
             "23-24 MEDU3300 Final Q5",
-            "23-24 MEDU3300 Final Q26"
+            "23-24 MEDU3300 Final Q26",
+            "23-24 MEDU3300 Test Q4"
           ],
           "2024-25": [
             "24-25 MEDU3300 Test Q2",
@@ -4606,10 +4628,72 @@
             "Extra MEDU3300 Orbit Q15",
             "Extra MEDU3300 Orbit Q16",
             "Extra MEDU3300 Orbit Q17",
-            "Extra MEDU3300 Orbit Q18"
+            "Extra MEDU3300 Orbit Q18",
+            "Extra MEDU3300 Neck Q1",
+            "Extra MEDU3300 Neck Q2",
+            "Extra MEDU3300 Neck Q3",
+            "Extra MEDU3300 Neck Q4",
+            "Extra MEDU3300 Neck Q5",
+            "Extra MEDU3300 Neck Q6",
+            "Extra MEDU3300 Neck Q7",
+            "Extra MEDU3300 Neck Q8",
+            "Extra MEDU3300 Neck Q9",
+            "Extra MEDU3300 Neck Q10",
+            "Extra MEDU3300 Neck Q11",
+            "Extra MEDU3300 Neck Q12",
+            "Extra MEDU3300 Neck Q13",
+            "Extra MEDU3300 Neck Q14",
+            "Extra MEDU3300 Neck Q15",
+            "Extra MEDU3300 Neck Q16",
+            "Extra MEDU3300 Neck Q17",
+            "Extra MEDU3300 Neck Q18",
+            "Extra MEDU3300 Neck Q19"
           ]
         },
         "byTopic": {
+          "Neck": [
+            "Extra MEDU3300 Neck Q1",
+            "Extra MEDU3300 Neck Q2",
+            "Extra MEDU3300 Neck Q3",
+            "Extra MEDU3300 Neck Q4",
+            "Extra MEDU3300 Neck Q5",
+            "Extra MEDU3300 Neck Q6",
+            "Extra MEDU3300 Neck Q7",
+            "Extra MEDU3300 Neck Q8",
+            "Extra MEDU3300 Neck Q9",
+            "Extra MEDU3300 Neck Q10",
+            "Extra MEDU3300 Neck Q11",
+            "Extra MEDU3300 Neck Q12",
+            "Extra MEDU3300 Neck Q13",
+            "Extra MEDU3300 Neck Q14",
+            "Extra MEDU3300 Neck Q15",
+            "Extra MEDU3300 Neck Q16",
+            "Extra MEDU3300 Neck Q17",
+            "Extra MEDU3300 Neck Q18",
+            "Extra MEDU3300 Neck Q19",
+            "13-14 MEDU3300 Test Q4",
+            "13-14 MEDU3300 Test Q5",
+            "13-14 MEDU3300 Test Q7",
+            "13-14 MEDU3300 Test Q8",
+            "13-14 MEDU3300 Final Q10",
+            "13-14 MEDU3300 Final Q15",
+            "13-14 MEDU3300 Final Q26",
+            "14-15 MEDU3300 Test Q1",
+            "14-15 MEDU3300 Test Q2",
+            "14-15 MEDU3300 Final Q54",
+            "15-16 MEDU3300 Test Q9",
+            "15-16 MEDU3300 Test Q10",
+            "15-16 MEDU3300 Test Q16",
+            "16-17 MEDU3300 Final Q53",
+            "17-18 MEDU3300 Final Q20",
+            "18-19 MEDU3300 Final Q23",
+            "21-22 MEDU3300 Final Q4",
+            "21-22 MEDU3300 Final Q6",
+            "21-22 MEDU3300 Final Q7",
+            "22-23 MEDU3300 Final Q7",
+            "22-23 MEDU3300 Final Q8",
+            "23-24 MEDU3300 Test Q4"
+          ],
           "Orbit": [
             "Extra MEDU3300 Orbit Q1",
             "Extra MEDU3300 Orbit Q2",
@@ -42185,6 +42269,696 @@
       },
       "answer": "A",
       "explanation": "Most discerning detail in this question is ‘the common tendinous ring is unaffected’\nInside the ring: Superior and Inferior division of the occulomotor nerve, nasociliary\nOutside the ring: Frontal nerve, lacrimal nerve and trochlear nerve"
+    },
+    "Extra MEDU3300 Neck Q1": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following groups of muscles demarcates the posterior triangle of the neck?",
+      "options": {
+        "A": "Sternocleidomastoid and trapezius",
+        "B": "Strap muscles and sternocleidomastoid",
+        "C": "Levator scapulae and splenius capitis",
+        "D": "Scalenus medius and posterior",
+        "E": "Scalenus anterior and medius"
+      },
+      "answer": "A",
+      "explanation": "A is correct. The anterior triangle is marked by SCM, mandible and midline.\nNpy: Posterior triangle: SCM, trapezius and the middle one-third of the clavicle"
+    },
+    "Extra MEDU3300 Neck Q2": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The infrahyoid muscles are innervated by which of the following?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Mandibular nerve",
+        "C": "Cervical plexus",
+        "D": "Brachial plexus",
+        "E": "Vagus nerve"
+      },
+      "answer": "C",
+      "explanation": "Infrahyoid muscles are also called strap muscles, as they span between the hyoid, sternum and thyroid cartilage, e.g. sternohyoid, sternohyoid, thyrohyoid. Omohyoid spanning from hyoid to scapula is also strap muscle. All of them are supplied by ansa cervicalis formed by C1-C3 roots, while thyrohyoid (and geniohyoid deep to the floor of oral cavity, mylohyoid) is supplied by C1 nerve instead.\nMe: Thyrohyoid is indeed supplied by C1, but it is noteworthy that the C1 fibers are distributed by hypoglossal nerve."
+    },
+    "Extra MEDU3300 Neck Q3": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "With regard to the internal jugular vein, which of the following best describes the relationship with other structures?",
+      "options": {
+        "A": "Posteromedial to the mandible",
+        "B": "Anteromedial to the common carotid artery",
+        "C": "Posterior to vagus nerve",
+        "D": "Posterior to sympathetic trunk",
+        "E": "Posterior to esophagus"
+      },
+      "answer": "A",
+      "explanation": "IJV leaves the jugular foramen posteromedial to the parotid gland, which is then of course posteromedial to the ramus of mandible as well, as it is covered by the parotid gland on two sides. IJV is lateral to common carotid artery, anterior to CN X, anterolateral to sympathetic trunk, and lateral to the esophagus.\nMe: Note that vagus nerve is basically always posteromedial to the IJV, starting from the jugular foramen."
+    },
+    "Extra MEDU3300 Neck Q4": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "With regard to the external carotid artery,",
+      "options": {
+        "A": "It is crossed laterally by hypoglossal nerve",
+        "B": "It is crossed laterally by spinal accessory nerve.",
+        "C": "It is medially related to wall of pharynx for part of its course"
+      },
+      "answer": "A",
+      "explanation": "The carotid system has some relationships with CN IX-XII as they all run within the superior part of carotid sheath, and leave at different levels.\nCN IX courses medially between the ECA at the front and ICA at the back, then runs anteriorly to supply the stylopharyngeus and taste sensation of posterior 1/3 of tongue. It is the highest CN among those CN running within the sheath, and hence it is the only CN superior to bifurcation of common carotid artery to run between ICA, ECA.\nCN X just runs between IJV and the carotid system without crossing anything, then descends to the thorax anteriorly to the 1st part of subclavian artery.\nCN XI runs posteriorly from carotid sheath to course under trapezius and SCM. It then emerges at posterior border of SCM 1 cm superior to the Erb’s point, where superficial cutaneous branches of cervical plexus emerge.\nCN XII runs laterally to ECA to supply extrinsic muscles (Except palatoglossus), and then lateral to the hyoglossus along with dorsal lingual vein.\nECA is not closely related to the wall of pharynx."
+    },
+    "Extra MEDU3300 Neck Q5": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Concerning the triangles of the neck, which of the following is false?",
+      "options": {
+        "A": "Ansa cervicalis goes as far as the posterior triangle",
+        "B": "Cutaneous nerve supplying the shoulder goes below the spinal accessory nerve in the posterior triangle",
+        "C": "One of the boundaries of the anterior triangle is formed by mandible.",
+        "D": "Spinal accessory nerve crosses the floor of the posterior triangle.",
+        "E": "Omohyoid muscle crosses both the anterior and posterior triangles."
+      },
+      "answer": "A",
+      "explanation": "Ansa cervicalis is on the anterior surface of carotid sheath, which is within the anterior triangle of neck, bounded between SCM, mandible and midline."
+    },
+    "Extra MEDU3300 Neck Q6": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following structures will drain its lymphatics to the supraclavicular lymph nodes?",
+      "options": {
+        "A": "Breast",
+        "B": "Upper limb",
+        "C": "Lung",
+        "D": "Stomach",
+        "E": "All of the above"
+      },
+      "answer": "E",
+      "explanation": "Supraclavicular lymph nodes serve as the last stop before draining into thoracic duct or right lymphatic duct. They receive lymph from axillary nodes, which receive lymph from upper limbs, shoulder and the breast (75% of all its lymph, this is represents most likely route of metastasis of breast cancer). Subclavian lymph trunk arises from these nodes to drain into thoracic duct or right lymphatic duct, then returns to general circulation.\nAs the viscera in thorax and abdomen drains their lymph into thoracic duct, the left supraclavicular nodes (Virchow's nodes) will have access to lymph returning from all viscera indirectly via the subclavian trunk or even directly as some supraclavicular nodes are just near the end of thoracic duct. Hence, they act as the sentinel lymph nodes of cancers from abdominal viscera as they are the first lymph node series to be metastasized by the cancer cells, causing Troisier’s sign (Enlarged Virchow’s node)."
+    },
+    "Extra MEDU3300 Neck Q7": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is false?",
+      "options": {
+        "A": "Maxillary artery supplies the hard palate",
+        "B": "The terminal branches of external carotid artery are maxillary and superficial temporal arteries.",
+        "C": "Internal carotid has no branches in neck",
+        "D": "Anterior scalene is attached to mid-point of the clavicle."
+      },
+      "answer": "D",
+      "explanation": "Anterior and middle scalene attach to 1st rib instead of clavicle. Posterior scalene, the external surface of the 2nd rib."
+    },
+    "Extra MEDU3300 Neck Q8": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which is the most posterior?",
+      "options": {
+        "A": "Prevertebral fascia",
+        "B": "Trapezius",
+        "C": "Spinal cord",
+        "D": "Thyrohyoid membrane",
+        "E": "Sympathetic trunk"
+      },
+      "answer": "B",
+      "explanation": "The thyrohyoid membrane between hyoid and thyroid cartilage is obviously the most anterior structure. You can simply palpate it yourself. Prevertebral fascia and sympathetic trunk is a bit troublesome because different sources have different sayings. Prof. Kwong and Moore say prevertebral fascia wraps the sympathetic trunk, while Netter says sympathetic trunk lies anterior to prevertebral fascia. I would prefer the former saying because I found a paper confirming such relation in fresh cadavers. Nevertheless, these things are anterior to spinal cord and vertebral column. However, trapezius and its investing fascia remain to be the most posterior structures here.\nThe link for paper: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518767/\nMe: Sympathetic trunk is more likely to be lying anterior to the prevertebral fascia\nEdit: nvm I’m not so sure about this anymore. I guess it is variable but a lot of books or literature do describe it as posterior to prevertebral fascia."
+    },
+    "Extra MEDU3300 Neck Q9": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which one cannot be seen in the posterior triangle of neck?",
+      "options": {
+        "A": "Ansa cervicalis",
+        "B": "Scalene muscles",
+        "C": "Brachial plexus"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Neck Q10": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The apex of lung is above medial of clavicle by",
+      "options": {
+        "A": "4.5 cm",
+        "B": "2.5 cm",
+        "C": "1.5 cm",
+        "D": "0.5 cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Neck Q11": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following cannot be identified from the lateral neck X-ray?",
+      "options": {
+        "A": "Epiglottis",
+        "B": "Hyoid bone",
+        "C": "Retropharyngeal soft tissue",
+        "D": "Vocal cord",
+        "E": "Cervical vertebras"
+      },
+      "answer": "D",
+      "explanation": "Perhaps because vocal cord is too thin and does not contain cartilage or bone.\nMe: I think more likely because vocal cords are obscured by the thyroid cartilage? idk"
+    },
+    "Extra MEDU3300 Neck Q12": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Correct order from anterior to posterior",
+      "options": {
+        "A": "Subclavian vein / scalenus anterior / subclavian artery / brachial plexus",
+        "B": "Subclavian vein / subclavian artery / scalenus anterior / brachial plexus",
+        "C": "Scalenus anterior / subclavian vein / subclavian artery / brachial plexus",
+        "D": "Subclavian artery / subclavian vein / scalenus anterior / brachial plexus",
+        "E": "Subclavian artery / subclavian verin / brachial plexus / scalenus anterior"
+      },
+      "answer": "A",
+      "explanation": "First, scalenus anterior (Anterior scalene) separates the subclavian vein at the front, and subclavian artery at the back. Brachial plexus emerges between anterior and middle scalenes to run on the back of subclavian artery."
+    },
+    "Extra MEDU3300 Neck Q13": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is not true for the external carotid artery?",
+      "options": {
+        "A": "It is crossed laterally by hypoglossal nerve",
+        "B": "It is crossed laterally by accessory nerve",
+        "C": "Its first branch is superior thyroid artery",
+        "D": "Part of its course is related medially to the wall of pharynx (not sure what this mean)",
+        "E": "Its pulsation can be felt at the origin of it"
+      },
+      "answer": "B",
+      "explanation": "A is true as hypoglossal nerve is the only CN that runs lateral to ECA and ICA. B is must wrong as CN XI runs posteriorly and crosses the IJV laterally. C is true, recall the She Always Likes Friends Over Papa, Mama, and Sister mnemonics for branches of ECA. I start to get confused about D. The previous question says D is not correct, while here it says D is correct. I think it could just be a word play by Prof. Kwong. Anyway, ECA runs lateral to the posterior limit of pharynx, lateral to the pharyngeal raphe. E is correct as carotid pulse can be felt at the bifurcation of carotid at C3-C4 level.\nShe: Superior thyroid artery (Anterior)\nAlways: Ascending pharyngeal artery (Medial)\nLikes: Lingual artery (Anterior)\nFriends: Facial artery (Anterior)\nOver: Occipital artery (Posterior)\nPapa: Posterior auricular artery (Posterior)\nMama: Maxillary artery (Terminal, anterior)\nSister: Superficial temporal artery (Terminal, superior)"
+    },
+    "Extra MEDU3300 Neck Q14": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is true for thyrocervical trunk?",
+      "options": {
+        "A": "It is a branch of external carotid artery",
+        "B": "It separates cupula from brachial plexus",
+        "C": "It gives superior thyroid artery which supplies superior aspects of thyroid",
+        "D": "It gives inferior thyroid artery which supplies only the posterior aspects of thyroid",
+        "E": "It is the second branch of subclavian artery from superior aspect"
+      },
+      "answer": "E",
+      "explanation": "It arises at the first part of subclavian artery, distal to the origin of vertebral artery. So, E is correct as vertebral artery also ascends after its origin. It gives the inferior thyroid artery that supplies the inferior and deep surfaces, as the superior artery supplying the apex of lobes is given out from ECA. Cupula refers to the apex of lung extending ino root of neck, which is of course bound within the first ribs. As the brachial plexus emerges between anterior and middle scalenes that insert to first ribs, then it must be distal to the first rib. Hence, thyrocervical trunk in the first part of subclavian artery will not be possible to separate cupula from the brachial plexus that does not exist there."
+    },
+    "Extra MEDU3300 Neck Q15": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following anatomical structures cannot be identified in axial CT at the level of oropharynx?",
+      "options": {
+        "A": "Submandibular gland",
+        "B": "Tongue",
+        "C": "Thyroid cartilage",
+        "D": "Mandible",
+        "E": "Internal jugular vein"
+      },
+      "answer": "C",
+      "explanation": "Oropharynx spans between the tip of soft palate to the tip of epiglottis. So, it is too high to find the thyroid or cricoid cartilages."
+    },
+    "Extra MEDU3300 Neck Q16": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following best describes the relation of the internal jugular vein?",
+      "options": {
+        "A": "Posteromedial to mandible",
+        "B": "Anteromedial to common carotid artery",
+        "C": "Anterolateral to vagus nerve",
+        "D": "Anterolateral to sympathetic trunk",
+        "E": "Posterior to esophagus"
+      },
+      "answer": "D",
+      "explanation": "Note that option A may also be a possible answer\n\nIJV is anterolateral to vagus nerve only in its course near root of neck, while CCA is anteromedial to vagus nerve. At higher level, IJV is posterior to CN X, and ICA is anterior to CN X. D is correct for all levels in the neck."
+    },
+    "Extra MEDU3300 Neck Q17": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "In which of the following aspects that facial nerve and glossopharyngeal nerve similar with each other?",
+      "options": {
+        "A": "They are the major motor innervations of head",
+        "B": "They transmit sensory impulse from nose, mouth, pharynx and palate to brain",
+        "C": "They give motor fibres to upper pharynx",
+        "D": "Both of them have branch enters infratemporal region",
+        "E": "Each of the nerve form 2 parasympathetic ganglion"
+      },
+      "answer": "D",
+      "explanation": "Me: This question probably does not belong to ‘Neck’??"
+    },
+    "Extra MEDU3300 Neck Q18": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "CN XI",
+      "options": {
+        "A": "Descends lateral to the posterior belly of digastric muscle",
+        "B": "Emerges above brachial plexus",
+        "C": "Emerges below cervical plexus",
+        "D": "Goes to scalenus anterior muscle",
+        "E": "Is made up of axons that originate from medulla oblongata"
+      },
+      "answer": "B",
+      "explanation": "Posterior belly of digastric muscle covers the carotid sheath and CN IX-XII laterally, so these CN all descends medial to the posterior belly of digastric. CN XI is descending lateral to IJV, instead of the digastric. CN XI emerges 1-2 cm above the cervical plexus, which is in fact above the brachial plexus as well. So, CN XI is superior to both cervical and brachial plexus. CN XI arises from accessory nucleus in cervical spinal cord, instead of medulla. E is referring to the cranial root of CN XI originating from nucleus ambiguus in rostral medulla, which is part of CN X."
+    },
+    "Extra MEDU3300 Neck Q19": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 19,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Phrenic nerve",
+      "options": {
+        "A": "Crosses subclavian artery at a point medial to thyrocervical trunk",
+        "B": "Travels in front of 1st rib",
+        "C": "Travels on the surface of scalenus medius",
+        "D": "Is covered by internal jugular vein in part of its course",
+        "E": "Is posterior to subclavian artery"
+      },
+      "answer": "D",
+      "explanation": "Phrenic nerve emerges between anterior and middle scalenes, thus running on the surface of anterior scalene. It then descends anterior to the 1st part of subclavian artery (Still posterior to subclavian vein), entering the thorax lateral to internal thoracic artery posterior to the 1st rib. As the internal thoracic artery is the most lateral branch among the 3 branches in the 1st part of subclavian artery, phrenic nerve is then lateral to all of them. IJV is anterior to phrenic nerve throughout almost all its length in the neck and phrenic nerve is no longer covered by IJV only near the root of neck."
+    },
+    "13-14 MEDU3300 Test Q4": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The middle lymph node of the deep chain receive drainage from",
+      "options": {
+        "A": "Parathyroid gland",
+        "B": "Thyroid gland",
+        "C": "Lip",
+        "D": "Tongue",
+        "E": "Mandible"
+      },
+      "answer": "D",
+      "explanation": "Deep cervical nodes receive vessels from deep structures and viscera, including the palatine tonsil, tongue and nasal cavity. I suspect that such middle lymph node is referring to the jugulodigastric node receiving drainage from tonsil and tongue."
+    },
+    "13-14 MEDU3300 Test Q5": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The sympathetic trunk is anterior to which of the following?",
+      "options": {
+        "A": "Carotid sheath",
+        "B": "Prevertebral fascia",
+        "C": "Investing fascia",
+        "D": "Scalenus medius muscle",
+        "E": "Sternocleidomastoid muscle"
+      },
+      "answer": "D",
+      "explanation": "Sympathetic trunk runs on the surface of longus capitus (Upper part containing superior cervical ganglion) and longus colli (Lower part containing middle cervical ganglion), which are prevertebral muscles. Prevertebral fascia then wraps around the muscles and sympathetic trunk, hence B is false. Longus muscles are even more anterior than the anterior scalene, and hence the sympathetic trunk will be anterior to middle scalene. Carotid sheath is anterior to the sympathetic trunk. SCM is lateral to the trunk, and investing fascia is simply everywhere around the sympathetic trunk wrapping around SCM and trapezius."
+    },
+    "13-14 MEDU3300 Test Q7": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The relation of the internal jugular vein is best described as being:",
+      "options": {
+        "A": "posteromedial to mandible",
+        "B": "anteromedial to common carotid artery",
+        "C": "posterior to the vagus nerve",
+        "D": "posterior to the sympathetic trunk",
+        "E": "posterior to oesophagus"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Test Q8": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following anatomical structures cannot be identified on lateral X-ray of the neck?",
+      "options": {
+        "A": "Retropharyngeal soft tissue",
+        "B": "Hyoid",
+        "C": "Vocal cord",
+        "D": "Mandible",
+        "E": "Epiglottis"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q10": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The sympathetic trunk is anterior to which of the following?",
+      "options": {
+        "A": "Carotid sheath",
+        "B": "Prevertebral fascia",
+        "C": "Investing fascia",
+        "D": "Scalenus medius muscle",
+        "E": "Sternocleidomastoid muscle"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q15": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The apex of lung is above medial of clavicle by",
+      "options": {
+        "A": "4.5 cm",
+        "B": "2.5 cm",
+        "C": "1.5 cm",
+        "D": "0.5 cm"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q26": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 26,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The relation of the internal jugular vein is best described as being:",
+      "options": {
+        "A": "posteromedial to mandible",
+        "B": "anteromedial to common carotid artery",
+        "C": "posterior to the vagus nerve",
+        "D": "posterior to the sympathetic trunk",
+        "E": "posterior to oesophagus"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "14-15 MEDU3300 Test Q1": {
+      "year": "2014-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Judging from length and pathway, which of the following is most likely damaged in vocal cord paralysis?",
+      "options": {
+        "A": "Right recurrent laryngeal nerve",
+        "B": "Left recurrent laryngeal nerve",
+        "C": "External laryngeal nerve",
+        "D": "Left internal laryngeal nerve",
+        "E": "Right internal laryngeal nerve"
+      },
+      "answer": "B",
+      "explanation": "This is because LRLN arises much lower and hooks around the aortic arch to ascend towards the larynx, while RRLN just hooks around the 1st part of right subclavian a. External laryngeal nerve only supplies the cricothyroid muscle to extend the vocal cord, while RLNs supply all other muscles and have much greater significance. Internal laryngeal nerve does not supply vocal cord muscles at all."
+    },
+    "14-15 MEDU3300 Test Q2": {
+      "year": "2014-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Carotid bodies are located at",
+      "options": {
+        "A": "Root of common carotid artery",
+        "B": "External carotid artery",
+        "C": "Internal jugular vein",
+        "D": "Bifurcation of common carotid artery",
+        "E": "Internal carotid artery"
+      },
+      "answer": "D",
+      "explanation": "Be careful with this. Carotid bodies are peripheral chemoreceptors detecting pH, PaCO2 and PaO2, and are in the bifurcation of common carotid artery. However, there is also something called carotid sinus, which is a recess in the inferior end of ICA just above the bifurcation for baroreceptors detecting MAP and its rate of change to elicit baroreceptor reflex. Both carotid bodies and sinuses are innervated by the carotid sinus nerve that returns the visceral afferent signals to the solitary nucleus (NTS) in medulla."
+    },
+    "14-15 MEDU3300 Final Q54": {
+      "year": "2014-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 54,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Carotid bodies are located at",
+      "options": {
+        "A": "Root of common carotid artery",
+        "B": "External carotid artery",
+        "C": "Internal jugular vein",
+        "D": "Bifurcation of common carotid artery",
+        "E": "Internal carotid artery"
+      },
+      "answer": "D",
+      "explanation": "Carotid sinus with baroreceptors is at initial dilated portion of ICA, which is different from carotid bodies with chemoreceptors."
+    },
+    "15-16 MEDU3300 Test Q9": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "The thyrocervical trunk is:",
+      "options": {
+        "A": "the first branch in the external carotid artery",
+        "B": "separates cupula from brachial plexus",
+        "C": "gives superior thyroid artery which supplies superior aspects of the thyroid",
+        "D": "gives off inferior thyroid artery supplies only posterior surface of thyroid",
+        "E": "is the second branch from superior aspect of subclavian artery"
+      },
+      "answer": "E",
+      "explanation": "A. External carotid artery is a branch of common carotid artery, not thyrocervical trunk\nC. Superior thyroid artery is a branch of external carotid artery\nD. posterior surface of thyroid → postero-inferior parts of the gland, e.g. pharynx, oesophagus, etc.\nhttps://en.wikipedia.org/wiki/Inferior_thyroid_artery\nE. second branch from superior aspect\n1st superior: right vertebral\n2nd superior: thyrocervical trunk\n1st inferior: internal thoracic\nHe did mention some of the names of the branch in the panopto but didn’t include the photo below LOL maybe out-syl\n\n![](img/15-16_MEDU3300_Test_Q9_1796126194082.png)\n![](img/15-16_MEDU3300_Test_Q9_1796126198138.png)"
+    },
+    "15-16 MEDU3300 Test Q10": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is FALSE about ECA?",
+      "options": {
+        "A": "it is crossed laterally by hypoglossal nerve",
+        "B": "it is crossed laterally by accessory nerve",
+        "C": "it’s first branch is the superior thyroid artery",
+        "D": "it is related medially to the wall of pharynx",
+        "E": "it’s pulse can be easily palpated at the origin"
+      },
+      "answer": "B",
+      "explanation": "ABD:\n![](img/15-16_MEDU3300_Test_Q10_1796126213156.png)\n\nC: correct according to: https://aclandanatomy.com/multimediaplayer.aspx?multimediaid=10528539\nD: correct, medial to the ECA is the pharynx"
+    },
+    "15-16 MEDU3300 Test Q16": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Which of the following is false?",
+      "options": {
+        "A": "Maxillary artery supplies the hard palate and nose",
+        "B": "The terminal branch of external carotid artery is superficial temporal artery and maxillary artery",
+        "C": "Internal carotid artery has no branches in neck",
+        "D": "Anterior scalene is attached to the mid-point of the clavicle",
+        "E": "Vertebral arteries from different sides arise from different arteries"
+      },
+      "answer": "D",
+      "explanation": "A is correct as it gives out the greater palatine artery for hard palate and sphenopalatine artery for nasal cavity in the pterygopalatine fossa. B is clearly correct. C is correct also. D is false as anterior scalene inserts to 1st rib instead of clavicle. E could be correct in some individuals, as the left VA could arise in aortic arch directly between left common carotid and left subclavian artery in 5% of population, while the right VA could also arise at the origin of right subclavian artery from brachiocephalic trunk. Although it may not hold true for all individuals, such anatomical variations do exist. D is must wrong compared to E.\n\nA\nB\n![](img/15-16_MEDU3300_Test_Q16_1796126235766.png)\nhttps://medchrome.com/basic-science/anatomy/external-carotid-artery-branches/\nD attached to the first / second rib but not midpoint of clavicle\n![](img/15-16_MEDU3300_Test_Q16_1796126247169.png)\nE Left vertebral: left subclavian a. VS right vertebral: right subclavian a.\nShd be both subclavian, since LEFT and RIGHT subclavian are different, E can be seen as correct\n![](img/15-16_MEDU3300_Test_Q16_1796126261816.png)"
+    },
+    "16-17 MEDU3300 Final Q53": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 53,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A patient who had undergone surgery at posterior triangle of neck 4 months ago presents again with chronic diaphragm paralysis on the operated side. Which is the most likely complication of surgery?",
+      "options": {
+        "A": "Nerve running towards trapezius has been damaged",
+        "B": "The membrane at the base of the neck where the vertebral artery ascends is damaged.",
+        "C": "The artery 3cm above the clavicle is fixed to a stretched condition.",
+        "D": "Some arteries along the brachial plexus were damaged",
+        "E": "The clavicle head of the SCM has displaced to a medial position"
+      },
+      "answer": "C",
+      "explanation": "Answer provided by ah sai (updated, 2024)\nMe: I have discussed this question with Ah Sai again. He said that when prof. Kwong was still in charge of teaching, the model answer was indeed B (as provided by rodman in previous sources). However, more recently since Maria is in charge, Ah Sai and her have discussed this question again, and Maria inclined towards C as the best answer. Ah sai said that he has since changed the model answer to C in the question bank.\n\nOLD Explanation from ah sai (which explains why the OLD answer is B)\nThe key point is to identify the structure close to phrenic nerve\nFor B, the membranous prevertebral fascia as the vertebral a. ascends through the transverse foramina of C6 to C1.\nAs the phrenic nerve descends on the surface of anterior scalene muscle, it must be surrounded by prevertebral fascia. Thus if there is damage to prevertebral fascia, it will cause phrenic nerve injury\n\nExplanation from Rodman (which explains why the OLD answer is B)\nTo make it simple, inferior part of phrenic nerve descends in the vertebral artery triangle between longus colli and anterior scalene after it emerges from medial border of anterior scalene, and will be bound within the prevertebral fascia like the sympathetic trunk. So, interruption of prevertebral fascia at vertebral artery triangle will also be likely to damage the phrenic nerve to cause diaphragm paralysis. However, this region is already in the anterior triangle, so the injury is caused by indirect injury to there, by stretching the prevertebral fascia covering both posterior and anterior triangles.\n\nA is obviously wrong as accessory nerve injury will just cause SCM and trapezius paralysis. C is too vague. D should be referring to the dorsal scapular, suprascapular arteries and costocervical trunk emerging from subclavian artery along brachial plexus. This may not cause any functional consequence as scapular anastomosis will compensate for the reduced blood supply to scapular muscles. However, the hemorrhage may press on brachial plexus to cause paralysis and pain over upper limb. Phrenic nerve is too proximal to be affected here. E is wrong as SCM is too superficial to affect the phrenic nerve descending between subclavian artery and 1st rib.\n\n![](img/16-17_MEDU3300_Final_Q53_1796126346718.jpeg)\n![](img/16-17_MEDU3300_Final_Q53_1796126350413.png)\n![](img/16-17_MEDU3300_Final_Q53_1796126355053.png)\n\nMe: Not sure if I agree entirely with Ah Sai and Rodman. I think C is also a very probable answer, and I will attempt to explain why. An artery 3cm above the clavicle could be referring to the subclavian artery, which, according to maria, is indeed 2 – 3cm above the clavicle. However, it could also be referring to the suprascapular artery or the transverse cervical artery, which is also approximately 3cm above the clavicle (Ah Sai said that transverse cervical artery would be a better choice here). In Maria’s slides (2024 – 25 version, neck II, slide 25), she mentioned that the phrenic nerve ‘could be clamped by the two arteries running transversely on its surface against the scalenus anterior’, the two arteries likely being the suprascapular and transverse cervical arteries.\n![](img/16-17_MEDU3300_Final_Q53_1796126365889.png)\nRefer to the figure (from Grant’s atlas of anatomy) below to understand the relation between the two arteries and the phrenic nerve.\n\nIf the (a branch of the) transverse cervical artery (verified by Ah Sai) is fixed to a stretched condition, it could probably compress on the phrenic nerve, causing hemidiaphragmatic paralysis.\nAnother thing to note is that, in option B, ‘The membrane at the base of the neck’ is such a weird phrasing. Prevertebral fascia is a fascial layer, and it is not just present at the base of the neck, so I don’t see why the question setter would refer to it as ‘membrane’. When I first tried this question, my instinctive thought about the identity of the ‘membrane’ is in fact the suprapleural membrane (sibson’s fascia), which anchors the cervical pleura to the C7 transverse process. It is exactly at the root of neck covering the apex of lung, and it lies just beneath the subclavian artery. The vertebral artery ascends postero-superiorly on its surface. The membrane was described in Maria’s slides as well (2024 – 25 version, neck II, slide 24). If the ‘membrane at the base of the neck’ is actually referring to the suprapleural membrane, the B would be wrong. (Ah sai says this is irrelevant)"
+    },
+    "17-18 MEDU3300 Final Q20": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 20,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A patient who had undergone surgery at posterior triangle of neck 4 months ago presents again with chronic diaphragm paralysis on operated side. Which is the most likely complication of surgery?",
+      "options": {
+        "A": "Nerve running towards trapezius has been damaged",
+        "B": "The membrane at the base of neck where vertebral artery ascends is damaged",
+        "C": "The artery 3cm above clavicle is fixed to a stretched condition",
+        "D": "Some arteries along the brachial plexus were damaged",
+        "E": "The clavicle head of the SCM has displaced to a medial position"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q23": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 23,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "A patient who had undergone surgery at the posterior triangle of the neck 4 months ago presents again with chronic diaphragm paralysis on the operated side. Which is the most likely complication of surgery?",
+      "options": {
+        "A": "Nerve running towards trapezius has been damaged",
+        "B": "The membrane at the base of neck where vertebral artery ascends is damaged",
+        "C": "The artery 3cm above clavicle is fixed to a stretched condition",
+        "D": "Some arteries along the brachial plexus were damaged",
+        "E": "The clavicle head of the SCM has displaced to a medial position"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Final Q4": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Before joining the subclavian vein, the left external jugular vein normally pierces through:",
+      "options": {
+        "A": "The deep cervical fascia",
+        "B": "The platysma",
+        "C": "The sternocleidomastoid",
+        "D": "The supraclavicular nodes",
+        "E": "The thoracic duct"
+      },
+      "answer": "A",
+      "explanation": "External jugular vein runs on the surface of SCM after its origin from posterior auricular and retromandibular veins, between the investing fascia and platysma. This is why jugular venous pressure can be observed easily from EJV owing to its superficial position. As it reaches the subclavian triangle below inferior belly of omohyoid, it will penetrate the investing fascia to reach the subclavian vein underneath.\n\nOne important clinical significance is that if the vein is cut at this position, the dense investing fascia will keep in laceration open and make it hard to seal. In each inspiration, negative pressure developed in thorax will draw air into the vein to cause air embolism in the right chambers of heart, greatly impairing the circulation. This causes potentially lethal dyspnea and cyanosis."
+    },
+    "21-22 MEDU3300 Final Q6": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "An aneurysm was found developing on the second part of the right subclavian artery of a chronic cardiovascular patient. Which of the following structures on the right side would be first and foremost affected by the aneurysm?",
+      "options": {
+        "A": "Brachiocephalic vein",
+        "B": "Recurrent laryngeal nerve",
+        "C": "Anterior scalene",
+        "D": "Sympathetic trunk",
+        "E": "Vagus"
+      },
+      "answer": "C",
+      "explanation": "Obviously the anterior scalene anterior to the 2nd part of subclavian artery will be the first to be affected. Another possible answer would be the costocervical trunk which is the only branch coming out from this part of subclavian artery."
+    },
+    "21-22 MEDU3300 Final Q7": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Regarding the root of neck, arrange from anterior to posterior",
+      "options": {
+        "A": "Anterior scalene, subclavian vein, subclavian artery, brachial plexus",
+        "B": "Subclavian artery, subclavian vein, anterior scalene, brachial plexus",
+        "C": "Subclavian artery, subclavian vein, brachial plexus, anterior scalene",
+        "D": "Subclavian vein, anterior scalene, subclavian artery, brachial plexus",
+        "E": "Subclavian vein, subclavian artery, anterior scalene, brachial plexus"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "22-23 MEDU3300 Final Q7": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Screwdriver penetrating trauma at right posterior neck, hematoma, tracheal deviation. Which of the following arteries is most likely to be injured?",
+      "options": {
+        "A": "Brachiocephalic trunk",
+        "B": "Left superior thyroid artery",
+        "C": "Right common carotid artery",
+        "D": "Right internal carotid artery",
+        "E": "Right vertebral artery"
+      },
+      "answer": "E",
+      "explanation": "The best answer here would be right vertebral artery, as it is the deepest (Most posterior) artery in neck. Vertebral artery runs in the vertebral artery triangle deep to the inferior thyroid artery, then ascends in the foramina transversaria of C1 – C6 vertebrae at the apex of vertebral artery triangle. The lesion is most likely to occur within the triangle before it enters the C6 foramen transversarium, such that the hematoma collects in the triangle to compress and push the trachea towards the left.\n\nTrachea can be palpated beneath cricoid cartilage with your middle finger, while putting your index and ring fingers on medial ends of clavicles on both sides. Clinical skills in year 3 bridging course is almost killing me..."
+    },
+    "22-23 MEDU3300 Final Q8": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "During dissection, a medical student found a small nerve from the hypoglossal nerve, travelling inferior to carotid sheath. Which muscle does it supply?",
+      "options": {
+        "A": "Anterior belly of digastric",
+        "B": "Sternocleidomastoid",
+        "C": "Geniohyoid",
+        "D": "Genioglossus",
+        "E": "Superior belly of omohyoid"
+      },
+      "answer": "C",
+      "explanation": "This small nerve is the C1 nerve followed and then separated from CN XII. C1 nerve continues to supply the geniohyoid and thyrohyoid muscles."
+    },
+    "23-24 MEDU3300 Test Q4": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Neck",
+      "question": "Aneurysm found in the 2nd part of right subclavian artery, which structure is the first and foremost affected?",
+      "options": {
+        "A": "Brachiocephalic vein",
+        "B": "Recurrent laryngeal nerve",
+        "C": "Sympathetic trunk",
+        "D": "Scalenus anterior",
+        "E": "Vagus nerve"
+      },
+      "answer": "D",
+      "explanation": "Second part of subclavian artery runs between anterior and middle scalenes."
     }
   }
 }
