@@ -1053,7 +1053,7 @@ const table = new Handsontable(document.getElementById('spreadsheet'), {
             }
         });
     },
-    licenseKey: "non-commercial-and-evaluation"
+    licenseKey: `This is a Handsontable license key for N/A, issued on 2026-12-03. It includes 1 license: > 1. Trial license under Handsontable Evaluation License Agreement 4.0 of 2026-03-02, for Handsontable DataGrid, for internal use, valid until 2027-01-18 (UTC). Not licensed for production use. To purchase a license, contact sales@handsontable.com. [eyJwcm9kdWN0cyI6eyJoYW5kc29udGFibGUiOnsiY2FwYWJpbGl0aWVzIjpbInRpZXI6cHJvZmVzc2lvbmFsIl0sInVzYWdlX3VudGlsIjoiMjAyNy0wMS0xOCIsIm5vdGljZSI6NDUsImdyYWNlIjoxNSwiZmxhZ3MiOlsidHJpYWwiXX19LCJ2IjoyLCJwcm9zZSI6IjZlZWJkOTI1NGE4OGM5MDYyMmQ3NTA2MWIzYzUzODQ2MGFjMjZmNWZjN2E0NWYxNWNiZDkyZTE3MzBhNjQ5M2MifQa504b462eb6122312bf57ad6545d56a9ad4958c0d80f3386b37a9c180d007ba4430a56b924cb82abd9d2eae2b888a198e58cd4a08268c042e92fbbb2e087a4df]`
 });
 
 addQuestionsDb.addEventListener('change', (e) => {
