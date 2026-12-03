@@ -4480,7 +4480,9 @@
             "13-14 MEDU3300 Final Q10",
             "13-14 MEDU3300 Final Q15",
             "13-14 MEDU3300 Final Q26",
-            "13-14 MEDU3300 Final Q12"
+            "13-14 MEDU3300 Final Q12",
+            "13-14 MEDU3300 Final Q1",
+            "13-14 MEDU3300 Final Q27"
           ],
           "2014-15": [
             "14-15 MEDU3300 Final Q53",
@@ -4502,7 +4504,9 @@
             "15-16 MEDU3300 Test Q15",
             "15-16 MEDU3300 Final Q1",
             "15-16 MEDU3300 Final Q7",
-            "15-16 MEDU3300 Final Q27"
+            "15-16 MEDU3300 Final Q27",
+            "15-16 MEDU3300 Final Q6",
+            "15-16 MEDU3300 Final Q14"
           ],
           "2016-17": [
             "16-17 MEDU3300 Test Q14",
@@ -4512,7 +4516,9 @@
             "16-17 MEDU3300 Final Q1",
             "16-17 MEDU3300 Final Q53",
             "16-17 MEDU3300 Test Q9",
-            "16-17 MEDU3300 Final Q3"
+            "16-17 MEDU3300 Final Q3",
+            "16-17 MEDU3300 Test Q8",
+            "16-17 MEDU3300 Final Q18"
           ],
           "2017-18": [
             "17-18 MEDU3300 Test Q7",
@@ -4524,7 +4530,13 @@
             "17-18 MEDU3300 Final Q29",
             "17-18 MEDU3300 Final Q20",
             "17-18 MEDU3300 Test Q9",
-            "17-18 MEDU3300 Final Q38"
+            "17-18 MEDU3300 Final Q38",
+            "17-18 MEDU3300 Test Q4",
+            "17-18 MEDU3300 Test Q8",
+            "17-18 MEDU3300 Final Q1",
+            "17-18 MEDU3300 Final Q34",
+            "17-18 MEDU3300 Final Q45",
+            "17-18 MEDU3300 Final Q60"
           ],
           "2018-19": [
             "18-19 MEDU3300 Test Q14",
@@ -4536,7 +4548,11 @@
             "18-19 MEDU3300 Final Q23",
             "18-19 MEDU3300 Final Q2",
             "18-19 MEDU3300 Final Q40",
-            "18-19 MEDU3300 Final Q58"
+            "18-19 MEDU3300 Final Q58",
+            "18-19 MEDU3300 Test Q12",
+            "18-19 MEDU3300 Test Q15",
+            "18-19 MEDU3300 Final Q27",
+            "18-19 MEDU3300 Final Q53"
           ],
           "2019-20": [
             "19-20 MEDU3300 Test Q8",
@@ -4546,7 +4562,9 @@
             "19-20 MEDU3300 Final Q14",
             "19-20 MEDU3300 Test Q4",
             "19-20 MEDU3300 Final Q2",
-            "19-20 MEDU3300 Final Q17"
+            "19-20 MEDU3300 Final Q17",
+            "19-20 MEDU3300 Test Q2",
+            "19-20 MEDU3300 Final Q4"
           ],
           "2020-21": [
             "20-21 MEDU3300 Test Q2",
@@ -4559,7 +4577,9 @@
             "20-21 MEDU3300 Test Q5",
             "20-21 MEDU3300 Test Q19",
             "20-21 MEDU3300 Final Q18",
-            "20-21 MEDU3300 Final Q21"
+            "20-21 MEDU3300 Final Q21",
+            "20-21 MEDU3300 Final Q4",
+            "20-21 MEDU3300 Final Q9"
           ],
           "2021-22": [
             "21-22 MEDU3300 Test Q1",
@@ -4573,7 +4593,10 @@
             "21-22 MEDU3300 Final Q7",
             "21-22 MEDU3300 Test Q4",
             "21-22 MEDU3300 Final Q5",
-            "21-22 MEDU3300 Final Q18"
+            "21-22 MEDU3300 Final Q18",
+            "21-22 MEDU3300 Test Q3",
+            "21-22 MEDU3300 Test Q9",
+            "21-22 MEDU3300 Final Q19"
           ],
           "2022-23": [
             "22-23 MEDU3300 Test Q1",
@@ -4591,7 +4614,12 @@
             "22-23 MEDU3300 Final Q6",
             "22-23 MEDU3300 Final Q9",
             "22-23 MEDU3300 Final Q10",
-            "22-23 MEDU3300 Final Q11"
+            "22-23 MEDU3300 Final Q11",
+            "22-23 MEDU3300 Test Q16",
+            "22-23 MEDU3300 Test Q17",
+            "22-23 MEDU3300 Final Q12",
+            "22-23 MEDU3300 Final Q13",
+            "22-23 MEDU3300 Final Q14"
           ],
           "2023-24": [
             "23-24 MEDU3300 Test Q1",
@@ -4611,7 +4639,11 @@
             "23-24 MEDU3300 Final Q10",
             "23-24 MEDU3300 Test Q5",
             "23-24 MEDU3300 Final Q7",
-            "23-24 MEDU3300 Final Q9"
+            "23-24 MEDU3300 Final Q9",
+            "23-24 MEDU3300 Test Q6",
+            "23-24 MEDU3300 Test Q11",
+            "23-24 MEDU3300 Test Q14",
+            "23-24 MEDU3300 Test Q15"
           ],
           "2024-25": [
             "24-25 MEDU3300 Test Q2",
@@ -4630,7 +4662,11 @@
             "24-25 MEDU3300 Final Q7",
             "24-25 MEDU3300 Final Q9",
             "24-25 MEDU3300 Final Q10",
-            "24-25 MEDU3300 Final Q27"
+            "24-25 MEDU3300 Final Q27",
+            "24-25 MEDU3300 Test Q1",
+            "24-25 MEDU3300 Test Q6",
+            "24-25 MEDU3300 Final Q11",
+            "24-25 MEDU3300 Final Q12"
           ],
           "2025-26": [
             "Extra MEDU3300 Skull Q12",
@@ -4650,7 +4686,13 @@
             "25-26 MEDU3300 Test Q3",
             "25-26 MEDU3300 Test Q5",
             "25-26 MEDU3300 Final Q9",
-            "25-26 MEDU3300 Final Q10"
+            "25-26 MEDU3300 Final Q10",
+            "25-26 MEDU3300 Test Q1",
+            "25-26 MEDU3300 Test Q6",
+            "25-26 MEDU3300 Test Q7",
+            "25-26 MEDU3300 Final Q11",
+            "25-26 MEDU3300 Final Q12",
+            "25-26 MEDU3300 Final Q13"
           ],
           "unclassified": [
             "Extra MEDU3300 Skull Q1",
@@ -4706,10 +4748,74 @@
             "Extra MEDU3300 Neck Q22",
             "Extra MEDU3300 Neck Q23",
             "Extra MEDU3300 Neck Q24",
-            "Extra MEDU3300 Neck Q25"
+            "Extra MEDU3300 Neck Q25",
+            "Extra MEDU3300 Parotid Q1",
+            "Extra MEDU3300 Parotid Q2",
+            "Extra MEDU3300 Parotid Q3",
+            "Extra MEDU3300 Parotid Q4",
+            "Extra MEDU3300 Parotid Q5",
+            "Extra MEDU3300 Parotid Q6",
+            "Extra MEDU3300 Parotid Q7",
+            "Extra MEDU3300 Parotid Q8",
+            "Extra MEDU3300 Parotid Q9",
+            "Extra MEDU3300 Parotid Q10"
           ]
         },
         "byTopic": {
+          "Face, Scalp, and Parotid Region": [
+            "Extra MEDU3300 Parotid Q1",
+            "Extra MEDU3300 Parotid Q2",
+            "Extra MEDU3300 Parotid Q3",
+            "Extra MEDU3300 Parotid Q4",
+            "Extra MEDU3300 Parotid Q5",
+            "Extra MEDU3300 Parotid Q6",
+            "Extra MEDU3300 Parotid Q7",
+            "Extra MEDU3300 Parotid Q8",
+            "Extra MEDU3300 Parotid Q9",
+            "Extra MEDU3300 Parotid Q10",
+            "13-14 MEDU3300 Final Q1",
+            "13-14 MEDU3300 Final Q27",
+            "15-16 MEDU3300 Final Q6",
+            "15-16 MEDU3300 Final Q14",
+            "16-17 MEDU3300 Test Q8",
+            "16-17 MEDU3300 Final Q18",
+            "17-18 MEDU3300 Test Q4",
+            "17-18 MEDU3300 Test Q8",
+            "17-18 MEDU3300 Final Q1",
+            "17-18 MEDU3300 Final Q34",
+            "17-18 MEDU3300 Final Q45",
+            "17-18 MEDU3300 Final Q60",
+            "18-19 MEDU3300 Test Q12",
+            "18-19 MEDU3300 Test Q15",
+            "18-19 MEDU3300 Final Q27",
+            "18-19 MEDU3300 Final Q53",
+            "19-20 MEDU3300 Test Q2",
+            "19-20 MEDU3300 Final Q4",
+            "20-21 MEDU3300 Final Q4",
+            "20-21 MEDU3300 Final Q9",
+            "21-22 MEDU3300 Test Q3",
+            "21-22 MEDU3300 Test Q9",
+            "21-22 MEDU3300 Final Q19",
+            "22-23 MEDU3300 Test Q16",
+            "22-23 MEDU3300 Test Q17",
+            "22-23 MEDU3300 Final Q12",
+            "22-23 MEDU3300 Final Q13",
+            "22-23 MEDU3300 Final Q14",
+            "23-24 MEDU3300 Test Q6",
+            "23-24 MEDU3300 Test Q11",
+            "23-24 MEDU3300 Test Q14",
+            "23-24 MEDU3300 Test Q15",
+            "24-25 MEDU3300 Test Q1",
+            "24-25 MEDU3300 Test Q6",
+            "24-25 MEDU3300 Final Q11",
+            "24-25 MEDU3300 Final Q12",
+            "25-26 MEDU3300 Test Q1",
+            "25-26 MEDU3300 Test Q6",
+            "25-26 MEDU3300 Test Q7",
+            "25-26 MEDU3300 Final Q11",
+            "25-26 MEDU3300 Final Q12",
+            "25-26 MEDU3300 Final Q13"
+          ],
           "Neck": [
             "Extra MEDU3300 Neck Q1",
             "Extra MEDU3300 Neck Q2",
@@ -44069,6 +44175,887 @@
       },
       "answer": "B",
       "explanation": ""
+    },
+    "Extra MEDU3300 Parotid Q1": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Parasympathetic fibres to the parotid gland run in which of the following?",
+      "options": {
+        "A": "Greater petrosal and lingual nerves",
+        "B": "Otic ganglion and greater petrosal nerve",
+        "C": "Chorda tympani and inferior alveolar nerve",
+        "D": "Lesser petrosal and auriculotemporal nerves",
+        "E": "Pterygopalatine ganglion and auriculotemporal nerve"
+      },
+      "answer": "D",
+      "explanation": "PSNS supply of parotid gland arises from the lesser petrosal nerve, which arises from the tympanic nerve and plexus in tympanic cavity. It re-enters the cranial fossa via its hiatus and runs along its groove towards the foramen ovale, through which it traverses and synapses at the otic ganglion just below. Then, postsynaptic PSNS fibres follow the auriculotemporal nerve of V3 to innervate the parotid gland."
+    },
+    "Extra MEDU3300 Parotid Q2": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following nerves is least involved in the cutaneous supply of the exterior of the head?",
+      "options": {
+        "A": "Cervical",
+        "B": "Ophthalmic",
+        "C": "Maxillary",
+        "D": "Mandibular",
+        "E": "Facial"
+      },
+      "answer": "E",
+      "explanation": "Facial nerve only some minor contribution of sensation over the auricle.\n\nOfficial answer from Prof. Kwong:\nC2 and 3 nerves provide cutaneous innervation to the posterior half of the scalp, the two sides of the head behind the ear, and the parotid region. The three trigeminal divisions (ophthalmic, maxillary and mandibular) provide cutaneous innervation to the other parts of the head. Facial nerve provides cutaneous innervation only to the auricle; its other facial branches are all motor."
+    },
+    "Extra MEDU3300 Parotid Q3": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following nerves innervates the skin of the face just beneath the lower eyelid?",
+      "options": {
+        "A": "Ophthalmic nerve",
+        "B": "Facial nerve",
+        "C": "Oculomotor nerve",
+        "D": "Maxillary nerve",
+        "E": "Cervical C2 nerve"
+      },
+      "answer": "D",
+      "explanation": "Angle of eye marks the division between ophthalmic and maxillary nerve dermatomes."
+    },
+    "Extra MEDU3300 Parotid Q4": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The motor innervation of the buccinator muscle is provided by which of the following?",
+      "options": {
+        "A": "A branch of the facial nerve",
+        "B": "A branch of the maxillary division of the trigeminal nerve",
+        "C": "Buccal branch of the mandibular division of the trigeminal nerve",
+        "D": "Glossopharyngeal nerve",
+        "E": "Vagus nerve"
+      },
+      "answer": "A",
+      "explanation": "Correct answer: Buccal branch of the facial nerve"
+    },
+    "Extra MEDU3300 Parotid Q5": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following structures is not embedded in/surrounded by the tissue of the parotid gland?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Facial artery",
+        "C": "Fibres from the glossopharyngeal nerve",
+        "D": "External carotid artery",
+        "E": "Retromandibular vein"
+      },
+      "answer": "B",
+      "explanation": "Facial artery is given out as the 3rd anterior branch from ECA (1st is superior thyroid artery and the 2nd is lingual artery), running along medial side of mandible and make a turn about its inferior border just anterior to the masseter muscle. This turn is where you can palpate the pulse of facial artery."
+    },
+    "Extra MEDU3300 Parotid Q6": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following correctly describes the anatomical properties of the scalp?",
+      "options": {
+        "A": "The skin has very few sebaceous glands.",
+        "B": "The subcutaneous layer of connective tissue is dense.",
+        "C": "Emissary veins drain into the dural venous sinus mainly through the ophthalmic veins.",
+        "D": "There is a loose areolar space superficial to the layer of aponeurosis.",
+        "E": "Arterial blood supply is poor."
+      },
+      "answer": "B",
+      "explanation": "A is obviously false or otherwise no one will have their hair very oily after days not having a shower. B is true to provide rigidity to the scalp. C is false, as they just directly drain into the superior sagittal sinus. D is false as loose areolar space is deep to the aponeurosis for the latter to move smoothly above the former during scalp movement. E is false as there is rich vascular supply in the subcutaneous layer."
+    },
+    "Extra MEDU3300 Parotid Q7": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The parotid gland is situated largely between:",
+      "options": {
+        "A": "the digastric and masseter.",
+        "B": "the suprahyoid and infrahyoid muscles.",
+        "C": "the buccinator and adjacent muscles of facial expression.",
+        "D": "the mylohyoid and sternocleidomastoid.",
+        "E": "the two bellies of the digastric."
+      },
+      "answer": "A",
+      "explanation": "Suprahyoid and infrahyoid muscles are too inferior and midline for the parotid gland. Buccinator spanning between pterygomaxillary raphe and modiolus (Near angle of mouth) is too anterior for parotid gland. Mylohyoid and SCM are too far apart and has many things bound between them, but parotid is too posterior to be one of them. The two bellies of digastric form the digastric triangle for submandibular gland, hypoglossal nerve and facial vessels, which is also quite far from the parotid. The parotid gland is between the ramus of mandible and masseter at the anterior side, and the posterior belly of digastric muscle at the posterior side."
+    },
+    "Extra MEDU3300 Parotid Q8": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The deep facial vein is of special significance in the spread of infection because it connects:",
+      "options": {
+        "A": "directly with the cavernous sinus",
+        "B": "the facial vein with the retromandibular vein",
+        "C": "the facial vein with the pterygoid plexus",
+        "D": "the pterygoid plexus with the internal jugular vein",
+        "E": "the ophthalmic vein with the internal jugular vein"
+      },
+      "answer": "C",
+      "explanation": "The answer is simple is that, deep facial vein drains the pterygoid plexus to the facial vein to form common facial vein and eventually drains into IJV. However, emissary veins from pterygoid plexus also traverse the foramen ovale (E in the OVALE mnemonics) to drain into cavernous sinus. So, it is possible for pathogens in the face to invade cranial cavity through facial vein, deep facial vein, and pterygoid plexus."
+    },
+    "Extra MEDU3300 Parotid Q9": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following is not true for facial nerve?",
+      "options": {
+        "A": "It gives chorda tympani after the stylomastoid foramen",
+        "B": "It innervates buccinators",
+        "C": "It innervates a small muscle in middle ear",
+        "D": "It carries sensation of taste",
+        "E": "It pass through parotid gland"
+      },
+      "answer": "A",
+      "explanation": "A is false as it should be proximal to the stylomastoid foramen. C is true as that muscle is called stapedius, which helps to pull the stapes away from oval window to reduce transmission of vibration if there is sudden increase in the sound to protect the cochlea."
+    },
+    "Extra MEDU3300 Parotid Q10": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "With regard to the relationship of the parotid gland,",
+      "options": {
+        "A": "the external acoustic meatus is posterior and superior to it",
+        "B": "the ramus of mandible is medial to it",
+        "C": "part of the digastric muscle is anterior to it",
+        "D": "the styloid process is largely inferior to it",
+        "E": "the zygomatic arch is medial to it"
+      },
+      "answer": "A",
+      "explanation": "A is correct. Ramus of mandible is anterior to parotid. Posterior belly of digastric is posterior to parotid. Styloid process, stylohyoid, styloglossus and stylopharyngeus are medial to parotid. Zygomatic arch is superior to the parotid."
+    },
+    "13-14 MEDU3300 Final Q1": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "With regard to the relationship of the parotid gland,",
+      "options": {
+        "A": "the external acoustic meatus is posterior and superior to it",
+        "B": "the ramus of mandible is medial to it",
+        "C": "part of the digastric muscle is anterior to it",
+        "D": "the styloid process is largely inferior to it",
+        "E": "the zygomatic arch is medial to it"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q27": {
+      "year": "2013-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 27,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "A medical school student has hit his forehead on a dissection table. The laceration has caused continuous bleeding on his right eyebrow. Which artery is damaged?",
+      "options": {
+        "A": "Facial artery",
+        "B": "Branch of maxillary artery",
+        "C": "Branch of ophthalmic artery",
+        "D": "Superior temporal artery",
+        "E": "Communicating branch between internal and external carotid artery"
+      },
+      "answer": "C",
+      "explanation": "E could be true if the bleeding is near medial angle of eye, as this is where the supratrochlear artery (From ICA) and angular artery (Terminal branch of facial artery, from ECA) anastomose to form a collateral circuit between ICA and ECA.\nMe: Very nice thinking by Rodman here. I did not notice this possibility at all.\nFor this question, C is correct because the bleeding is at the eyebrow. The supraorbital artery (or the supratrochlear artery) is most likely lacerated."
+    },
+    "15-16 MEDU3300 Final Q6": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Cervical branch of facial nerve supplies",
+      "options": {
+        "A": "Buccinator",
+        "B": "Masseter",
+        "C": "Mylohyoid",
+        "D": "Platysma",
+        "E": "Temporalis"
+      },
+      "answer": "D",
+      "explanation": "Cervical branch of CN VII only supplies the platysma, no other muscles.\nBuccinator: buccal branch of CN7\nMasseter: V3\nMylohyoid: inf alveolar nerve of V3\nTemporalis: deep temporal nerve of V3"
+    },
+    "15-16 MEDU3300 Final Q14": {
+      "year": "2015-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "What is attached to the pterygomandibular raphe?",
+      "options": {
+        "A": "Palatopharyngeus",
+        "B": "Glossopharyngeus",
+        "C": "Superior constrictor",
+        "D": "Tensor Veli Palatini",
+        "E": "Levator Veli Palatini"
+      },
+      "answer": "C",
+      "explanation": "Buccinator at the anterior, and superior constrictor at the posterior.\nMe: This question shouldn’t belong here"
+    },
+    "16-17 MEDU3300 Test Q8": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Paralysis of the buccinator will primarily affect which of the following?",
+      "options": {
+        "A": "Frowning",
+        "B": "Blinking",
+        "C": "Whistling",
+        "D": "Swallowing",
+        "E": "Protruding the tongue"
+      },
+      "answer": "C",
+      "explanation": "D is a very tempting choice, but is simply wrong. Main function of buccinator is to pull the cheek taut to prevent distention of the cheek during forced expiration, e.g. playing wind instrument or blowing whistle. Another function is to prevent trapping of food in the oral vestibule by the tonus of buccinator to push the food back into oral cavity proper.\nIn case you forgot, A is done by corrugator supercilii, B is done by orbicularis oculi, D is done by pharyngeal muscles, and E is done by genioglossus."
+    },
+    "16-17 MEDU3300 Final Q18": {
+      "year": "2016-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "65-year-old woman having difficulty in closing her mouth, left maxillary numbness and deviation of tongue to the left. CT scan found that the deep (medial) part of the parotid gland is expanding in all directions. Which part will be infiltrated by the anterior growth of the parotid gland?",
+      "options": {
+        "A": "facial nerve",
+        "B": "foramen rotundum",
+        "C": "hypoglossal canal",
+        "D": "masseter",
+        "E": "medial pterygoid"
+      },
+      "answer": "E",
+      "explanation": "deep + anterior = medial pterygoid;\nsuperficial + anterior = masseter\n\n![](img/16-17_MEDU3300_Final_Q18_1796295649028.png)"
+    },
+    "17-18 MEDU3300 Test Q4": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Principal deficit when buccinator fails?",
+      "options": {
+        "A": "Frowning",
+        "B": "Blinking",
+        "C": "Swallowing",
+        "D": "Whistling",
+        "E": "Protruding jaw"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "17-18 MEDU3300 Test Q8": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The trigeminal nerve innervated the following structures, except:",
+      "options": {
+        "A": "Masseter",
+        "B": "Mylohyoid",
+        "C": "Medial pterygoid",
+        "D": "Digastric",
+        "E": "Frontalis"
+      },
+      "answer": "E",
+      "explanation": "Be careful trigeminal nerve only supplies the anterior belly of digastric, while its posterior belly is supplied by facial nerve.\nfrontalis is innervated by temporal branch of facial nerve\n\n![](img/17-18_MEDU3300_Test_Q8_1796295663674.png)"
+    },
+    "17-18 MEDU3300 Final Q1": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The cervical branch of the facial nerve innervates which of the following muscles?",
+      "options": {
+        "A": "Sternocleidomastoid",
+        "B": "Masseter",
+        "C": "Platysma",
+        "D": "Buccinator",
+        "E": "Frontalis"
+      },
+      "answer": "C",
+      "explanation": "A. accessory nerve (CN XI)\nB. mandibular nerve (CN V3)\nD. buccal nerve (CN VII)\nE. temporal nerve (CN VII)"
+    },
+    "17-18 MEDU3300 Final Q34": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 34,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "What is the nerve supply to scalp muscles?",
+      "options": {
+        "A": "Supraorbital",
+        "B": "Auriculotemporal",
+        "C": "Facial",
+        "D": "Greater occipital",
+        "E": "Lesser occipital"
+      },
+      "answer": "C",
+      "explanation": "![](img/17-18_MEDU3300_Final_Q34_1796295999388.png)\n![](img/17-18_MEDU3300_Final_Q34_1796296002684.png)"
+    },
+    "17-18 MEDU3300 Final Q45": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 45,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "A pop singer suffered an accident during her performance. After 2 days, her eyes were found purplish black and swollen, indicating the blood accumulation underneath her skin. Most possibly, the blood had been draining into?",
+      "options": {
+        "A": "Along the superficial fascia of the frontalis",
+        "B": "Between the pericranium and the skull bone",
+        "C": "From the orbital margin to the eyelids",
+        "D": "In the subcutaneous layer of the scalp",
+        "E": "Under the aponeurosis of the scalp"
+      },
+      "answer": "E",
+      "explanation": "![](img/17-18_MEDU3300_Final_Q45_1796296016083.png)\n![](img/17-18_MEDU3300_Final_Q45_1796296020134.png)\n\nAns from Ah Sai\nThe blood was found around the eyes, and purple colour give us a clue about venous flow. Blood may have come from supraorbital and supratrochlear veins. These blood vessels are on the margin of orbicularis oculi… So, choice C is the best choice\n\nKwong: “blood and pus is collected in the loose areolar tissue which is under the aponeurosis”\n\nApparently, you should trust the person who has set this question and taught this lecture. From later questions, I think that the original question words should be saying the singer has her scalp or forehead injured, such that blood is collected in the loose areolar tissue deep to the aponeurosis. As frontal belly of occipitofrontalis does not insert to bones, just to the subcutaneous tissues above the eyebrows, those collected blood can then migrate into the subcutaneous tissues and skin around the eyelids, causing the swollen and purple eyes (Ecchymoses) (that’s absolutely right). Low-key saying, the purple colour has nothing to do with venous origin of blood, even if so, the collected blood should look dark red instead of purple. Such colour is in fact caused by the degradation of hemoglobin into hemosiderin in stagnant blood (and later into bilirubin to give the yellow-brown colour of bruise)."
+    },
+    "17-18 MEDU3300 Final Q60": {
+      "year": "2017-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 60,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "(modified) 65-year-old woman having difficulty in closing her mouth, left maxillary numbness and deviation of tongue to the left. CT scan found that the deep (medial) part of the parotid gland is expanding in all directions. Which part will be infiltrated by the anterior growth of the parotid gland?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Foramen rotundum",
+        "C": "Hypoglossal canal",
+        "D": "Masseter",
+        "E": "Medial pterygoid"
+      },
+      "answer": "E",
+      "explanation": "In case you didn’t understand the question in the first attempt, the parotid gland is posterior to both the masseter and medial pterygoid. However, masseter is more lateral to the medial pterygoid, so if it is the deep medial part of parotid gland expanding anteriorly, it will be the medial pterygoid being affected instead of the masseter."
+    },
+    "18-19 MEDU3300 Test Q12": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following muscles is not supplied by the trigeminal nerve?",
+      "options": {
+        "A": "Masseter",
+        "B": "Mylohyoid",
+        "C": "Medial pterygoid",
+        "D": "Digastric",
+        "E": "Frontalis"
+      },
+      "answer": "E",
+      "explanation": "it is supplied by temporal n. (CN VII)"
+    },
+    "18-19 MEDU3300 Test Q15": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Paralysis of the buccinator will primarily affect which of the following?",
+      "options": {
+        "A": "Frowning",
+        "B": "Blinking",
+        "C": "Whistling",
+        "D": "Swallowing",
+        "E": "Protruding the tongue"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q27": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 27,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "A pop singer had an accident during her performance. After 2 days, her eyes were found purplish black and swollen, indicating the blood accumulation underneath her skin. Most possibly, the blood had been draining into",
+      "options": {
+        "A": "Along the superficial fascia of the frontalis",
+        "B": "Between the pericranium and the skull bone",
+        "C": "From the orbital margin to the eyelids",
+        "D": "In the subcutaneous layer of the scalp",
+        "E": "Under the aponeurosis of the scalp"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q53": {
+      "year": "2018-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 53,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "When investigating the deep parotid region, a finger is put between the styloid process and origin of digastric muscle. What structure will be touched?",
+      "options": {
+        "A": "Facial nerve",
+        "B": "Head of mandible",
+        "C": "Spine of sphenoid",
+        "D": "Styloglossus",
+        "E": "Vagus nerve"
+      },
+      "answer": "A",
+      "explanation": "The finger is put in stylomastoid foramen, as it is between styloid process and mastoid process, which is also near the origin of posterior belly of digastric at mastoid notch.\n\n"
+    },
+    "19-20 MEDU3300 Test Q2": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Trigeminal motor innervate all of the below except",
+      "options": {
+        "A": "Anterior belly of digastric",
+        "B": "Frontalis",
+        "C": "Medial pterygoid",
+        "D": "Masseter",
+        "E": "Mylohyoid"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Final Q4": {
+      "year": "2019-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The cervical branch of the facial nerve supplies which of the following",
+      "options": {
+        "A": "anterior belly of digastric muscle",
+        "B": "posterior belly of digastric muscle",
+        "C": "mentalis",
+        "D": "platysma",
+        "E": "stylohyoid"
+      },
+      "answer": "D",
+      "explanation": "A. mylohyoid n. (CN V3)\nB. digastric br. of facial n. (CN VII)\nC. marginal mandibular br. of facial n. (CN VII)\nD. cervical n. (CN VII)\nE. stylohyoid br. of facial n. (CN VII)"
+    },
+    "20-21 MEDU3300 Final Q4": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "(reconstructed) cervical branch of facial nerve supply which of the following:",
+      "options": {
+        "A": "Buccinator",
+        "B": "Anterior belly of digastric",
+        "C": "Mentalis",
+        "D": "Platysma",
+        "E": "Stylohyoid"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "20-21 MEDU3300 Final Q9": {
+      "year": "2020-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Pop singer had his head injured during a live performance. Later found blood swelling in eyelid region under the skin. How did the blood travel there?",
+      "options": {
+        "A": "Along the superficial fascia of the frontalis",
+        "B": "Between the pericranium and the skull bone",
+        "C": "From the orbital margin to the eyelids",
+        "D": "Inside the subcutaneous tissue in the scalp",
+        "E": "Under the aponeurosis in the scalp"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Test Q3": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following is a cutaneous branch of the maxillary division of the trigeminal nerve?",
+      "options": {
+        "A": "Auriculotemporal",
+        "B": "Buccal",
+        "C": "Infra-orbital",
+        "D": "Lacrimal",
+        "E": "Mental"
+      },
+      "answer": "C",
+      "explanation": "Other cutaneous branches from V2 are zygomaticofacial and zygomaticotemporal nerves.\n\nA: mandibular n. V3\nB: mandibular n. V3\nD: ophthalmic n. V1\nE: mandibular n. V3"
+    },
+    "21-22 MEDU3300 Test Q9": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following receive motor innervation from a different supply?",
+      "options": {
+        "A": "buccinator",
+        "B": "hyoglossus",
+        "C": "platysma",
+        "D": "orbicularis oculi",
+        "E": "stapedius"
+      },
+      "answer": "B",
+      "explanation": "B. hypoglossal n. CN XII\nothers are supplied by the motor component of facial n. CN VII:\nA. buccal n.\nC. cervical n.\nD. temporal + zygomatic n.\nE. n. to stapedius"
+    },
+    "21-22 MEDU3300 Final Q19": {
+      "year": "2021-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 19,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "The sensory nerves of dura mater are derived from which of the following nerves:\n(i) Trigeminal nerve\n(ii) Glossopharyngeal nerve\n(iii) Vagus nerve\n(iv) Facial nerve",
+      "options": {
+        "A": "(i), (ii) and (iii) only",
+        "B": "(i) and (iii) only",
+        "C": "(i) and (iv) only",
+        "D": "(ii) and (iv) only",
+        "E": "(iv) only"
+      },
+      "answer": "B",
+      "explanation": "The anterior part is supplied branches from V1, lateral part by V2 and V3, and floor of posterior cranial fossa is supplied by C2-C3, either directly or distributed along branches of CN X and XII."
+    },
+    "22-23 MEDU3300 Test Q16": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Posterior attachment of buccinator muscle:",
+      "options": {
+        "A": "Masseter",
+        "B": "Medial pterygoid",
+        "C": "Pterygomandibular raphe",
+        "D": "Superior and middle constructor muscle"
+      },
+      "answer": "C",
+      "explanation": "C is correct and I will never tell you there is another muscle at the back attaching to pterygomandibular raphe as well.\nRodman doesnt want to tell u so I will tell: it is the superior constrictor muscle :)"
+    },
+    "22-23 MEDU3300 Test Q17": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following structures attaches to the pterygomandibular raphe?",
+      "options": {
+        "A": "Superior constrictor muscle",
+        "B": "Stylopharyngeus",
+        "C": "Palatopharyngeus",
+        "D": "Middle constrictor muscle",
+        "E": "Anterior belly of digastric muscle"
+      },
+      "answer": "A",
+      "explanation": "Always remember superior constrictor and buccinator meets at this raphe!"
+    },
+    "22-23 MEDU3300 Final Q12": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which layer of scalp does emissary veins mostly drain from?",
+      "options": {
+        "A": "Skin",
+        "B": "Connective tissue",
+        "C": "Aponeurosis",
+        "D": "Loose areolar space",
+        "E": "Pericranium"
+      },
+      "answer": "B",
+      "explanation": "Emissary veins drain the dense connective tissue of SCALP into the dural venous sinus beneath the skull. Always remember that the dense connective tissue has rich neurovascular supply. Such passage also represents a possible route of entry of pathogens from the periphery into CNS."
+    },
+    "22-23 MEDU3300 Final Q13": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following runs on the lateral aspect of the pterion?",
+      "options": {
+        "A": "Anterior branch of the middle meningeal artery",
+        "B": "Facial Artery",
+        "C": "Posterior Auricular Artery",
+        "D": "Supraorbital artery",
+        "E": "Superficial Temporal Artery"
+      },
+      "answer": "E",
+      "explanation": "Me: Rodman originally answered A but that’s likely incorrect? MMA runs on the medial aspect of the pterion, inside the cranium. Immediately on the lateral aspect of the pterion is the temporalis muscle, on where the superficial temporal artery runs. More precisely, it should be the anterior branch of STA that runs directly lateral to the pterion."
+    },
+    "22-23 MEDU3300 Final Q14": {
+      "year": "2022-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following vessels will be obstructed by a parotid gland tumour?",
+      "options": {
+        "A": "Facial artery",
+        "B": "Superior Alveolar artery",
+        "C": "Posterior auricular artery",
+        "D": "Internal jugular vein",
+        "E": "Retromandibular vein"
+      },
+      "answer": "E",
+      "explanation": "ECA and retromandibular vein run and branch within the parotid gland. ECA gives out maxillary and superficial temporal arteries, while retromandibular vein is formed by the union of maxillary and superficial temporal veins."
+    },
+    "23-24 MEDU3300 Test Q6": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following nerves provide motor supply to the buccinator?",
+      "options": {
+        "A": "Buccal nerve",
+        "B": "Facial nerve",
+        "C": "Lingual nerve",
+        "D": "Mandibular nerve",
+        "E": "Maxillary nerve"
+      },
+      "answer": "B",
+      "explanation": "Common sense..."
+    },
+    "23-24 MEDU3300 Test Q11": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following structures may be damaged by parotidectomy (complete or partial removal of parotid gland)?",
+      "options": {
+        "A": "Auricularis",
+        "B": "Auriculotemporal nerve",
+        "C": "Chorda tympani"
+      },
+      "answer": "B",
+      "explanation": "Auriculotemporal nerve runs medial to and covered by the parotid gland, along with superficial temporal artery. It is thus prone to damage in parotidectomy. Auricularis muscles are rather superficial and usually unaffected. Chorda tympani is too deep to be affected here."
+    },
+    "23-24 MEDU3300 Test Q14": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following structures communicates with the superficial facial vein via the frontal diploic vein?",
+      "options": {
+        "A": "Deep facial vein",
+        "B": "Maxillary vein",
+        "C": "Pterygoid venous plexus",
+        "D": "Superior ophthalmic vein",
+        "E": "Superior sagittal sinus"
+      },
+      "answer": "E",
+      "explanation": "Frontal diploic vein bridges between superficial facial vein with superior sagittal sinus through a small foramen in supraorbital notch."
+    },
+    "23-24 MEDU3300 Test Q15": {
+      "year": "2023-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Damage of which nerve leads to drooping of the lip/angle of the mouth?",
+      "options": {
+        "A": "Buccal branch of CN VII",
+        "B": "Mandibular nerve",
+        "C": "Marginal mandibular branch of CN VII",
+        "D": "Temporal branch of CN VII",
+        "E": "Zygomatic nerve"
+      },
+      "answer": "A",
+      "explanation": "Only consider branches of facial nerve when it comes to paralysis of facial muscles (NOT masticatory muscles). Buccal branch of CN VII supplies facial muscles around the mouth above the angle of mouth, therefore its lesion will cause mouth drooping. Lesion of marginal mandibular branch will not cause same effect as it supplies muscles below the angle of mouth. Temporal branch supplies the muscles above the angle of eyes."
+    },
+    "24-25 MEDU3300 Test Q1": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Old man with a lacerated scalp by a dirty knife. Infection is most likely to spread to the dural venous sinuses through:",
+      "options": {
+        "A": "Diploic vein",
+        "B": "Emissary vein",
+        "C": "Facial vein",
+        "D": "Middle meningeal artery",
+        "E": "Subarachnoid space"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Test Q6": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which of the following nerves should be cautious anterior to external ear during parotidectomy (complete or partial removal of parotid gland)",
+      "options": {
+        "A": "Auriculotemporal nerve",
+        "B": "Facial nerve",
+        "C": "Greater occipital nerve",
+        "D": "Lesser occipital nerve",
+        "E": "Posterior auricular nerve"
+      },
+      "answer": "A",
+      "explanation": "Note that the auriculotemporal nerve is accompanied by the superficial temporal artery."
+    },
+    "24-25 MEDU3300 Final Q11": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Which artery forms the aberrant vascular loop to compress on the nerve root causing trigeminal neuralgia?",
+      "options": {
+        "A": "Superficial cerebral artery",
+        "B": "Basilar artery",
+        "C": "Vertebral artery",
+        "D": "Superficial temporal artery",
+        "E": "Superior cerebellar artery"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Final Q12": {
+      "year": "2024-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Bacterial infection from the danger area of the face may spread to pterygoid plexus and then to the cavernous sinus by a vein that travels through which of the following foramen in the skull",
+      "options": {
+        "A": "a foramen in supraorbital notch",
+        "B": "foramen magnum",
+        "C": "foramen ovale",
+        "D": "inferior orbital fissure",
+        "E": "optic canal"
+      },
+      "answer": "C",
+      "explanation": "Through emissary veins of the foramen ovale"
+    },
+    "25-26 MEDU3300 Test Q1": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "A child has scraped the top of his head with a rock while playing in the park, by which way may the pathogen spread to the dural sinus?",
+      "options": {
+        "A": "Facial vein",
+        "B": "Middle meninges artery",
+        "C": "Subarachnoid space",
+        "D": "Diploic veins",
+        "E": "Emissary veins"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q6": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "A loss of sensation of temporal region and loss of parotid gland secretion will most likely indicate a lesion to the following nerve:",
+      "options": {
+        "A": "Posterior auricular",
+        "B": "Greater occipital",
+        "C": "Auriculotemporal",
+        "D": "Lesser occipital",
+        "E": "facial"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q7": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "A 68 y/o Woman presents with shingles in left chin and burning pain and an inability to grind food. She is diagnosed with Zoster virus and it infected a cranial nerve. Which of the following will also weaken due to the disease?",
+      "options": {
+        "A": "Protrusion of tongue",
+        "B": "Eye blinking",
+        "C": "Protrusion of Mandible",
+        "D": "Swallowing",
+        "E": "Puffing cheek"
+      },
+      "answer": "C",
+      "explanation": "It is the mandibular branch of the trigeminal nerve being affected. Note the vertex-ear-chin line"
+    },
+    "25-26 MEDU3300 Final Q11": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Pleomorphic adenoma, perform parotidectomy. Most medial inside parotid gland, be careful when doing surgery",
+      "options": {
+        "A": "Internal jugular vein",
+        "B": "Facial artery",
+        "C": "Retromandibular vein",
+        "D": "Internal carotid artery",
+        "E": "Facial nerve"
+      },
+      "answer": "C",
+      "explanation": "Structures in the parotid gland, facial nerve branching into 5 branches, retromandibular vein converged from the superficial temporal vein and the mandibular vein;\nExternal carotid artery branching into superficial temporal artery and the mandibular artery"
+    },
+    "25-26 MEDU3300 Final Q12": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 12,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Unilateral face drooping, dry mouth, hyperacusis, reduced forehead wrinkling, where is the facial nerve damaged?",
+      "options": {
+        "A": "Stylomastoid foramen",
+        "B": "Internal acoustic meatus",
+        "C": "Chordae Tympani",
+        "D": "Between incus and malleus (made up option)",
+        "E": "Portion of facial nerve in the parotid gland"
+      },
+      "answer": "A",
+      "explanation": "Unilateral facial drooping, forehead wrinkling - somatic branch of facial nerve, distal\nDry mouth - impingement of chordae tympani carrying parasympathetic supply to submandibular and sublingual gland\nHyperacusis - paralysis proximal to the branching of nerve to stapedius\n\nOnly option here best fitting all option (most proximal affecting everything above → internal acoustic meatus, where\n1. The somatic branches to the frontalis have not yet branched off\n2. The nerve to stapedius have not yet branched off\nThe chordae tympani have not yet branched off"
+    },
+    "25-26 MEDU3300 Final Q13": {
+      "year": "2025-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Face, Scalp, and Parotid Region",
+      "question": "Dislocation of TMJ, where is the pain felt (rebuilt options)",
+      "options": {
+        "A": "Skin on the cheek",
+        "B": "Skin anterior to external ear",
+        "C": "Forehead",
+        "D": "Posterior Scalp",
+        "E": "Posterior auricle"
+      },
+      "answer": "B",
+      "explanation": "Supplied by the auriculotemporal nerve"
     }
   }
 }
