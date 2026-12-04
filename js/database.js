@@ -608,6 +608,12 @@ function updateColSetting(prop, value) {
     settings[index] = {...settings[index], ...value};
     table.updateSettings({columns: settings});
 }
+function updateTableHeight() {
+    if (document.getElementById("spreadsheet").clientHeight > document.getElementById("modal-body").clientHeight)
+        table.updateSettings({"height": document.getElementById("modal-body").clientHeight});
+    else
+        table.updateSettings({"height": "auto"});
+}
 function renderDuplicateText(oldValue, newValue) {
     let str = "";
     str += "<tr><th scope='row'>Level</th><td>";
@@ -986,6 +992,7 @@ const table = new Handsontable(document.getElementById('spreadsheet'), {
     },
     afterChange: (changes) => {
         changes?.forEach(([row, prop, oldValue, newValue]) => {
+            updateTableHeight();
             if (prop === "level") {
                 if (oldValue === newValue) return;
                 const arr = Object.keys(courseObj).concat(table.getDataAtProp("level")).removeDuplicates();
@@ -1087,6 +1094,7 @@ addQuestionsDb.addEventListener('change', (e) => {
         });
         table.loadData(tableData);
         updateColSetting("level", {source: Object.keys(courseObj)});
+        updateTableHeight();
         for (let i = 0; i < table.countRows(); i++) {
             table.setCellMeta(i, table.propToCol("course"), "source", courseObj[table.getDataAtRowProp(i, "level")]);
             table.setCellMeta(i, table.propToCol("topic"), "source", topicObj[table.getDataAtRowProp(i, "course")]);
@@ -1157,6 +1165,7 @@ addQuestionsXlsx.addEventListener("change", (e) => {
             }
         });
         table.loadData(tableData);
+        updateTableHeight();
         updateColSetting("level", {source: Object.keys(courseObj)});
         for (let i = 0; i < table.countRows(); i++) {
             table.setCellMeta(i, table.propToCol("course"), "source", courseObj[table.getDataAtRowProp(i, "level")]);
@@ -1192,6 +1201,7 @@ addQuestionsDocx.addEventListener('change', (e) => {
                 initObj();
                 table.loadData(tableData);
                 updateColSetting("level", {source: Object.keys(courseObj)});
+                updateTableHeight();
                 for (let i = 0; i < table.countRows(); i++) {
                     table.setCellMeta(i, table.propToCol("course"), "source", courseObj[table.getDataAtRowProp(i, "level")]);
                     table.setCellMeta(i, table.propToCol("topic"), "source", topicObj[table.getDataAtRowProp(i, "course")]);
