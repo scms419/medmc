@@ -4471,24 +4471,69 @@
       },
       "MEDU3300 Human Structure II": {
         "byYear": {
+          "13-14": [
+            "13-14 MEDU3300 Test Q1",
+            "13-14 MEDU3300 Test Q2",
+            "13-14 MEDU3300 Test Q3",
+            "13-14 MEDU3300 Test Q6",
+            "13-14 MEDU3300 Final Q2",
+            "13-14 MEDU3300 Final Q3",
+            "13-14 MEDU3300 Final Q5",
+            "13-14 MEDU3300 Final Q11",
+            "13-14 MEDU3300 Final Q17",
+            "13-14 MEDU3300 Final Q18",
+            "13-14 MEDU3300 Final Q19",
+            "13-14 MEDU3300 Final Q24"
+          ],
           "14-15": [
-            "14-15 MEDU3300 Final Q55"
+            "14-15 MEDU3300 Final Q55",
+            "14-15 MEDU3300 Final Q57",
+            "14-15 MEDU3300 Final Q59"
           ],
           "15-16": [
             "15-16 MEDU3300 Test Q1",
             "15-16 MEDU3300 Test Q21",
             "15-16 MEDU3300 Final Q22",
-            "15-16 MEDU3300 Final Q48"
+            "15-16 MEDU3300 Final Q48",
+            "15-16 MEDU3300 Test Q8",
+            "15-16 MEDU3300 Final Q16"
           ],
           "16-17": [
-            "16-17 MEDU3300 Final Q44"
+            "16-17 MEDU3300 Final Q44",
+            "16-17 MEDU3300 Test Q1",
+            "16-17 MEDU3300 Test Q6",
+            "16-17 MEDU3300 Test Q7",
+            "16-17 MEDU3300 Final Q4",
+            "16-17 MEDU3300 Final Q5",
+            "16-17 MEDU3300 Final Q20"
+          ],
+          "17-18": [
+            "17-18 MEDU3300 Test Q6",
+            "17-18 MEDU3300 Test Q11",
+            "17-18 MEDU3300 Test Q15",
+            "17-18 MEDU3300 Final Q28",
+            "17-18 MEDU3300 Final Q30",
+            "17-18 MEDU3300 Final Q40",
+            "17-18 MEDU3300 Final Q57"
           ],
           "18-19": [
-            "18-19 MEDU3300 Final Q15"
+            "18-19 MEDU3300 Final Q15",
+            "18-19 MEDU3300 Test Q1",
+            "18-19 MEDU3300 Test Q22",
+            "18-19 MEDU3300 Final Q5",
+            "18-19 MEDU3300 Final Q18",
+            "18-19 MEDU3300 Final Q55"
+          ],
+          "19-20": [
+            "19-20 MEDU3300 Test Q6",
+            "19-20 MEDU3300 Final Q3",
+            "19-20 MEDU3300 Final Q24"
           ],
           "20-21": [
             "20-21 MEDU3300 Test Q7",
-            "20-21 MEDU3300 Final Q17"
+            "20-21 MEDU3300 Final Q17",
+            "20-21 MEDU3300 Final Q16",
+            "20-21 MEDU3300 Final Q56"
           ],
           "2013-14": [
             "13-14 MEDU3300 Final Q21",
@@ -4713,29 +4758,51 @@
             "25-26 MEDU3300 Final Q12",
             "25-26 MEDU3300 Final Q13"
           ],
+          "21-22": [
+            "21-22 MEDU3300 Test Q8",
+            "21-22 MEDU3300 Final Q21"
+          ],
           "22-23": [
             "22-23 MEDU3300 Test Q15",
             "22-23 MEDU3300 Final Q15",
-            "22-23 MEDU3300 Final Q16"
+            "22-23 MEDU3300 Final Q16",
+            "22-23 MEDU3300 Test Q4",
+            "22-23 MEDU3300 Test Q11",
+            "22-23 MEDU3300 Final Q17",
+            "22-23 MEDU3300 Final Q18",
+            "22-23 MEDU3300 Final Q19",
+            "22-23 MEDU3300 Final Q20"
           ],
           "23-24": [
             "23-24 MEDU3300 Test Q10",
             "23-24 MEDU3300 Final Q14",
-            "23-24 MEDU3300 Final Q15"
+            "23-24 MEDU3300 Final Q15",
+            "23-24 MEDU3300 Test Q9",
+            "23-24 MEDU3300 Final Q16",
+            "23-24 MEDU3300 Final Q17",
+            "23-24 MEDU3300 Final Q18"
           ],
           "24-25": [
             "24-25 MEDU3300 Test Q7",
             "24-25 MEDU3300 Test Q13",
             "24-25 MEDU3300 Final Q14",
             "24-25 MEDU3300 Final Q15",
-            "24-25 MEDU3300 Final Q25"
+            "24-25 MEDU3300 Final Q25",
+            "24-25 MEDU3300 Test Q8",
+            "24-25 MEDU3300 Final Q16",
+            "24-25 MEDU3300 Final Q17"
           ],
           "25-26": [
             "25-26 MEDU3300 Test Q9",
             "25-26 MEDU3300 Test Q8",
             "25-26 MEDU3300 Final Q14",
             "25-26 MEDU3300 Final Q18",
-            "25-26 MEDU3300 Final Q20"
+            "25-26 MEDU3300 Final Q20",
+            "25-26 MEDU3300 Test Q11",
+            "25-26 MEDU3300 Test Q10",
+            "25-26 MEDU3300 Final Q30",
+            "25-26 MEDU3300 Final Q25",
+            "25-26 MEDU3300 Final Q26"
           ],
           "unclassified": [
             "Extra MEDU3300 Skull Q1",
@@ -4805,7 +4872,11 @@
             "Extra MEDU3300 Temporal Q1",
             "Extra MEDU3300 Temporal Q2",
             "Extra MEDU3300 Temporal Q3",
-            "Extra MEDU3300 Temporal Q4"
+            "Extra MEDU3300 Temporal Q4",
+            "Extra MEDU3300 URT Q1",
+            "Extra MEDU3300 URT Q2",
+            "Extra MEDU3300 URT Q3",
+            "Extra MEDU3300 URT Q4"
           ]
         },
         "byTopic": {
@@ -5108,6 +5179,71 @@
             "25-26 MEDU3300 Final Q14",
             "25-26 MEDU3300 Final Q18",
             "25-26 MEDU3300 Final Q20"
+          ],
+          "Upper Respiratory Tract": [
+            "Extra MEDU3300 URT Q1",
+            "Extra MEDU3300 URT Q2",
+            "Extra MEDU3300 URT Q3",
+            "Extra MEDU3300 URT Q4",
+            "13-14 MEDU3300 Test Q1",
+            "13-14 MEDU3300 Test Q2",
+            "13-14 MEDU3300 Test Q3",
+            "13-14 MEDU3300 Test Q6",
+            "13-14 MEDU3300 Final Q2",
+            "13-14 MEDU3300 Final Q3",
+            "13-14 MEDU3300 Final Q5",
+            "13-14 MEDU3300 Final Q11",
+            "13-14 MEDU3300 Final Q17",
+            "13-14 MEDU3300 Final Q18",
+            "13-14 MEDU3300 Final Q19",
+            "13-14 MEDU3300 Final Q24",
+            "14-15 MEDU3300 Final Q57",
+            "14-15 MEDU3300 Final Q59",
+            "15-16 MEDU3300 Test Q8",
+            "15-16 MEDU3300 Final Q16",
+            "16-17 MEDU3300 Test Q1",
+            "16-17 MEDU3300 Test Q6",
+            "16-17 MEDU3300 Test Q7",
+            "16-17 MEDU3300 Final Q4",
+            "16-17 MEDU3300 Final Q5",
+            "16-17 MEDU3300 Final Q20",
+            "17-18 MEDU3300 Test Q6",
+            "17-18 MEDU3300 Test Q11",
+            "17-18 MEDU3300 Test Q15",
+            "17-18 MEDU3300 Final Q28",
+            "17-18 MEDU3300 Final Q30",
+            "17-18 MEDU3300 Final Q40",
+            "17-18 MEDU3300 Final Q57",
+            "18-19 MEDU3300 Test Q1",
+            "18-19 MEDU3300 Test Q22",
+            "18-19 MEDU3300 Final Q5",
+            "18-19 MEDU3300 Final Q18",
+            "18-19 MEDU3300 Final Q55",
+            "19-20 MEDU3300 Test Q6",
+            "19-20 MEDU3300 Final Q3",
+            "19-20 MEDU3300 Final Q24",
+            "20-21 MEDU3300 Final Q16",
+            "20-21 MEDU3300 Final Q56",
+            "21-22 MEDU3300 Test Q8",
+            "21-22 MEDU3300 Final Q21",
+            "22-23 MEDU3300 Test Q4",
+            "22-23 MEDU3300 Test Q11",
+            "22-23 MEDU3300 Final Q17",
+            "22-23 MEDU3300 Final Q18",
+            "22-23 MEDU3300 Final Q19",
+            "22-23 MEDU3300 Final Q20",
+            "23-24 MEDU3300 Test Q9",
+            "23-24 MEDU3300 Final Q16",
+            "23-24 MEDU3300 Final Q17",
+            "23-24 MEDU3300 Final Q18",
+            "24-25 MEDU3300 Test Q8",
+            "24-25 MEDU3300 Final Q16",
+            "24-25 MEDU3300 Final Q17",
+            "25-26 MEDU3300 Test Q11",
+            "25-26 MEDU3300 Test Q10",
+            "25-26 MEDU3300 Final Q30",
+            "25-26 MEDU3300 Final Q25",
+            "25-26 MEDU3300 Final Q26"
           ]
         }
       }
@@ -45623,6 +45759,1062 @@
         "D": "Something about lymphatic drainage"
       },
       "answer": "B",
+      "explanation": ""
+    },
+    "Extra MEDU3300 URT Q1": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following muscles relaxes the vocal cord?",
+      "options": {
+        "A": "Posterior cricoarytenoid",
+        "B": "Lateral cricoarytenoid",
+        "C": "Thyroarytenoid",
+        "D": "Arytenoid",
+        "E": "Thyroepiglottic"
+      },
+      "answer": "C",
+      "explanation": "There are some special laryngeal muscles that you need to know for the control of vocal cords and larynx. First of all, cricothyroid is the only muscle supplied by external laryngeal nerve, that helps to adduct and tense the vocal cord. Thyroarytenoid is the only muscle that can relax the vocal cord, along with some adduction. Medial portion of thyroarytenoid is specialised as the vocalis for selective tension of anterior part, and selective relaxation of the posterior part of vocal cord. Posterior cricoarytenoid is the only muscle able to abduct the vocal cord, which is essential during active and maximum inspiration.\nThe two epiglottic muscles are irrelevant to control of vocal cord, but is essential for controlling the size of aditus (Space between aryepiglottic folds as entrance of larynx. Aryepiglottic muscle running within the fold acts to close the aditus (Very intuitive), while the thyroepiglottic muscle acts to dilate the aditus."
+    },
+    "Extra MEDU3300 URT Q2": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which muscle narrows the laryngeal inlet?",
+      "options": {
+        "A": "Muscle fibres between thyroid and arytenoids",
+        "B": "Muscle fibres between arytenoids and epiglottis"
+      },
+      "answer": "B",
+      "explanation": "This is the action of aryepiglottis muscle, while the opposite is done by thyroepiglottis."
+    },
+    "Extra MEDU3300 URT Q3": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following about Little’s area is correct?",
+      "options": {
+        "A": "It is located at the lateral wall of nasal cavity",
+        "B": "It is the area that the branches of facial, maxillary and ophthalmic artery form an anastomosis",
+        "C": "It is the dangerous triangle of face",
+        "D": "It drains to maxillary sinus",
+        "E": "It locates beneath the hard palate"
+      },
+      "answer": "B",
+      "explanation": "Little’s area (Kisselbach’s plexus) is at the septal cartilage in anterior part of nasal septum, which is formed by anastomosis of nasal branches from anterior ethmoidal artery (From ophthalmic a.), facial artery and sphenopalatine artery (From maxillary a.). It is not relevant to the dangerous triangle and maxillary sinus (It would be terrible if blood is drained into paranasal sinuses), and is superior to the hard palate."
+    },
+    "Extra MEDU3300 URT Q4": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following about the Little’s area is correct?",
+      "options": {
+        "A": "It is located in the meatuses",
+        "B": "It is on the bony part of nasal septum",
+        "C": "It is an area of anastomosis of the facial, ophthalmic and maxillary arteries.",
+        "D": "It is beneath the hard palate",
+        "E": "It is posterior to the opening of auditory tube"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Test Q1": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following muscles relaxes the vocal cord?",
+      "options": {
+        "A": "Posterior cricoarytenoid",
+        "B": "Lateral cricoarytenoid",
+        "C": "Thyroarytenoid",
+        "D": "Arytenoid",
+        "E": "Thyroepiglottic"
+      },
+      "answer": "C",
+      "explanation": "A is the only muscle for abduction of vocal cord, B can only do adduction and not important. C is the only muscle for relaxation. D (Transverse and oblique arytenoids) can only perform adduction of vocal cords. E is the muscle for dilation of aditus during inspiration."
+    },
+    "13-14 MEDU3300 Test Q2": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "The entrance from the pharynx into the laryngeal vestibule is narrowed down by:",
+      "options": {
+        "A": "Muscle fibres that run between the arytenoid and thyroid cartilages",
+        "B": "Muscle fibres that run between the arytenoid and epiglottic cartilages",
+        "C": "Muscle fibres that run between the thyroid and epiglottic cartilages",
+        "D": "Muscle fibres that run between the thyroid cartilage and the hyoid bone",
+        "E": "The false vocal cords"
+      },
+      "answer": "B",
+      "explanation": "A (Thyroarytenoid) is for relaxing the vocal cord for low pitch phonation. B (Aryepiglottic) is the correct answer, as it runs within the aryepiglottic fold bounding the aditus and acts to constrict the aditus during swallowing. C (Thyroepiglottis) is for dilation of aditus. D (Thyrohyoid) is strap muscle. E is the inferior limit of quadrangular membrane but not a muscle, hence cannot move voluntarily."
+    },
+    "13-14 MEDU3300 Test Q3": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "When a subject is swallowing, the vocal cords are:",
+      "options": {
+        "A": "partly abducted having same length as quiet breathing",
+        "B": "fully adducted",
+        "C": "fully abducted and shortened",
+        "D": "like during maximal inspiration",
+        "E": "like when the subject is producing low-pitch sound"
+      },
+      "answer": "B",
+      "explanation": "Vocal cords are closed tightly to prevent food dropping into trachea. This in fact quite similar to producing sound, just that a slit is remained between the cords for air to flow between, and then the pitch is controlled by cricothyroid (Increase tension to increase pitch), thyroarytenoid (Decrease tension to decrease pitch) and vocalis (Selective tension of anterior and relaxation of posterior part)."
+    },
+    "13-14 MEDU3300 Test Q6": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Most narrow and least dilatable part of pharynx?",
+      "options": {
+        "A": "Upper part of inferior constrictor",
+        "B": "Epiglottis",
+        "C": "Sphincters of the pharynx",
+        "D": "Between esophagus and pharynx"
+      },
+      "answer": "D",
+      "explanation": "D is where the upper oesophageal sphincter located, i.e. cricopharyneal part of inferior constrictor. A would be correct if it were the lower part of inferior constrictor."
+    },
+    "13-14 MEDU3300 Final Q2": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following muscles relaxes the vocal cord?",
+      "options": {
+        "A": "Posterior cricoarytenoid",
+        "B": "Lateral cricoarytenoid",
+        "C": "Thyroarytenoid",
+        "D": "Arytenoid",
+        "E": "Thyroepiglottic"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q3": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "The entrance from the pharynx into the laryngeal vestibule is narrowed down by:",
+      "options": {
+        "A": "Muscle fibres that run between the arytenoid and thyroid cartilages",
+        "B": "Muscle fibres that run between the arytenoid and epiglottic cartilages",
+        "C": "Muscle fibres that run between the thyroid and epiglottic cartilages",
+        "D": "Muscle fibres that run between the thyroid cartilage and the hyoid bone",
+        "E": "The false vocal cords"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q5": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "When a subject is swallowing, the vocal cords are:",
+      "options": {
+        "A": "partly abducted having same length as quiet breathing",
+        "B": "Fully adducted",
+        "C": "fully abducted and shortened",
+        "D": "like during maximal inspiration",
+        "E": "like when the subject is producing low-pitch sound"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q11": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "The piriform fossa is located at:",
+      "options": {
+        "A": "Behind pharynx",
+        "B": "Below larynx",
+        "C": "Above vallecula",
+        "D": "Above epiglottis",
+        "E": "None of the above"
+      },
+      "answer": "E",
+      "explanation": "Piriform fossa is the space in laryngopharynx between the quadrangular membrane and aryepiglottic fold (Medial) and the thyrohyoid membrane and thyroid cartilage (Lateral). This fossa is below the vallecula and epiglottis, and posterior to the larynx. I think A is not correct either as piriform fossa is within the pharynx already.\nMe: A, C and D are more wrong than B I think. If must choose an answer I will choose B but still its wrong (Edit: nvm the correct version of this question will come up soon)"
+    },
+    "13-14 MEDU3300 Final Q17": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Where is the location of severe nose bleeding?",
+      "options": {
+        "A": "Anastomosis",
+        "B": "Area of septum",
+        "C": "Perimeter of anterior nasal aperture",
+        "D": "Roof of nasal cavity near the olfactory area"
+      },
+      "answer": "A",
+      "explanation": "To be precise, septal cartilage of the nasal septum."
+    },
+    "13-14 MEDU3300 Final Q18": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following cannot be found in the nasal cavity?",
+      "options": {
+        "A": "Nasal septum",
+        "B": "Respiratory epithelium",
+        "C": "Superior conchae",
+        "D": "Opening of auditory tube",
+        "E": "Opening of maxillary sinus"
+      },
+      "answer": "D",
+      "explanation": "Opening of auditory tube surrounded by the torus tubarius is posterior to the chonae and anterior to fossa of Rosenmuller, and thus can only be found in the nasopharynx."
+    },
+    "13-14 MEDU3300 Final Q19": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 19,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following about the Little’s area is correct?",
+      "options": {
+        "A": "It is in the meatuses",
+        "B": "It is on the bony part of nasal septum",
+        "C": "It is an area of anastomosis of the facial, ophthalmic and maxillary arteries.",
+        "D": "It is beneath the hard palate",
+        "E": "It is posterior to the opening of auditory tube"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "13-14 MEDU3300 Final Q24": {
+      "year": "13-14",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 24,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following is immediately anterior to auditory tube opening?",
+      "options": {
+        "A": "palatoglossal arch",
+        "B": "inferior nasal concha",
+        "C": "sphenopalatine foramen",
+        "D": "pterygoid plate"
+      },
+      "answer": "B",
+      "explanation": "B is the correct answer. Moreover, pharyngeal recess (Fossa of Rosenmuller) can be found immediately posterior to the auditory tube opening and is well known as the most common site of origin of nasopharyngeal cancer."
+    },
+    "14-15 MEDU3300 Final Q57": {
+      "year": "14-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 57,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "The maxillary sinus opens into which of the following?",
+      "options": {
+        "A": "Hiatus semilunaris",
+        "B": "Superior nasal meatus",
+        "C": "A recess behind the ethmoidal air cells",
+        "D": "Ethmoidal bulla",
+        "E": "Nasolacrimal duct"
+      },
+      "answer": "A",
+      "explanation": "This is a very confusing concept to me. Hiatus semilunaris refers to the slit formed between the uncinate process of ethmoid bone (Inferior) and the ethmoidal bulla (A enlarged air space formed by at least 1 air cell, superior). The maxillary sinus drains to the middle nasal meatus through the maxillary ostium, which is within the hiatus semilunaris. Please refer to figures in lecture slides to get the concept."
+    },
+    "14-15 MEDU3300 Final Q59": {
+      "year": "14-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 59,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Sphenoidal air cells communicate with",
+      "options": {
+        "A": "Cavernous sinus",
+        "B": "Orbit",
+        "C": "Posterior ethmoidal air cells",
+        "D": "Nasal cavity",
+        "E": "Hypophyseal fossa"
+      },
+      "answer": "D",
+      "explanation": "Sphenoid sinus directly drains into the sphenoethmoidal recess in nasal cavity, just posterosuperior to the superior nasal concha. Sphenoid sinus is also just inferior to the hypophyseal fossa and pituitary, but does not have direct communication with them."
+    },
+    "15-16 MEDU3300 Test Q8": {
+      "year": "15-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following muscles relaxes the vocal cord?",
+      "options": {
+        "A": "Cricothyroid muscle",
+        "B": "Thyroarytenoid",
+        "C": "Posterior cricoarytenoids",
+        "D": "Lateral cricoarytenoids",
+        "E": "Muscles connecting arytenoid cartilages"
+      },
+      "answer": "B",
+      "explanation": ""
+    },
+    "15-16 MEDU3300 Final Q16": {
+      "year": "15-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following are you likely to find at a transverse section at the level of the ethmoid air cells?",
+      "options": {
+        "A": "Crista galli",
+        "B": "the eyes at their widest diameter",
+        "C": "A large area of the soft palate",
+        "D": "The maxillary sinuses at their widest diameter",
+        "E": "Foramen magnum"
+      },
+      "answer": "B",
+      "explanation": "Fun fact: Crista galli literally means the crest of rooster, as it is what it looks like as an upward extension in anterior cranial fossa between cribriform plates of ethmoid bone."
+    },
+    "16-17 MEDU3300 Test Q1": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Epistaxis is caused by damage in",
+      "options": {
+        "A": "Choanae",
+        "B": "Nostril",
+        "C": "Septum",
+        "D": "Roof of Nasal Cavity",
+        "E": "Floor of Nasal Cavity"
+      },
+      "answer": "C",
+      "explanation": "Kiesselbach’s plexus (anastomosis on septum)\nMe: Epistaxis = fancy term for nosebleed"
+    },
+    "16-17 MEDU3300 Test Q6": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Where is piriform fossa located?",
+      "options": {
+        "A": "Behind pharynx",
+        "B": "Above larynx",
+        "C": "Below vallecula",
+        "D": "Above epiglottis",
+        "E": "Medial to thyroid cartilage and thyrohyoid membrane"
+      },
+      "answer": "E",
+      "explanation": "This is the correct version of the question. Forget the previous one without option E.\nPiriform fossa is also lateral to aryepiglottic fold and quadrangular membrane"
+    },
+    "16-17 MEDU3300 Test Q7": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which muscle relaxes the vocal cord?",
+      "options": {
+        "A": "Cricothyroid",
+        "B": "Posterior cricoarytenoid muscle",
+        "C": "Lateral cricoarytenoid muscle",
+        "D": "Thyroarytenoid muscle",
+        "E": "Muscle connecting the 2 arytenoid cartilages"
+      },
+      "answer": "D",
+      "explanation": "A. the only superficial intrinsic muscle\nB. the only intrinsic muscle to abduct vocal cord\nE. this should be transverse arytenoid m.\n\n![](img/16-17_MEDU3300_Test_Q7_1796391860364.png)"
+    },
+    "16-17 MEDU3300 Final Q4": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which is a cutaneous branch of the maxillary nerve of trigeminal nerve?",
+      "options": {
+        "A": "Lacrimal n.",
+        "B": "Auriculotemporal n.",
+        "C": "Buccal n.",
+        "D": "Mental n.",
+        "E": "Infraorbital n."
+      },
+      "answer": "E",
+      "explanation": "A. lacrimal V1\nB. auriculotemporal V3\nC. buccal V3\nD. mental V3\nE. infraorbital V2"
+    },
+    "16-17 MEDU3300 Final Q5": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "(Modified from other PP) A Chicken bone was trapped in the piriform recess of a 70-year-old stroke patient. What prevents it from getting into the larynx?",
+      "options": {
+        "A": "Epiglottis",
+        "B": "Glosso-epiglottic fold",
+        "C": "Middle constrictor muscle",
+        "D": "Quadrangular membrane",
+        "E": "Thyroid cartilage"
+      },
+      "answer": "D",
+      "explanation": "Trapping of bones is common in piriformis fossa, which is bound between the quadrangular membrane, aryepiglottic fold and thyrohyoid membrane, thyroid cartilage. Another possible site would be the vallecula between epiglottis and root of tongue."
+    },
+    "16-17 MEDU3300 Final Q20": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 20,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "What bony structure does the olfactory nerve have to pass through before entering the brain?",
+      "options": {
+        "A": "Superior concha",
+        "B": "Hiatus semilunaris",
+        "C": "Cribriform plate",
+        "D": "Pterygoid canal",
+        "E": "Optic canal"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "17-18 MEDU3300 Test Q6": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following is true regarding the anatomical position of piriform recess:",
+      "options": {
+        "A": "Behind pharynx",
+        "B": "Below larynx",
+        "C": "Above epiglottis",
+        "D": "Above vallecula",
+        "E": "Medial to thyrohyoid membrane and thyroid cartilage"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "17-18 MEDU3300 Test Q11": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "An upward spread of infection of the upper teeth would reach which of the following?",
+      "options": {
+        "A": "Palatine bone",
+        "B": "Infratemporal fossa",
+        "C": "Maxillary sinuses",
+        "D": "Inferior meatus",
+        "E": "Orbit"
+      },
+      "answer": "C",
+      "explanation": "The maxillary sinus is located behind the cheekbones close to the roots of the upper back teeth. Therefore an infection in the upper teeth can spread to the maxillary sinus rather easily.\nhttps://www.fisherpointedental.com/tooth-abscess-cause-sinus-infection-heart-disease/\nAnswer provided by Ah Sai\nThe ans should be C. Usually the infection of teeth is addressing to the tooth decay at the root. Palatine bone may be superficially close to the crown of teeth but not the root\n\n![](img/17-18_MEDU3300_Test_Q11_1796391924992.jpeg)"
+    },
+    "17-18 MEDU3300 Test Q15": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "(modified) Where does the sphenoid sinus drain?",
+      "options": {
+        "A": "Nasal cavity",
+        "B": "Sphenoethmoidal recess",
+        "C": "Superior meatus",
+        "D": "Hiatus semilunaris",
+        "E": "Inferior meatus"
+      },
+      "answer": "B",
+      "explanation": "I cannot say A is wrong, but B is a much more precise answer."
+    },
+    "17-18 MEDU3300 Final Q28": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 28,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Uncinate process location",
+      "options": {
+        "A": "Anterior to sphenoethmoidal opening",
+        "B": "Inferior to ethmoidal bulla",
+        "C": "Medial to middle concha",
+        "D": "Superior to maxillary ostium",
+        "E": "Superomedial to semilunar hiatus"
+      },
+      "answer": "B",
+      "explanation": "Uncinate process forms the inferior border of hiatus semilunaris, while ethmoidal bulla is the superior border. Maxillary ostium is found within the hiatus."
+    },
+    "17-18 MEDU3300 Final Q30": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 30,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "(cont'd from 29) A boy breaks the medial wall of orbit. If a nerve passing through this structure is damaged what sensory loss occurs?",
+      "options": {
+        "A": "Skin on lower eyelid",
+        "B": "Skin on scalp",
+        "C": "Cornea",
+        "D": "Forgot",
+        "E": "Nasal cavity"
+      },
+      "answer": "E",
+      "explanation": "This is a case of lamina papyracea fracture, which is very near to the anterior and posterior ethmoidal foramina on the lateral margin of cribriform plate. The fracture will hence injure the anterior and posterior ethmoidal nerves, which supply the sensation over the roof of nasal cavity, and ethmoidal and sphenoidal sinuses.\nnerve being damaged: anterior ethmoidal nerve\n- pass through ethmoid bone\n- supply nasal cavity / ethmoidal sinus"
+    },
+    "17-18 MEDU3300 Final Q40": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 40,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "What is the major arterial supply to the maxillary sinus?",
+      "options": {
+        "A": "Supra-orbital",
+        "B": "Infra-orbital",
+        "C": "Lingual",
+        "D": "Facial",
+        "E": "Ethmoidal"
+      },
+      "answer": "B",
+      "explanation": "Supraorbital artery only supplies the orbit and frontal sinus. Lingual artery is too inferior and supplies the tongue and oral cavity instead. Facial artery only supplies the superficial region of face. Ethmoidal arteries supply the ethmoidal and sphenoid sinuses. Infraorbital artery is the only make sense answer here, and it supplies the maxillary sinus via anterior and middle superior alveolar arteries. Sphenopalatine and posterior superior alveolar arteries also supply the maxillary sinus.\n\nInfraorbital a. is a br. of pterygopalatine (3rd) part of the maxillary a.\nThere are 3 arteries that supply the maxillary sinus (i.e., the posterior superior alveolar, infraorbital, and posterior lateral nasal arteries)\n(https://pubmed.ncbi.nlm.nih.gov/16361882/)\n\n![](img/17-18_MEDU3300_Final_Q40_1796391967124.png)"
+    },
+    "17-18 MEDU3300 Final Q57": {
+      "year": "17-18",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 57,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "70yo stroke patient with a chicken bone stuck at piriform recess. What prevents it from getting into the larynx?",
+      "options": {
+        "A": "Epiglottis",
+        "B": "Glosso-epiglottic fold",
+        "C": "Middle constrictor",
+        "D": "Quadrangular membrane",
+        "E": "Thyroid cartilage"
+      },
+      "answer": "D",
+      "explanation": "Quadrangular membrane is the medial wall of piriform recess."
+    },
+    "18-19 MEDU3300 Test Q1": {
+      "year": "18-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which muscle relaxes the vocal cord?",
+      "options": {
+        "A": "Cricothyroid",
+        "B": "Lateral cricoarytenoid",
+        "C": "Posterior cricoarytenoid",
+        "D": "Thyroarytenoid",
+        "E": "muscle connecting two arytenoid cartilages"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Test Q22": {
+      "year": "18-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 22,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Where is piriform fossa located?",
+      "options": {
+        "A": "Behind pharynx",
+        "B": "Above larynx",
+        "C": "Below vallecula",
+        "D": "Above epiglottis",
+        "E": "Medial to thyroid cartilage and thyrohyoid membrane"
+      },
+      "answer": "E",
+      "explanation": ""
+    },
+    "18-19 MEDU3300 Final Q5": {
+      "year": "18-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 5,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "A middle aged woman was presented with chronic pain and blurred vision. A CT scan shows severe inflammation in most posterior ethmoidal cells. Which of the following nerves is most likely to be affected by inflammation?",
+      "options": {
+        "A": "Anterior ethmoidal nerve",
+        "B": "Nasociliary nerve",
+        "C": "Infraorbital nerve",
+        "D": "Optic nerve",
+        "E": "Trochlear nerve"
+      },
+      "answer": "D",
+      "explanation": "Explanation (Those 25 think is B)\nThe posterior ethmoidal air cells, along with the sphenoid sinus, are supplied by the posterior ethmoidal nerve, whereas the anterior ethmoidal nerve supplies the anterior ethmoidal air cells. Both these nerves are extraconal branches of the nasociliary nerve, a branch of the ophthalmic division of the trigeminal nerve.\nextra info at https://radiopaedia.org/articles/ethmoidal-air-cells\n\nNo, I don’t accept this answer. Injury of nasociliary nerve (Which I think is unlikely to happen either, as inflammation rarely spread along nerves) will not cause blurred vision, as it just supplies sensation of the sclera and cornea, and peripheral skin. As it does not supply any extra-ocular muscles or the retina, its injury will not cause diplopia nor impaired visual reception. One key information is that inflammation is at most posterior ethmoidal cells, which are just separated from the optic canal at lateral aspect by lamina papyracea. Swelling of inflamed mucosa will then compress on the optic nerve near the anterior clinoid process to cause visual impairments. So, I think D would be the answer.\n\nThere is also an explanation for this from Prof. Kwong in his answers for quiz, although not exactly the same scenario, the point is the proximity of posterior ethmoidal cells with the optic canal containing optic nerve and ophthalmic artery:\n![](img/18-19_MEDU3300_Final_Q5_1796391999048.png)\n![](img/18-19_MEDU3300_Final_Q5_1796392004753.png)\n\nMe: I agree with rodman, nice explanation"
+    },
+    "18-19 MEDU3300 Final Q18": {
+      "year": "18-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which bone is attached to the pharyngeal anchor?",
+      "options": {
+        "A": "Occipital",
+        "B": "Parietal",
+        "C": "Sphenoid",
+        "D": "Temporal",
+        "E": "Zygomatic"
+      },
+      "answer": "A",
+      "explanation": "Not sure..\nGoogle said no pharyngeal anchor :o"
+    },
+    "18-19 MEDU3300 Final Q55": {
+      "year": "18-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 55,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "During operation of the maxillary sinus, knowledge of the arterial supply is vitally important. What is the main arterial supply of the maxillary sinus?",
+      "options": {
+        "A": "Ethmoidal",
+        "B": "Facial",
+        "C": "Infra-orbital",
+        "D": "Lingual",
+        "E": "Supra-orbital"
+      },
+      "answer": "C",
+      "explanation": "Maxillary sinus is of course supplied by branches of maxillary nerve, and it is the infra-orbital artery performing such function. As supplementary information, ethmoidal sinuses are supplied by anterior and posterior ethmoidal arteries (From ophthalmic artery and ICA), while frontal sinus is supplied by the supra-orbital and supratrochlear arteries, also from ophthalmic artery. Sphenoidal sinus is supplied by posterior ethmoidal artery. All paranasal sinuses receive supply from branches of sphenopalatine artery, i.e. the terminal branch of maxillary artery as well."
+    },
+    "19-20 MEDU3300 Test Q6": {
+      "year": "19-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 6,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following muscles relaxes the vocal cords?",
+      "options": {
+        "A": "Cricothyroid",
+        "B": "Lateral cricoarytenoid",
+        "C": "posterior cricoarytenoid",
+        "D": "thyroarytenoid",
+        "E": "muscle connecting two arytenoid cartilages"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "19-20 MEDU3300 Final Q3": {
+      "year": "19-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Nasal endoscopy for patients with chronic sphenoidal sinusitis. Which of the following is the best landmark for sphenoidal ostium?",
+      "options": {
+        "A": "Anterior to torus tubarius",
+        "B": "posterior part of uncinate process",
+        "C": "posterior part of cribriform plate",
+        "D": "posterior surface of ethmoidal bulla",
+        "E": "back of superior turbinate / conchae"
+      },
+      "answer": "E",
+      "explanation": "It is at the sphenoethmoidal recess just posterior to superior concha.\n![](img/19-20_MEDU3300_Final_Q3_1796392058891.png)\n\n(ostium = opening; The sphenoid sinus drains into the nose above the superior turbinate. The lateral wall of the sphenoid sinus contains the medial wall of the optic canal and the internal carotid artery. Because of this close anatomic relationship, sphenoid sinusitis may cause damage to the optic nerve.)"
+    },
+    "19-20 MEDU3300 Final Q24": {
+      "year": "19-20",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 24,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "A patient suffers from Schwann cell tumour in the pterygoid canal, which nerve fibres is affected?",
+      "options": {
+        "A": "Preganglionic parasympathetic fibres from facial nerve",
+        "B": "Preganglionic parasympathetic fibres from glossopharyngeal nerve",
+        "C": "Postganglionic parasympathetic fibres from pterygopalatine ganglion",
+        "D": "Postganglionic sympathetic fibres from stellate ganglion",
+        "E": "Taste fibres from posterior 1/3 of tongue"
+      },
+      "answer": "A",
+      "explanation": "Vidian nerve is affected, which contains preganglionic PSNS fibres from greater petrosal nerve to pterygopalatine ganglion, and postganglionic SNS fibres from the superior cervical ganglion, NOT the stellate ganglion (Inferior cervical + T1 ganglia).\n\n![](img/19-20_MEDU3300_Final_Q24_1796392070489.png)\n![](img/19-20_MEDU3300_Final_Q24_1796392074669.png)"
+    },
+    "20-21 MEDU3300 Final Q16": {
+      "year": "20-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following locates at the superior border of thyroid cartilage?",
+      "options": {
+        "A": "Beginning of trachea",
+        "B": "Bifurcation of common carotid artery",
+        "C": "Carotid tubercle",
+        "D": "Cricoid cartilage",
+        "E": "Vertebral artery entering transverse foramen"
+      },
+      "answer": "B",
+      "explanation": "Explanation\nA is wrong as thyroid cartilage is way higher than trachea as it begins inferior to cricoid cartilage, which is at C6 level. It would be correct if it is superior border of thyroid “isthmus”, as cricoid cartilage is at such level. B is correct as both are at C4 level. C is wrong as carotid tubercle is at C6. Carotid tubercle (of Chassaignac) is at the transverse process of C6 to separate vertebral artery from the common carotid artery. Cricoid cartilage is also at C6. Vertebral artery enters the C6 transverse foramen too.\n\nInterestingly, it seems that most things that bifurcate are at the level of 4th vertebra. CCA bifurcates at C4, trachea bifurcates at T4, while abdominal aorta bifurcates at L4.\n![](img/20-21_MEDU3300_Final_Q16_1796392095774.png)\n\n[wiki reference: https://en.wikipedia.org/wiki/Cervical_vertebrae]\nThe vertebral column is often used as a marker of human anatomy. This includes:\nAt C1, base of the nose and the hard palate\nAt C2, the teeth of a closed mouth\nAt C3, the mandible and hyoid bone\nAt C4, the common carotid artery bifurcates.\nFrom C4–5, the thyroid cartilage\nFrom C6, the cricoid cartilage\nAt C6, the oesophagus becomes continuous with the laryngopharynx and also where the larynx becomes continuous with the trachea. It is also the level where the carotid pulse can be palpated against the transverse process of the C6 vertebrae."
+    },
+    "20-21 MEDU3300 Final Q56": {
+      "year": "20-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 56,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Vocal cord is relaxed by which of the following muscles?",
+      "options": {
+        "A": "Cricothyroid",
+        "B": "Posterior cricoarytenoid",
+        "C": "Lateral cricoarytenoid",
+        "D": "Thyroarytenoid",
+        "E": "Muscles between the two arytenoid cartilages"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "21-22 MEDU3300 Test Q8": {
+      "year": "21-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following is not in nasal cavity?",
+      "options": {
+        "A": "Nasal septum",
+        "B": "Opening of auditory tube",
+        "C": "Opening of maxillary sinus",
+        "D": "Respiratory epithelium",
+        "E": "Superior concha"
+      },
+      "answer": "B",
+      "explanation": "I think you won’t consider A, C, D or E. B is at the nasopharynx between the choanae and pharyngeal recess (Fossa of Rosenmuller).\n\n![](img/21-22_MEDU3300_Test_Q8_1796392258992.png)"
+    },
+    "21-22 MEDU3300 Final Q21": {
+      "year": "21-22",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 21,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "What space is the red arrow pointing at, and what paranasal sinus(es) does it drain?\n\n![](img/21-22_MEDU3300_Final_Q21_1796392268765.png)",
+      "options": {
+        "A": "Concha bullosa; anterior and posterior ethmoid sinuses",
+        "B": "Ethmoidal infundibulum; maxillary sinus",
+        "C": "Ostiomeatal unit; posterior ethmoid and maxillary sinuses",
+        "D": "Prussak’s space; maxillary sinus",
+        "E": "Sinus tympani; posterior ethmoid and maxillary sinuses"
+      },
+      "answer": "B",
+      "explanation": "The arrow is pointing at the hiatus semilunaris formed between ethmoidal bulla (BE) and the uncinate process below. The only make-sense answer is B, as the ethmoidal infundibulum is the anterior continuation of hiatus semilunaris.\n\nConcha bullosa is referring to air cavity (Sinus) within a nasal concha. Ostiomeatal unit is describing the entire framework of middle meatus formed by the ethmoidal bulla, uncinate process, semilunar hiatus and the maxillary ostium within. The pointed structure could be ostiomeatal unit, but it does not drain the posterior ethmoidal sinus, as it is drained to the superior meatus instead. Semilunar hiatus drains the frontal and anterior ethmoidal (Via frontonasal duct and infundibulum), maxillary and middle ethmoidal sinuses. D is ridiculous as the Prussak’s space is in middle ear. Sinus tympani is referring to the small recess on the posterior wall of tympanic cavity, bounded between the medial wall and pyramidal process for stapedius."
+    },
+    "22-23 MEDU3300 Test Q4": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Conus elasticus can be found from:",
+      "options": {
+        "A": "sth related to ventricle",
+        "B": "cricoid cartilage to angle of thyroid cartilage and arytenoid cartilage",
+        "C": "cricoid cartilage to lower border of arytenoid and thyroid cartilages",
+        "D": "thyroid cartilage to upper border of hyoid bone",
+        "E": "thyroid cartilage to lower border of hyoid bone"
+      },
+      "answer": "B",
+      "explanation": "Conus elasticus is an avascular mucous membrane spanning between cricoid cartilage inferiorly, and the arytenoid cartilage and angle of thyroid cartilage superiorly. Vocal cord is the thickened upper border of conus elasticus, between the vocal process of arytenoid and angle of thyroid cartilage, covering vocal ligament, thyroarytenoid and vocalis muscles.\n\nDon’t mix them up with the false vocal cord formed by the thickened lower border of quadrangular membrane, which spans between edge of epiglottis and the arytenoid. Quadrangular membrane marks the medial wall of piriform fossa/recess as well. E is referring to the thyrohyoid membrane, while C is referring to cricothyroid membrane."
+    },
+    "22-23 MEDU3300 Test Q11": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following nerves innervate cricothyroid muscle?",
+      "options": {
+        "A": "Inferior laryngeal nerve (internal laryngeal nerve? Probably a typo)",
+        "B": "Pharyngeal plexus",
+        "C": "Recurrent laryngeal nerve",
+        "D": "Superior cervical cardiac nerve",
+        "E": "Superior laryngeal nerve"
+      },
+      "answer": "E",
+      "explanation": "The most precise answer would be external laryngeal nerve, which runs along the surface of inferior constrictor muscle and underneath sternothyroid. It comes from the superior laryngeal nerve so E is correct. Keep in mind it also gives the internal laryngeal nerve (A) that supplies sensation of larynx above the vocal cord (Including it). B is formed by the pharyngeal branches of CN IX (Sensory part) and CN X (Motor part), and external laryngeal nerve on the posterior surface of middle constrictor muscle. It supplies the sensation of soft palate and pharynx (Not the larynx), and motor action of most pharyngeal muscles except stylopharyngeus. D is totally irrelevant as it arises from superior cervical ganglion and provides SNS innervation to the heart."
+    },
+    "22-23 MEDU3300 Final Q17": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following branches of maxillary artery supplies the lateral wall of the nasal cavity?",
+      "options": {
+        "A": "Buccal artery",
+        "B": "Infraorbital artery",
+        "C": "Pterygoid artery",
+        "D": "Sphenopalatine artery",
+        "E": "Superior alveolar artery"
+      },
+      "answer": "D",
+      "explanation": "The superior part of nasal septum and lateral wall of nasal cavity is supplied by anterior and posterior ethmoidal arteries (From ophthalmic artery), and posterior part by sphenopalatine artery. The most anterior part is also supplied by alar branches of lateral nasal artery (From facial artery)."
+    },
+    "22-23 MEDU3300 Final Q18": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "A patient complains of not being able to flare or widen his nares (Anterior nasal aperture). Which facial muscle is most likely dysfunctional?",
+      "options": {
+        "A": "Depressor septi nasi",
+        "B": "Levator labii superioris",
+        "C": "Levator labii superioris alaeque nasi",
+        "D": "Nasalis",
+        "E": "Procerus"
+      },
+      "answer": "C",
+      "explanation": "Levator labii superioris alaeque nasi and the alar part of nasalis dilate the nares, while procerus and transverse part of nasalis constrict the nares. Nasalis is not the best answer as its paralysis will also cause inability to constrict the nares.\nMe: I think D also not wrong? The question didn’t say the patient cannot constrict the nares… Dilation of the nares is not exactly the primary action of LLSAN?"
+    },
+    "22-23 MEDU3300 Final Q19": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 19,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following sites is the most prominent to find the sphenoidal ostium?",
+      "options": {
+        "A": "Upper border of middle nasal concha",
+        "B": "Lower border of uncinate process",
+        "C": "Lower border of cribriform plate",
+        "D": "Lower border of ethmoid bulla",
+        "E": "Posterior border of superior nasal concha"
+      },
+      "answer": "E",
+      "explanation": "Uncinate process of middle nasal concha marks the inferior border of semilunar hiatus, while ethmoid bulla marks its superior border. Cribriform plate marks the roof of nasal cavity. E is the correct answer as opening of sphenoid sinus (Sphenoid ostium) is just posterior to the posterior end of superior nasal concha."
+    },
+    "22-23 MEDU3300 Final Q20": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 20,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Vocal cord is relaxed by which of the following muscles?",
+      "options": {
+        "A": "Lateral cricoarytenoid",
+        "B": "Posterior cricoarytenoid",
+        "C": "Muscle connecting two arytenoid cartilages",
+        "D": "Thyroarytenoid",
+        "E": "Cricothyroid"
+      },
+      "answer": "D",
+      "explanation": "Lateral cricoarytenoid adducts vocal cord, while posterior cricoarytenoid abducts them. Transverse and oblique arytenoid muscles adduct vocal cords and pull the arytenoid cartilages together during phonation. Thyroarytenoid is the chief relaxer of vocal cord (Pitch increase), while cricothyroid is the chief tensor of vocal cord (Pitch decrease). Moreover, vocalis (Medial part of thyroarytenoid) tenses the anterior part and relaxes posterior part of vocal cord to fine tune the tension of vocal cord during phonation.\nMe: I have seen this question so many times it’s getting extremely annoying"
+    },
+    "23-24 MEDU3300 Test Q9": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "A chicken bone gets stuck in the piriform fossa. What prevents it from slipping into the larynx?",
+      "options": {
+        "A": "Epiglottis",
+        "B": "Glosso-epiglottic fold",
+        "C": "Middle pharyngeal constrictor",
+        "D": "Quadrangular membrane",
+        "E": "Thyroid cartilage"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Final Q16": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "What prevents substance from getting into the larynx from piriform fossa?",
+      "options": {
+        "A": "Epiglottis",
+        "B": "Glosso-epiglottic fold",
+        "C": "Middle constrictor muscle",
+        "D": "Quadrangular membrane",
+        "E": "Thyroid cartilage"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Final Q17": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which refers to the border of aditus?",
+      "options": {
+        "A": "Aryepiglottic fold, arytenoid cartilage, epiglottis",
+        "B": "Saccule, true vocal cord, quadrangular membrane"
+      },
+      "answer": "A",
+      "explanation": "Aditus is the opening of larynx, which is bound anteriorly by epiglottis, laterally by aryepiglottic folds (Superior border of quadrangular membrane) and posteriorly by arytenoid cartilages."
+    },
+    "23-24 MEDU3300 Final Q18": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "The sphenoid ostium is:",
+      "options": {
+        "A": "Connected to middle concha",
+        "B": "Posterior to superior concha",
+        "C": "Posterior to cribriform plate",
+        "D": "Posterior to ethmoidal bulla",
+        "E": "Posterior to uncinate process"
+      },
+      "answer": "B",
+      "explanation": "Straightforward..."
+    },
+    "24-25 MEDU3300 Test Q8": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "What is the best anatomical description of the true vocal cord",
+      "options": {
+        "A": "Continuation of aryepiglottic fold",
+        "B": "Upper free border of quadrangular membrane",
+        "C": "Medial border of vestibule",
+        "D": "Upper free border of the conus elasticus",
+        "E": "Upper border of thyrohyoid membrane"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "24-25 MEDU3300 Final Q16": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "As a medical student visiting ENT, you are requested to perform a laryngoscopy. Watching from the top-down aspect, which of the following anatomical features can be found ?",
+      "options": {
+        "A": "The epiglottis extends from the posterior to cover the glottis partially",
+        "B": "The false vocal cord is immediately adjacent to the true vocal cord",
+        "C": "The false vocal cord is lateral to the true vocal cord",
+        "D": "The saccule is visible from the lateral ascent",
+        "E": "The vocal ligament is directly visible"
+      },
+      "answer": "C",
+      "explanation": "This one really test if you paid attention to tiny details of figures la\n\n![](img/24-25_MEDU3300_Final_Q16_1796392382135.png)"
+    },
+    "24-25 MEDU3300 Final Q17": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which of the following correctly describes the attachment landmarks of the quadrangular membrane?",
+      "options": {
+        "A": "From the arytenoid cartilage to the cricoid cartilage",
+        "B": "From the cricoid cartilage to the vocal ligament",
+        "C": "From the epiglottis to the arytenoid cartilage",
+        "D": "From the epiglottis to the vocal ligament",
+        "E": "From the thyroid cartilage to the arytenoid cartilage"
+      },
+      "answer": "C",
+      "explanation": "尋寶遊戲：try to find this in chris see’s lecture slides :)\n\n![](img/24-25_MEDU3300_Final_Q17_1796392403663.png)"
+    },
+    "25-26 MEDU3300 Test Q11": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 11,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "A boy was hit on the face by a ball when he was playing soccer. A CT scan shows a fracture in the middle part of the medial wall of the orbit. Which of the bones is most likely fractured?",
+      "options": {
+        "A": "Ethmoid",
+        "B": "Maxillary",
+        "C": "Nasal",
+        "D": "Zygomatic",
+        "E": "Sphenoid"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q10": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which structure forms the lateral wall of the infraglottic cavity and continues superiorly as the vocal ligament?",
+      "options": {
+        "A": "Conus elasticus",
+        "B": "Aryepiglottic fold",
+        "C": "Thyrohyoid membrane",
+        "D": "Quadrangular membrane",
+        "E": "Cricotracheal membrane"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q30": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 30,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "![](img/25-26_MEDU3300_Final_Q30_1796392424124.jpeg)",
+      "options": {
+        "A": "Aryepiglottic fold",
+        "B": "Vocal cord"
+      },
+      "answer": "A",
+      "explanation": "Note that the ‘black fossa’ lateral to the trachea is the piriform fossa (check radi handbook), and the pointed structure is the superior border of the quadragular membrane i.e. aryepiglottic fold. Know the upper and lower borders of laryngeal structures well"
+    },
+    "25-26 MEDU3300 Final Q25": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 25,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Which muscle is innervated by the external laryngeal nerve?",
+      "options": {
+        "A": "Thyroartenoid",
+        "B": "Transverse arytenoid",
+        "C": "Cricothyroid",
+        "D": "Vocalis",
+        "E": "/"
+      },
+      "answer": "C",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q26": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 26,
+      "level": "Year 3",
+      "topic": "Upper Respiratory Tract",
+      "question": "Hoarseness of voice, uvula deviated to left, right vocal cord adducted, which nerve is lesioned",
+      "options": {
+        "A": "Right vagus nerve",
+        "B": "Left vagus nerve"
+      },
+      "answer": "A",
       "explanation": ""
     }
   }
