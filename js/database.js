@@ -609,7 +609,7 @@ function updateColSetting(prop, value) {
     table.updateSettings({columns: settings});
 }
 function updateTableHeight() {
-    if (document.getElementById("spreadsheet").clientHeight > document.getElementById("modal-body").clientHeight)
+    if (document.getElementById("spreadsheet").clientHeight >= document.getElementById("modal-body").clientHeight)
         table.updateSettings({"height": document.getElementById("modal-body").clientHeight});
     else
         table.updateSettings({"height": "auto"});
