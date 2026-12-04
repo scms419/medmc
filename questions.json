@@ -4471,6 +4471,25 @@
       },
       "MEDU3300 Human Structure II": {
         "byYear": {
+          "14-15": [
+            "14-15 MEDU3300 Final Q55"
+          ],
+          "15-16": [
+            "15-16 MEDU3300 Test Q1",
+            "15-16 MEDU3300 Test Q21",
+            "15-16 MEDU3300 Final Q22",
+            "15-16 MEDU3300 Final Q48"
+          ],
+          "16-17": [
+            "16-17 MEDU3300 Final Q44"
+          ],
+          "18-19": [
+            "18-19 MEDU3300 Final Q15"
+          ],
+          "20-21": [
+            "20-21 MEDU3300 Test Q7",
+            "20-21 MEDU3300 Final Q17"
+          ],
           "2013-14": [
             "13-14 MEDU3300 Final Q21",
             "13-14 MEDU3300 Test Q4",
@@ -4694,6 +4713,30 @@
             "25-26 MEDU3300 Final Q12",
             "25-26 MEDU3300 Final Q13"
           ],
+          "22-23": [
+            "22-23 MEDU3300 Test Q15",
+            "22-23 MEDU3300 Final Q15",
+            "22-23 MEDU3300 Final Q16"
+          ],
+          "23-24": [
+            "23-24 MEDU3300 Test Q10",
+            "23-24 MEDU3300 Final Q14",
+            "23-24 MEDU3300 Final Q15"
+          ],
+          "24-25": [
+            "24-25 MEDU3300 Test Q7",
+            "24-25 MEDU3300 Test Q13",
+            "24-25 MEDU3300 Final Q14",
+            "24-25 MEDU3300 Final Q15",
+            "24-25 MEDU3300 Final Q25"
+          ],
+          "25-26": [
+            "25-26 MEDU3300 Test Q9",
+            "25-26 MEDU3300 Test Q8",
+            "25-26 MEDU3300 Final Q14",
+            "25-26 MEDU3300 Final Q18",
+            "25-26 MEDU3300 Final Q20"
+          ],
           "unclassified": [
             "Extra MEDU3300 Skull Q1",
             "Extra MEDU3300 Skull Q2",
@@ -4758,7 +4801,11 @@
             "Extra MEDU3300 Parotid Q7",
             "Extra MEDU3300 Parotid Q8",
             "Extra MEDU3300 Parotid Q9",
-            "Extra MEDU3300 Parotid Q10"
+            "Extra MEDU3300 Parotid Q10",
+            "Extra MEDU3300 Temporal Q1",
+            "Extra MEDU3300 Temporal Q2",
+            "Extra MEDU3300 Temporal Q3",
+            "Extra MEDU3300 Temporal Q4"
           ]
         },
         "byTopic": {
@@ -5030,6 +5077,37 @@
             "25-26 MEDU3300 Test Q2",
             "25-26 MEDU3300 Final Q1",
             "25-26 MEDU3300 Final Q2"
+          ],
+          "Temporal and Infratemporal Region": [
+            "Extra MEDU3300 Temporal Q1",
+            "Extra MEDU3300 Temporal Q2",
+            "Extra MEDU3300 Temporal Q3",
+            "Extra MEDU3300 Temporal Q4",
+            "14-15 MEDU3300 Final Q55",
+            "15-16 MEDU3300 Test Q1",
+            "15-16 MEDU3300 Test Q21",
+            "15-16 MEDU3300 Final Q22",
+            "15-16 MEDU3300 Final Q48",
+            "16-17 MEDU3300 Final Q44",
+            "18-19 MEDU3300 Final Q15",
+            "20-21 MEDU3300 Test Q7",
+            "20-21 MEDU3300 Final Q17",
+            "22-23 MEDU3300 Test Q15",
+            "22-23 MEDU3300 Final Q15",
+            "22-23 MEDU3300 Final Q16",
+            "23-24 MEDU3300 Test Q10",
+            "23-24 MEDU3300 Final Q14",
+            "23-24 MEDU3300 Final Q15",
+            "24-25 MEDU3300 Test Q7",
+            "24-25 MEDU3300 Test Q13",
+            "24-25 MEDU3300 Final Q14",
+            "24-25 MEDU3300 Final Q15",
+            "24-25 MEDU3300 Final Q25",
+            "25-26 MEDU3300 Test Q9",
+            "25-26 MEDU3300 Test Q8",
+            "25-26 MEDU3300 Final Q14",
+            "25-26 MEDU3300 Final Q18",
+            "25-26 MEDU3300 Final Q20"
           ]
         }
       }
@@ -44616,7 +44694,7 @@
         "E": "Vagus nerve"
       },
       "answer": "A",
-      "explanation": "The finger is put in stylomastoid foramen, as it is between styloid process and mastoid process, which is also near the origin of posterior belly of digastric at mastoid notch.\n\n"
+      "explanation": "The finger is put in stylomastoid foramen, as it is between styloid process and mastoid process, which is also near the origin of posterior belly of digastric at mastoid notch.\n\n![](img/18-19_MEDU3300_Final_Q53_1796296350199.png)"
     },
     "19-20 MEDU3300 Test Q2": {
       "year": "2019-20",
@@ -45004,7 +45082,7 @@
         "E": "Puffing cheek"
       },
       "answer": "C",
-      "explanation": "It is the mandibular branch of the trigeminal nerve being affected. Note the vertex-ear-chin line"
+      "explanation": "It is the mandibular branch of the trigeminal nerve being affected. Note the vertex-ear-chin line\n\n![](img/25-26_MEDU3300_Test_Q7_1796296382834.png)"
     },
     "25-26 MEDU3300 Final Q11": {
       "year": "2025-26",
@@ -45056,6 +45134,496 @@
       },
       "answer": "B",
       "explanation": "Supplied by the auriculotemporal nerve"
+    },
+    "Extra MEDU3300 Temporal Q1": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following muscles moves the lower jaw upward, forward and side-to-side (Translational movement)?",
+      "options": {
+        "A": "Temporalis",
+        "B": "Buccinator",
+        "C": "Facial muscles around the mouth",
+        "D": "Medial pterygoid",
+        "E": "Lateral pterygoid"
+      },
+      "answer": "D",
+      "explanation": "Elevation of jaw is only possible by medial pterygoid, temporalis and masseter. However, among them only medial pterygoid can perform side-to-side movements, as temporalis and masseter are having too vertical courses for translation of jaw.\n\nLateral pterygoid muscle: protrude and depress the mandible when contraction is bilateral. In unilateral contraction, the lateral pterygoid muscle moves the mandible medially.\nmedial pterygoid muscle: bilateral contraction elevates the mandible and closes the mouth. Furthermore, because of the direction of its muscle fibers, this muscle pulls the mandible forward and produces a movement also known as protrusion. In contrast, the unilateral contraction of the medial pterygoid, together with lateral pterygoid, causes the swinging of the mandible to the opposite side. These movements are crucial for the act of chewing. (KenHub)"
+    },
+    "Extra MEDU3300 Temporal Q2": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 2,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Parasympathetic fibres to the pterygopalatine ganglion come from which of the following?",
+      "options": {
+        "A": "A branch of the oculomotor nerve",
+        "B": "Chorda tympani",
+        "C": "Mandibular division of trigeminal nerve",
+        "D": "Greater petrosal nerve",
+        "E": "Glossopharyngeal nerve"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "Extra MEDU3300 Temporal Q3": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 3,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following about the head of mandible is not true?",
+      "options": {
+        "A": "Lateral and medial pterygoid muscle act together to move the mandible medially",
+        "B": "Lateral and medial pterygoid muscle moves the mandible forward",
+        "C": "Temporalis moves it posteriorly",
+        "D": "It is the expanded part of coronoid process",
+        "E": "It is separated from temporal bone by a cartilaginous disc"
+      },
+      "answer": "D",
+      "explanation": "Actually, I don’t understand what is moving the mandible medially, like you cannot move something in the midline (Most medial already) medially. B is true as medial pterygoid and masseter can help protrusion of mandible under initiation by lateral pterygoid. C is true as its posterior fibres help move back the head of mandible to the mandibular fossa. D is clearly false as it should be condylar process where the head arises. E is true as the articular disc of TMJ separates the articular cavity into superior and inferior halves."
+    },
+    "Extra MEDU3300 Temporal Q4": {
+      "year": "unclassified",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 4,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Sensory signals for taste in anterior 2/3 of tongue is mainly carried by",
+      "options": {
+        "A": "Lessor petrosal nerve",
+        "B": "Tympanic plexus",
+        "C": "Greater petrosal nerve",
+        "D": "Chorda tympani",
+        "E": "Deep petrosal"
+      },
+      "answer": "D",
+      "explanation": "And partially by C, via the accessory pathway at otic ganglion."
+    },
+    "14-15 MEDU3300 Final Q55": {
+      "year": "14-15",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 55,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following ganglions is connected to a motor nerve and contains postganglionic parasympathetic fibres?",
+      "options": {
+        "A": "Ciliary ganglion",
+        "B": "Pterygopalatine ganglion",
+        "C": "Otic ganglion",
+        "D": "Geniculate ganglion",
+        "E": "Submandibular ganglion"
+      },
+      "answer": "A",
+      "explanation": "A would be a better answer than C, as only CN III is a pure motor nerve. Geniciulate ganglion contains the soma of taste fibres from anterior 2/3 of tongue instead, and has no PSNS component."
+    },
+    "15-16 MEDU3300 Test Q1": {
+      "year": "15-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 1,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "CN VII (facial) and CN IX (glossopharyngeal) are similar in what aspect?",
+      "options": {
+        "A": "provide major motor innervation in the head",
+        "B": "convey sensory input from nose, mouth, pharynx and palate",
+        "C": "send motor fibers to upper pharynx",
+        "D": "have a branch that enter infra-temporal region",
+        "E": "connect with two parasympathetic ganglia"
+      },
+      "answer": "D",
+      "explanation": "A is not true as CN IX only innervates the stylopharyngeus, not so major I think. B is false as CN VII does not convey general sensation input from these region, only from tympanic cavity and little region in auricle. C is false as CN VII does not supply any pharyngeal muscles. D is correct as CN VII itself already runs in infratemporal region, and the lesser petrosal nerve from CN IX also enters the infratemporal region to reach the otic ganglion. E is false as CN IX only connect with the otic ganglion."
+    },
+    "15-16 MEDU3300 Test Q21": {
+      "year": "15-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 21,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following is true regarding autonomic innervation of the head?",
+      "options": {
+        "A": "Preganglionic sympathetic fibres mainly arise from the superior cervical ganglion",
+        "B": "Facial nerve provides the parasympathetic innervations to the parotid gland",
+        "C": "Internal carotid artery serves as a conduit for sympathetic fibres to reach their targets",
+        "D": "Ciliary ganglion provides parasympathetic innervations to the lacrimal gland",
+        "E": "Horner's syndrome is when the fibres from parasympathetic ganglia are interrupted"
+      },
+      "answer": "C",
+      "explanation": "A is seemingly correct as superior cervical ganglion gives ICA plexus that supplies most SNS fibres to the head. However, those SNS fibres are postganglionic fibres as they have already synapsed at the SCG. B is false as it should be CN IX. C is correct. D is false as it should be pterygopalatine ganglion. E should be sympathetic trunk instead of PSNS ganglia."
+    },
+    "15-16 MEDU3300 Final Q22": {
+      "year": "15-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 22,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Mandibular nerve doesn’t",
+      "options": {
+        "A": "have parasympathetic fibers to lacrimal gland travelling along one of its branches",
+        "B": "have parasympathetic fibers to parotid gland travelling along one of its branches",
+        "C": "have parasympathetic fibers to submandibular gland travelling along one of its branches",
+        "D": "have sensory taste fibers travelling along one of its branches",
+        "E": "have motor branch to mylohyoid muscle"
+      },
+      "answer": "A",
+      "explanation": "PSNS fibres to parotid gland travel along the auriculotemporal nerve, while PSNS fibres to submandibular and sublingual glands travel along the lingual nerve. PSNS fibres to lacrimal gland travels via branches of V1 (Lacrimal nerve) and V2 (Zygomatic and zygomaticotemporal nerves), but not V3."
+    },
+    "15-16 MEDU3300 Final Q48": {
+      "year": "15-16",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 48,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following statements about the chorda tympani is true?\na) It arises from CN 7\nb) It passes through the tympanic cavity\nc) It passes over to run along the medial wall of the tympanic membrane\nd) It joins with the inferior alveolar nerve",
+      "options": {
+        "A": "a, b, and c only",
+        "B": "b and c only",
+        "C": "b, c, and d only",
+        "D": "a and c only",
+        "E": "None of the above"
+      },
+      "answer": "A",
+      "explanation": "A, B and C are all correct, but it joins with lingual n. instead of inferior alveolar n."
+    },
+    "16-17 MEDU3300 Final Q44": {
+      "year": "16-17",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 44,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "A young adult heard a loud noise from behind while yawning. He immediately felt great pain and was unable to close his jaw. This is due to the excessive contraction of which of the following muscles?",
+      "options": {
+        "A": "Masseter",
+        "B": "Medial pterygoid",
+        "C": "Temporalis",
+        "D": "Lateral pterygoid",
+        "E": "Mylohyoid"
+      },
+      "answer": "D",
+      "explanation": "This is a case of anterior TMJ dislocation, as the dislocation occurs during yawning which requires great depression of the mandible. This is caused by excessive protrusion of the articular disc and head of mandible even more anterior to the articular tubercle, and trapped in the fossa more anterior to it. The chief initator of protrusion is the lateral pterygoid, especially its superior head which inserts to the articular disc.\n\n![](img/16-17_MEDU3300_Final_Q44_1796390134870.png)"
+    },
+    "18-19 MEDU3300 Final Q15": {
+      "year": "18-19",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "A young adult was startled by a loud noise while yawning. He immediately felt great pain and was not able to close his jaw. This is the result of excess contraction of which of the following muscles?",
+      "options": {
+        "A": "Lateral pterygoid",
+        "B": "Masseter",
+        "C": "Medial pterygoid",
+        "D": "Mylohyoid",
+        "E": "Temporalis"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "20-21 MEDU3300 Test Q7": {
+      "year": "20-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following options is false?",
+      "options": {
+        "A": "Medial pterygoid and lateral pterygoid can act together to move the mandible to the lateral side",
+        "B": "Lateral and medial pterygoid can protrude the mandible",
+        "C": "Temporalis can retract the mandible",
+        "D": "Mandibular head is an extension of coronoid process",
+        "E": "Temporal bone and mandibular head is separated by a cartilaginous disc"
+      },
+      "answer": "D",
+      "explanation": "Explanation\nA is correct as medial pterygoid can assist the action of lateral pterygoid to initiate the lateral movement by moving the articular disc and head of mandible anteriorly to the articular tubercle. Keep in mind translation movement is just unilateral protrusion. B is hence correct as well. C is correct as it is its principal action. D is clearly wrong as head is the extension of condylar process (Like the condyle that articulates with bones). E is correct as the articular disc between temporal bone and mandible is fibrocartilage."
+    },
+    "20-21 MEDU3300 Final Q17": {
+      "year": "20-21",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 17,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following is FALSE regarding the mandibular nerve?",
+      "options": {
+        "A": "Parasympathetic innervation to parotid gland runs in a branch of mandibular nerve",
+        "B": "Parasympathetic innervation to submandibular gland runs in a branch of mandibular nerve",
+        "C": "Motor innervation to mylohyoid runs in a branch of mandibular nerve",
+        "D": "Parasympathetic innervation to lacrimal gland runs in a branch of mandibular nerve",
+        "E": "Taste innervation runs in a branch of mandibular nerve"
+      },
+      "answer": "D",
+      "explanation": "Explanation\nA: parotid branch of auriculotemporal n. (CN V3)\nB: lingual nerve (CN V3)\nC: inferior alveolar nerve (CN V3)\nD: false, para fibres from facial n. (CN VII) → greater petrosal n. → n. of pterygoid canal → pterygopalatine ganglion → zygomatic n. (CN V2) → lacrimal n. (CN V1); therefore no CN V3 involved\nE: Taste fibers from geniculate ganglion (sensory ganglion of CN VII) & preganglionic fibers from CN VII parasympathetic nucleus (in brainstem) initially run in chorda tympani (CN VII branch) but join lingual nerve (CN V3 branch) in infratemporal fossa to reach their respective targets (taste buds & submandibular ganglion)"
+    },
+    "22-23 MEDU3300 Test Q15": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following nerves course on the lateral aspect of lateral pterygoid?",
+      "options": {
+        "A": "Auriculotemporal nerve",
+        "B": "Lingual nerve",
+        "C": "Deep temporal nerves",
+        "D": "Inferior alveolar nerve",
+        "E": "Buccal nerve"
+      },
+      "answer": "E",
+      "explanation": "This question is reconstructed based on my crude memory (Because idk this in the test) and cannot be found in by year pastpaper of term 1 test. This question is horrible. Mandibular nerve gives out anterior and posterior divisions soon after it leaves at foramen ovale. Posterior division soon gives out 2 nerve rootlets that wrap around the middle meningeal artery, that converge to give the auriculotemporal nerve. It then divides into inferior alveolar (Posterior) and lingual nerves (Anterior) running between the lateral and medial pterygoids. Hence, A, B and D are all wrong.\n\nAnterior division soon gives out the posterior deep temporal nerve (To temporalis) and masseteric nerve before running on medial side of lateral pterygoid. Then, buccal nerve and anterior deep temporal nerve run between superior and inferior heads of lateral pterygoid, and then run on its lateral surface. C is wrong as only the anterior deep temporal nerve ascends on lateral surface of lateral pterygoid. E is correct as it descends on lateral surface of lateral pterygoid, and then on lateral surface of buccinator to supply the skin and mucosa around the cheek."
+    },
+    "22-23 MEDU3300 Final Q15": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "A young adult heard a loud noise from behind while yawning. He immediately felt great pain and was unable to close his jaw. This is due to the excessive contraction of which of the following muscles?",
+      "options": {
+        "A": "Masseter",
+        "B": "Medial pterygoid",
+        "C": "Temporalis",
+        "D": "Lateral pterygoid",
+        "E": "Mylohyoid"
+      },
+      "answer": "D",
+      "explanation": ""
+    },
+    "22-23 MEDU3300 Final Q16": {
+      "year": "22-23",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 16,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following passes through the inferior orbital fissure?",
+      "options": {
+        "A": "Inferior ophthalmic vein",
+        "B": "Infratrochlear nerve",
+        "C": "Nasopalatine nerve",
+        "D": "Posterior superior alveolar nerve",
+        "E": "Sphenopalatine artery"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "23-24 MEDU3300 Test Q10": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 10,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "The terminal branch of maxillary artery runs:",
+      "options": {
+        "A": "Into foramen spinosum and supplies the meninges",
+        "B": "Into inferior orbital fissure and supplies the upper molar teeth",
+        "C": "Into mandibular foramen and supplies teeth of lower jaw",
+        "D": "Into sphenopalatine foramen and supplies paranasal sinuses",
+        "E": "Lateral to lateral pterygoid muscles and supplies muscle for mastication"
+      },
+      "answer": "D",
+      "explanation": "Terminal branch of maxillary artery is the sphenopalatine artery."
+    },
+    "23-24 MEDU3300 Final Q14": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which action of mandible would be most severely affected if deep temporal nerve was damaged?",
+      "options": {
+        "A": "Depression",
+        "B": "Elevation",
+        "C": "Protraction",
+        "D": "Retraction",
+        "E": "Sideways movement"
+      },
+      "answer": "D",
+      "explanation": "Deep temporal nerve supplies the temporalis, which is responsible for elevation and retraction of mandible. However, retraction would be most severely affected as only temporalis can perform this action."
+    },
+    "23-24 MEDU3300 Final Q15": {
+      "year": "23-24",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "The nerve that should be anaesthetised before upper wisdom teeth extraction pass through which space?",
+      "options": {
+        "A": "Foramen ovale",
+        "B": "Mandibular foramen",
+        "C": "Petrotympanic fissure",
+        "D": "Pterygomaxillary fissure",
+        "E": "Sphenopalatine foramen"
+      },
+      "answer": "D",
+      "explanation": "Posterior superior alveolar nerve should be blocked, and it emerges from the pterygomaxillary fissure after given out from the infra-orbital nerve. Petrotympanic fissure looks very similar, but it is the exit of chorda tympani from middle ear instead."
+    },
+    "24-25 MEDU3300 Test Q7": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 7,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Unilateral contraction of medial pterygoid muscle will cause",
+      "options": {
+        "A": "Contralateral elevation of mandible",
+        "B": "Contralateral depression of mandible",
+        "C": "Ipsilateral depression of mandible",
+        "D": "Retraction of the mandible",
+        "E": "Side-way movement of mandible"
+      },
+      "answer": "E",
+      "explanation": "Medial pterygoid is involved in elevation and protrusion of the ipsilateral mandible. When the medial pterygoid is contracted unilaterally, one side of the mandible is protruded, which results in deviation of the mandible to the opposite side. Remember that side-to-side movement of the mandible is in fact protrusion movements on each side occurring separately."
+    },
+    "24-25 MEDU3300 Test Q13": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 13,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following statements correctly apply to the chorda tympani nerve?\na. It carries parasympathetic fibers to the parotid gland\nb. It passes through the tympanic cavity\nc. It conveys taste sensation to the solitary nucleus\nd. It joins the inferior alveolar nerve",
+      "options": {
+        "A": "a, b, c only",
+        "B": "a, c only",
+        "C": "b, c only",
+        "D": "b, c , d only",
+        "E": "b, d only"
+      },
+      "answer": "C",
+      "explanation": "It carries parasympathetic fibers to the submandibular and sublingual glands, and joins the lingual nerve. Statement (c) requires some neuroanatomy knowledge, but I have decided not to sort this question under neuroanatomy. Revisit it here if you wish."
+    },
+    "24-25 MEDU3300 Final Q14": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Which of the following foramen does the lesser petrosal nerve pass through before joining the otic ganglion",
+      "options": {
+        "A": "foramen lacerum",
+        "B": "foramen rotundum",
+        "C": "foramen ovale",
+        "D": "foramen spinosum",
+        "E": "Stylomastoid foramen"
+      },
+      "answer": "C",
+      "explanation": "It carries parasympathetic fibers to the submandibular and sublingual glands, and joins the lingual nerve. Statement (c) requires some neuroanatomy knowledge, but I have decided not to sort this question under neuroanatomy. Revisit it here if you wish."
+    },
+    "24-25 MEDU3300 Final Q15": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 15,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "A thrombosis occurred in the 3rd part (pterygopalatine part) of the maxillary artery. Which of the following is the most likely result?",
+      "options": {
+        "A": "atrophy of mylohyoid",
+        "B": "atrophy of parotid gland",
+        "C": "Death of teeth in maxilla",
+        "D": "Deviation of the tongue",
+        "E": "Inability to move jaw"
+      },
+      "answer": "C",
+      "explanation": "3rd part of maxillary artery gives off the posterior superior alveolar artery and the infraorbital artery (giving off the anterior and middle superior alveolar arteries) and supplies all the maxillary teeth."
+    },
+    "24-25 MEDU3300 Final Q25": {
+      "year": "24-25",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 25,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Lesion in motor root of mandibular nerve would incur paralysis in:",
+      "options": {
+        "A": "Anterior belly of digastric",
+        "B": "Buccinator",
+        "C": "Inferior belly of omohyoid",
+        "D": "Stapedius",
+        "E": "Superior belly of omohyoid"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Test Q9": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 9,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Herpes Zoster infection caused loss of tongue pain but maintaining taste sensation. Which nerve is affected?",
+      "options": {
+        "A": "Lingual nerve,",
+        "B": "Chorda tympani,",
+        "C": "Glossopharyngeal nerve",
+        "D": "Facial nerve"
+      },
+      "answer": "A",
+      "explanation": "Herpes Zoster infection targets the somatic sensory part of the lingual nerve at the trigeminal ganglion. Since the chorda tympani carries special taste fibres, they are spared in the infection, thus taste sensation (of the anterior ⅔ of tongue) is spared whilst the pain sensation of the tongue is terminated in this case.\n\nGlossopharyngeal nerve carries pain and sensation of the posterior one third of the tongue\n\nFacial nerve lesion would not result in the loss of tongue pain as it carries taste sensation only (via chorda tympani)"
+    },
+    "25-26 MEDU3300 Test Q8": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 8,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "3rd part of maxillary artery obstructed by thrombus. Which structure is affected",
+      "options": {
+        "A": "Upper molar",
+        "B": "Tympanic membrane",
+        "C": "Temporalis muscle",
+        "D": "Lateral pterygoid",
+        "E": "Meninges"
+      },
+      "answer": "A",
+      "explanation": "The posterior superior alveolar artery being affected in this case"
+    },
+    "25-26 MEDU3300 Final Q14": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 14,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Man shaving face injures superior temporal vein, how can infection spread to floor of orbit or something",
+      "options": {
+        "A": "Superior temporal vein → maxillary vein → pterygoid plexus → infraorbital vein",
+        "B": "Sup. Temp. Vein → retromandibular vein → facial vein → infraorbital vein",
+        "C": "Superior temporal v. → retromandibular v. → maxillary v. → pterygoid plexus → cavernous sinus → infraorbital v.",
+        "D": "Superior temp. Vein→ maxillary vein→retromandibular vein→pterygoid plexus→ infraorbital vein (anyhow incorrect option la)"
+      },
+      "answer": "A",
+      "explanation": "Note that option B may also be a possible answer"
+    },
+    "25-26 MEDU3300 Final Q18": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 18,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "Spread of palatine carcinoma, least possible site",
+      "options": {
+        "A": "Parotid duct",
+        "B": "Uvula",
+        "C": "Rosenmuller’s fossa",
+        "D": "Inferior orbital fissure",
+        "E": "Maxillary sinus"
+      },
+      "answer": "A",
+      "explanation": ""
+    },
+    "25-26 MEDU3300 Final Q20": {
+      "year": "25-26",
+      "course": "MEDU3300 Human Structure II",
+      "question_number": 20,
+      "level": "Year 3",
+      "topic": "Temporal and Infratemporal Region",
+      "question": "NPC is pharyngeal recess, spread to apex of orbit, MOST probable spreading route?",
+      "options": {
+        "A": "Venous drainage from posterior nasal cavity to facial vein and cavernous sinus",
+        "B": "Sphenopalatine foramen to PP fossa to inferior orbital fissure",
+        "C": "Branches of maxillary nerve in PP fossa to inferior orbital fissure",
+        "D": "Something about lymphatic drainage"
+      },
+      "answer": "B",
+      "explanation": ""
     }
   }
 }
